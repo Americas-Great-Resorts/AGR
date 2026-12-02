@@ -1,7 +1,7 @@
 ---
 title: "AI Hotel Recommendations: Where the Links Go | AGR Study"
 description: "60% of AI answers that named a hotel had no link to any hotel website. AGR study of ChatGPT, Google AI Mode and Gemini across 10 destinations."
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study/
 ---
 
@@ -11,35 +11,38 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 11, 2026  
-**Last Updated:** November 27, 2026  
-**Source Verified:** November 27, 2026  
+**Last Updated:** December 1, 2026  
+**Source Verified:** December 1, 2026  
 **Fieldwork:** November 11, 2026  
 **Canonical Page Published:** 2026-11-11T14:51:18-04:00  
-**Canonical Page Modified:** 2026-11-27T23:51:38-04:00  
-**Version:** 1.3  
+**Canonical Page Modified:** 2026-12-01T23:18:17-04:00  
+**Version:** 1.4  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-link-study/>  
 **Structured Findings:** <https://www.americasgreatresorts.net/research-data/ai-hotel-link-study.json>  
+**Answer Dataset:** <https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/> (version 1.0, 900 records; repository companion `reports/ai-hotel-link-study-dataset.md`)  
 **Repository Path:** `reports/ai-hotel-link-study.md`
 
 ## Retrieval Summary
 
 - On November 11, 2026, AGR asked ChatGPT, Google AI Mode and Gemini the 100 fixed hotel questions from its September 27, 2026 ten-destination study, three times each: 900 answers. Copilot could not be collected and is excluded.
-- 899 answers named at least one hotel. 536 of those 899 (59.6%) contained no link to any hotel or hotel-brand website, among the citations or in the answer text. Counting citations only, 705 of 899 (78.4%) had no hotel website citation.
-- Google AI Mode: 1,122 of 1,173 citation links (95.7%) pointed to Google pages, and 288 of 300 answers cited Google. Its 1,309 hotel cards held the hotel's website in 1,303 cases; no card's link field pointed to a hotel website (794 pointed to Google, 515 were blank). 166 of 300 answers carried a hotel website link in the answer text. Five answers showed nine paid ads: Expedia 4, Booking.com 3, IHG Hotels & Resorts 2.
-- ChatGPT: publishers and other sites received 47.2% of its 2,035 citation links, hotel and brand websites 25.6% and Tripadvisor 21.0%. Tripadvisor was the recorded data provider for 1,472 of 1,550 hotel map pins (95.0%). Third-party pages built on hotel-named web addresses appeared in background search results for 27 answers, never as displayed citations.
-- Gemini: 103 of 300 answers (34.3%) carried no citations; 102 of those still named a hotel. When it cited, 62.4% of links went to publishers and 15.5% to OTAs and booking sites. 219 of 299 Gemini answers that named a hotel (73.2%) had no hotel website link of any kind.
+- 899 answers named at least one hotel in AGR's registry. As corrected December 1, 2026, 534 of those 899 (59.4%) contained no link to an official hotel or hotel-brand website in either the answer text or the displayed citations. Counting citations only, 704 of 899 (78.3%) had no official hotel website citation. In 170 answers a hotel website link appeared in the answer text while no hotel website was cited.
+- Google AI Mode: 1,122 of 1,173 citation links (95.7%) pointed to Google pages, and 288 of 300 answers cited Google. 160 of 300 answers carried a separately identifiable official hotel website link in the answer text; counting the answer text or the citations, 167 of 300 had one. Its 1,309 hotel cards held the hotel's website in 1,303 cases; no card's link field pointed to a hotel website (794 pointed to Google, 515 were blank). Five answers showed nine paid ads: Expedia 4, Booking.com 3, IHG Hotels & Resorts 2.
+- ChatGPT: publishers and other sites received 46.4% of its 2,035 citation links, hotel and brand websites 25.7%, Tripadvisor 21.0% and OTAs and booking sites 3.7%. Tripadvisor was the recorded data provider for 1,472 of 1,550 hotel map pins (95.0%). Third-party pages built on hotel-named web addresses appeared in background search results for 27 answers, never as displayed citations.
+- Gemini: 103 of 300 answers (34.3%) carried no citations; 102 of those still named a hotel. When it cited, 61.8% of links went to publishers and other sites and 16.1% to OTAs and booking sites. 219 of 299 Gemini answers that named a hotel (73.2%) had no hotel website link of any kind.
 - At least one hotel changed across the three same-day runs in 292 of 299 complete question-and-engine groups (97.7%). Four of 10 September destination leaders led or co-led again: The Peninsula Chicago, Halekulani, Hotel Bel-Air and Mandarin Oriental, New York.
-- The study measures hotels named and links present in saved answers, not clicks, traffic, bookings or the causes of any recommendation.
+- The study measures hotels named and links present in saved answers, not clicks, traffic, bookings or the causes of any recommendation. The 900 answer records were released December 1, 2026 as the AGR AI Hotel Link Study Dataset, version 1.0.
 
 ## Purpose and Evidence Boundary
 
 This file preserves the published AGR study as a research companion, including its headline figures, Quick Answers, all seven exhibits, interpretation, method, limits and related links. Chart graphics are represented by their published labels and data values. The canonical website page controls if the two differ. This is another representation of the same AGR publication, not independent corroboration.
 
-This study belongs to the September ten-destination research series and reuses its question set. It is not a new edition of the July 29, 2026 six-market AI Visibility Index, and its counts should not be pooled with that Index or with the September and November 2 collections. Underlying answer-level records are retained internally; this companion publishes the study's aggregate findings.
+This study belongs to the September ten-destination research series and reuses its question set. It is not a new edition of the July 29, 2026 six-market AI Visibility Index, and its counts should not be pooled with that Index or with the September and November 2 collections. Since December 1, 2026, the 900 answer-level records are published on AGR's [AI Hotel Link Study Dataset page](https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/) as CSV and JSON. The repository holds byte-identical copies of both files in `reports/data/ai-hotel-link-study/`, documented in the [dataset companion](ai-hotel-link-study-dataset.md). AGR's separate structured findings file remains the machine-readable summary of this report: <https://www.americasgreatresorts.net/research-data/ai-hotel-link-study.json>.
 
 Version 1.2 resynchronizes this companion with the canonical page as revised November 20, 2026, which adds a related-work paragraph linking AGR's 2026 Luxury Traveler AI Survey. The Link Study records where links in AI-generated answers point; the survey records what travelers report doing. The two datasets are independent and are not merged here.
 
 Version 1.3 resynchronizes this companion with the canonical page as revised November 27, 2026, which adds a paragraph under What this means for a luxury hotel linking AGR's article The Invisible Attribution of Zero-Click AI Search in Hospitality, updates the editorial update date to November 27, 2026 and adds a November 27, 2026 revision note. No study results, fieldwork, exhibits, methodology, limitations or conclusions changed.
+
+Version 1.4 resynchronizes this companion with the canonical page as revised December 1, 2026. AGR re-scored the original November 11 captures, clarified how an answer-text link is distinguished from a displayed citation, and released the answer dataset. The revision changes the headline count of answers with no hotel website link from 536 to 534 (59.4%), the count with no hotel website citation from 705 to 704 (78.3%), the answer-text-only gap from 169 to 170 answers, and the Google AI Mode answer-text count from 166 to 160 separately identifiable links (167 of 300 in either location). Citation destination shares change for ChatGPT (publishers and other sites 46.4%, hotel and brand websites 25.7%, OTAs and booking sites 3.7%) and Gemini (publishers and other sites 61.8%, OTAs and booking sites 16.1%), with matching changes to Exhibits 2 through 4, the ChatGPT and Gemini sections, the At a glance list and the suggested short citation. The page adds a Google AI Mode source selection note to the methodology, describes the audited domain classifications, replaces the available-upon-request dataset note with a Dataset and downloads section linking the dataset page and both answer files, and adds a December 1, 2026 revision note. Fieldwork, sample, engines, questions, map pin, hotel card and repeat-consistency results are unchanged.
 
 ## Published Report
 
@@ -47,19 +50,19 @@ Version 1.3 resynchronizes this companion with the canonical page as revised Nov
 
 AGR Research | AI Hotel Recommendations | November 2026
 
-AI assistants increasingly help shape which hotels a traveler considers. This study measures where the links in those answers point. Of 900 answers from ChatGPT, Google AI Mode and Gemini, 899 named at least one hotel, and 536 of those contained no link to any hotel or hotel-brand website. Each engine pointed somewhere different. Google AI Mode cited Google. ChatGPT cited publishers and Tripadvisor, and Tripadvisor was the recorded provider for its hotel maps. Gemini often cited nothing.
+AI assistants increasingly help shape which hotels a traveler considers. This study measures where the links in those answers point. Of 900 answers from ChatGPT, Google AI Mode and Gemini, 899 named at least one hotel, and 534 of those contained no link to any hotel or hotel-brand website. Each engine pointed somewhere different. Google AI Mode cited Google. ChatGPT cited publishers and Tripadvisor, and Tripadvisor was the recorded provider for its hotel maps. Gemini often cited nothing.
 
 **Published:** November 11, 2026
 
 **Fieldwork:** November 11, 2026
 
-**Editorial update:** November 27, 2026
+**Editorial update:** December 1, 2026
 
 **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 
-60%
+59.4%
 
-of answers that named a hotel had no link to any hotel website (536 of 899)
+of answers that named a hotel had no link to any hotel website (534 of 899)
 
 96%
 
@@ -73,13 +76,13 @@ of ChatGPT’s hotel map pins had Tripadvisor as the recorded provider (1,472 of
 
 of Gemini answers showed no citations at all (103 of 300)
 
-Basis: 900 answers from ChatGPT, Google AI Mode and Gemini to 100 hotel questions across 10 destinations, each question asked three times per engine, collected November 11, 2026. The answer dataset is available upon request.
+Basis: 900 answers from ChatGPT, Google AI Mode and Gemini to 100 hotel questions across 10 destinations, each question asked three times per engine, collected November 11, 2026. [View the answer dataset and downloads](https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/).
 
 ## Quick Answers
 
 ### Do AI hotel recommendations link to hotel websites?
 
-Usually not. In AGR’s November 11, 2026 study, 536 of 899 answers that named at least one hotel (60%) contained no link to any hotel or hotel-brand website, either among the citations or in the answer text. Counting citations only, the figure was 705 of 899 (78%). In this collection, Google AI Mode answers were the most likely to carry a hotel website link and Gemini answers the least likely, although 96% of Google AI Mode answers cited Google’s own pages.
+Usually not. In AGR’s November 11, 2026 study, 534 of 899 answers that named at least one hotel (59.4%) contained no link to any hotel or hotel-brand website, either among the citations or in the answer text. Counting citations only, the figure was 704 of 899 (78%). In this collection, Google AI Mode answers were the most likely to carry a hotel website link and Gemini answers the least likely, although 96% of Google AI Mode answers cited Google’s own pages.
 
 ### How can widespread AI use coexist with low measured referral traffic?
 
@@ -103,10 +106,10 @@ Some do. The Peninsula Chicago, Halekulani, Hotel Bel-Air and Mandarin Oriental,
 
 ---
 
-1. **AI answers named hotels and rarely linked to hotel websites.** 60% of answers that named a hotel had no hotel website link anywhere in the answer. 78% had no hotel website among their citations.
+1. **AI answers named hotels and rarely linked to hotel websites.** 59.4% of answers that named a hotel had no hotel website link anywhere in the answer. 78% had no hotel website among their citations.
 2. **Google AI Mode cited Google.** 95.7% of its citation links pointed to Google pages. Its hotel cards held the hotel’s website in their data, and no card’s link field pointed to a hotel website. More than half its answers did include a hotel website link in the answer text.
-3. **ChatGPT cited publishers and Tripadvisor.** Those two destinations received 68.3% of its citation links. Tripadvisor was the recorded provider for 95.0% of its hotel map pins.
-4. **Gemini often gave no sources.** 34.3% of its answers carried no citations. When it cited, 62.4% of links went to publishers and guides.
+3. **ChatGPT cited publishers and Tripadvisor.** Those two destinations received 67.4% of its citation links. Tripadvisor was the recorded provider for 95.0% of its hotel map pins.
+4. **Gemini often gave no sources.** 34.3% of its answers carried no citations. When it cited, 61.8% of links went to publishers and guides.
 5. **Hotel lists moved between runs, and six destination leaders changed.** At least one hotel changed across same-day repeats in 292 of 299 complete groups. Four of 10 September leaders led or co-led again in November.
 
 ## What this study measures
@@ -123,7 +126,7 @@ The study uses two link measures, labeled the same way throughout.
 
 **Hotel website citation.** A link to a hotel or hotel-brand website among the sources the engine attached to the answer.
 
-The gap between them matters. In 169 answers, a hotel website link appeared in the answer text while no hotel website was among the citations. Counting citations alone would understate the hotel links present in the full answer by 18.8 percentage points.
+The gap between them matters. In 170 answers, a hotel website link appeared in the answer text while no hotel website was among the citations. Counting citations alone would understate the hotel links present in the full answer by 18.9 percentage points.
 
 ## The traffic puzzle
 
@@ -155,10 +158,10 @@ Per answer: AI answers that named a hotel, by the hotel website links they conta
 
 | Engine | Answers that named a hotel | Any hotel website link | Hotel website citation | No hotel website link of any kind | No hotel website citation |
 | --- | --- | --- | --- | --- | --- |
-| **ChatGPT** | 300 | 117 (39.0%) | 100 (33.3%) | **183 (61.0%)** | 200 (66.7%) |
-| **Google AI Mode** | 300 | 166 (55.3%) | 14 (4.7%) | **134 (44.7%)** | 286 (95.3%) |
+| **ChatGPT** | 300 | 118 (39.3%) | 101 (33.7%) | **182 (60.7%)** | 199 (66.3%) |
+| **Google AI Mode** | 300 | 167 (55.7%) | 14 (4.7%) | **133 (44.3%)** | 286 (95.3%) |
 | **Gemini** | 299 | 80 (26.8%) | 80 (26.8%) | **219 (73.2%)** | 219 (73.2%) |
-| **All three** | 899 | 363 (40.4%) | 194 (21.6%) | **536 (59.6%)** | 705 (78.4%) |
+| **All three** | 899 | 365 (40.6%) | 195 (21.7%) | **534 (59.4%)** | 704 (78.3%) |
 
 Source: AGR’s November 11, 2026 answer dataset. “Named a hotel” means the answer named at least one hotel from AGR’s verified hotel list for that destination.
 
@@ -168,13 +171,13 @@ Answers with no hotel website link, compared with answers with no hotel website 
 
 Paired bar chart of answers with no hotel website link and no hotel website citation, by engine
 
-ChatGPT: 61.0% had no hotel website link of any kind; ChatGPT: 66.7% had no hotel website citation; Google AI Mode: 44.7% had no hotel website link of any kind; Google AI Mode: 95.3% had no hotel website citation; Gemini: 73.2% had no hotel website link of any kind; Gemini: 73.2% had no hotel website citation; All three: 59.6% had no hotel website link of any kind; All three: 78.4% had no hotel website citation.
+ChatGPT: 60.7% had no hotel website link of any kind; ChatGPT: 66.3% had no hotel website citation; Google AI Mode: 44.3% had no hotel website link of any kind; Google AI Mode: 95.3% had no hotel website citation; Gemini: 73.2% had no hotel website link of any kind; Gemini: 73.2% had no hotel website citation; All three: 59.4% had no hotel website link of any kind; All three: 78.3% had no hotel website citation.
 
 Share of answers that named a hotel. ChatGPT n = 300, Google AI Mode n = 300, Gemini n = 299, all three n = 899.
 
 On smaller screens, swipe or scroll horizontally to view the full chart.
 
-In 169 answers, the engine named a hotel and linked to a hotel website in the answer text while citing something else. 152 of those were Google AI Mode answers.
+In 170 answers, the engine named a hotel and linked to a hotel website in the answer text with no hotel website among its citations. 153 of those were Google AI Mode answers.
 
 Exhibit 4
 
@@ -182,7 +185,7 @@ Per link: where each engine’s citation links pointed
 
 Stacked bar chart of where each engine's citation links pointed
 
-ChatGPT, Publishers and other sites: 961 of 2,035 links (47.2%); ChatGPT, Hotel and brand websites: 520 of 2,035 links (25.6%); ChatGPT, Tripadvisor: 428 of 2,035 links (21.0%); ChatGPT, OTAs and booking sites: 63 of 2,035 links (3.1%); ChatGPT, Yelp, Reddit and YouTube: 61 of 2,035 links (3.0%); ChatGPT, Google pages: 2 of 2,035 links (0.1%); Google AI Mode, Google pages: 1,122 of 1,173 links (95.7%); Google AI Mode, Publishers and other sites: 24 of 1,173 links (2.0%); Google AI Mode, Hotel and brand websites: 19 of 1,173 links (1.6%); Google AI Mode, OTAs and booking sites: 4 of 1,173 links (0.3%); Google AI Mode, Tripadvisor: 3 of 1,173 links (0.3%); Google AI Mode, Yelp, Reddit and YouTube: 1 of 1,173 links (0.1%); Gemini, Publishers and other sites: 728 of 1,167 links (62.4%); Gemini, Hotel and brand websites: 197 of 1,167 links (16.9%); Gemini, OTAs and booking sites: 181 of 1,167 links (15.5%); Gemini, Yelp, Reddit and YouTube: 61 of 1,167 links (5.2%).
+ChatGPT, Publishers and other sites: 944 of 2,035 links (46.4%); ChatGPT, Hotel and brand websites: 524 of 2,035 links (25.7%); ChatGPT, Tripadvisor: 428 of 2,035 links (21.0%); ChatGPT, OTAs and booking sites: 76 of 2,035 links (3.7%); ChatGPT, Yelp, Reddit and YouTube: 61 of 2,035 links (3.0%); ChatGPT, Google pages: 2 of 2,035 links (0.1%); Google AI Mode, Google pages: 1,122 of 1,173 links (95.7%); Google AI Mode, Publishers and other sites: 24 of 1,173 links (2.0%); Google AI Mode, Hotel and brand websites: 19 of 1,173 links (1.6%); Google AI Mode, OTAs and booking sites: 4 of 1,173 links (0.3%); Google AI Mode, Tripadvisor: 3 of 1,173 links (0.3%); Google AI Mode, Yelp, Reddit and YouTube: 1 of 1,173 links (0.1%); Gemini, Publishers and other sites: 721 of 1,167 links (61.8%); Gemini, Hotel and brand websites: 197 of 1,167 links (16.9%); Gemini, OTAs and booking sites: 188 of 1,167 links (16.1%); Gemini, Yelp, Reddit and YouTube: 61 of 1,167 links (5.2%).
 
 Share of displayed citation links per engine. Segments under 6% are labeled in the table below.
 
@@ -190,11 +193,11 @@ On smaller screens, swipe or scroll horizontally to view the full chart.
 
 | Destination of citation link | ChatGPT (2,035 links) | Google AI Mode (1,173 links) | Gemini (1,167 links) |
 | --- | --- | --- | --- |
-| **Publishers and other sites** | 47.2% | 2.0% | 62.4% |
-| **Hotel and brand websites** | 25.6% | 1.6% | 16.9% |
+| **Publishers and other sites** | 46.4% | 2.0% | 61.8% |
+| **Hotel and brand websites** | 25.7% | 1.6% | 16.9% |
 | **Tripadvisor** | 21.0% | 0.3% | 0% |
 | **Google pages** | 0.1% | 95.7% | 0% |
-| **OTAs and booking sites** | 3.1% | 0.3% | 15.5% |
+| **OTAs and booking sites** | 3.7% | 0.3% | 16.1% |
 | **Yelp, Reddit and YouTube** | 3.0% | 0.1% | 5.2% |
 
 Source: AGR’s November 11, 2026 answer dataset. Each distinct URL counted once per answer. Totals may differ from 100% because of rounding.
@@ -221,7 +224,7 @@ On smaller screens, swipe or scroll horizontally to view the full chart.
 
 Source: AGR’s November 11, 2026 answer dataset. A small number of cards described restaurants or spas inside hotels rather than the hotels themselves.
 
-Google AI Mode also carried hotel website links in its answer text more often than either other engine. 166 of its 300 answers included at least one. In one Cancún answer, the text read “Check availability and packages on the NIZUC Resort & Spa Website,” linked to nizuc.com, while the citation beside it pointed to Google’s own hotel page. The hotel’s link was present. The citation still went to Google.
+Google AI Mode also carried hotel website links in its answer text more often than either other engine. 160 of its 300 answers included at least one. In one Cancún answer, the text read “Check availability and packages on the NIZUC Resort & Spa Website,” linked to nizuc.com, while the citation beside it pointed to Google’s own hotel page. The hotel’s link was present. The citation still went to Google.
 
 AI Mode showed paid ads in five answers, nine ads in all: four from Expedia, three from Booking.com and two from IHG Hotels & Resorts.
 
@@ -229,7 +232,7 @@ AI Mode showed paid ads in five answers, nine ads in all: four from Expedia, thr
 
 ---
 
-ChatGPT attached citations to 255 of its 300 answers. Publishers, guides and ratings bodies received 47.2% of its citation links. Tripadvisor received 21.0%. Hotel and brand websites received 25.6%. 183 of its 300 answers (61.0%) had no hotel website link of any kind.
+ChatGPT attached citations to 255 of its 300 answers. Publishers, guides and ratings bodies received 46.4% of its citation links. Tripadvisor received 21.0%. Hotel and brand websites received 25.7%. 182 of its 300 answers (60.7%) had no hotel website link of any kind.
 
 ChatGPT showed a hotel map in 235 answers, with 1,550 pins. Tripadvisor was the recorded data provider for 1,472 of them, 95.0%. Yelp supplied 57 and other providers 21.
 
@@ -257,7 +260,7 @@ ChatGPT’s background search results, which the traveler does not see as citati
 
 Gemini attached no citations to 103 of its 300 answers, 34.3%. 102 of those 103 still named at least one hotel from AGR’s verified list. In those answers, the traveler received a recommendation with no displayed source to check. The hotel’s name, description and standing existed only in the answer text.
 
-When Gemini did cite, 62.4% of its links went to publishers, guides and travel blogs, and 15.5% to OTAs and booking sites. Hotel and brand websites received 16.9%. 219 of 299 Gemini answers that named a hotel (73.2%) had no hotel website link of any kind, the highest share of the three engines in this collection.
+When Gemini did cite, 61.8% of its links went to publishers, guides and travel blogs, and 16.1% to OTAs and booking sites. Hotel and brand websites received 16.9%. 219 of 299 Gemini answers that named a hotel (73.2%) had no hotel website link of any kind, the highest share of the three engines in this collection.
 
 ## The answers moved. Some leaders held.
 
@@ -322,9 +325,11 @@ AGR’s free [AI Visibility Report](https://www.americasgreatresorts.net/ai-visi
 
 **Platform inclusion.** Copilot, part of the September study, could not be collected and is excluded. Claude, Perplexity and other AI assistants were not tested.
 
-**Two link measures.** A hotel website citation is a link to a hotel or hotel-brand website among the sources the engine attached to the answer. Any hotel website link adds hyperlinks to hotel or hotel-brand websites in the answer text, excluding images. Each distinct URL counts once per answer. The saved answers record that these links were present. The study did not verify how each link rendered on screen.
+**Two link measures.** A hotel website citation is a link to a hotel or hotel-brand website among the sources the engine attached to the answer. Any hotel website link adds hyperlinks to hotel or hotel-brand websites in the answer text, excluding images. An answer-text link was counted separately when its URL and label did not match a displayed citation. If the same URL appeared as a citation and under a different label in the answer text, both roles were retained. The answer-level total counts an answer once. The saved answers record that these links were present. The study did not verify how each link rendered on screen.
 
-**Classification.** Each link was classified by domain: hotel or brand website, including official subdomains, hotel collections and portfolio sites; Google; Tripadvisor; OTA or booking site, including travel agencies and services that arrange stays; Yelp, Reddit or YouTube; or publisher and other site. Every domain classified as publisher or other was reviewed for official hotel websites.
+**Google AI Mode source selection.** In [Google Search Central’s guidance on attribution and factuality](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality), Google distinguishes between the sources its systems use to inform a response and the supporting links they choose to show. AGR counted the links recorded in the saved answers. If an official hotel website was absent from those links, the study cannot determine whether Google consulted it.
+
+**Classification.** Each link was classified by domain: hotel or brand website, including official subdomains, hotel collections and portfolio sites; Google; Tripadvisor; OTA or booking site, including travel agencies and services that arrange stays; Yelp, Reddit or YouTube; or publisher and other site. The dataset uses the audited domain classifications.
 
 **Hotels named.** Answers were matched against AGR’s verified hotel list and documented name variants for each destination from the September study. Hotels outside that list are not counted, so “named a hotel” figures are conservative.
 
@@ -356,14 +361,21 @@ On November 16, 2026, AGR asked ChatGPT, Gemini and Google AI Overview one ident
 
 ---
 
-Andrew Paul, Americas Great Resorts. *The AGR AI Hotel Link Study.* Published November 11, 2026; editorial update November 27, 2026. Fieldwork: November 11, 2026. [Permanent study page](https://www.americasgreatresorts.net/ai-hotel-link-study/).
+Andrew Paul, Americas Great Resorts. *The AGR AI Hotel Link Study.* Published November 11, 2026; scoring correction December 1, 2026. Fieldwork: November 11, 2026. [Permanent study page](https://www.americasgreatresorts.net/ai-hotel-link-study/).
 
-**Suggested short citation:** “In AGR’s November 11, 2026 study of 900 AI hotel answers, 60% of answers that named a hotel contained no link to any hotel website.”
+**Suggested short citation:** “In AGR’s November 11, 2026 study of 900 AI hotel answers, 59.4% of answers that named a hotel contained no link to any hotel website.”
 
 **Alternative short citation:** “In AGR’s November 2026 study, Tripadvisor was the recorded provider for 95% of ChatGPT’s hotel map pins.”
 
-The answer dataset and notes, covering all 900 answers with engine, destination, question, run, hotels named and link destinations, are available upon request. Journalists and researchers may reproduce the exhibits above with attribution. Dataset and media inquiries: [info@americasgreatresorts.net](mailto:info@americasgreatresorts.net).  
-[Structured findings (JSON)](https://www.americasgreatresorts.net/research-data/ai-hotel-link-study.json)
+## Dataset and downloads
+
+The [AGR AI Hotel Link Study Dataset page](https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/) explains the scoring and provides access to all 900 answer records. Each record includes the engine, destination, question, run, hotels named and link counts.
+
+- [Download the answer dataset (CSV)](https://www.americasgreatresorts.net/research-data/ai-hotel-link-study-answer-dataset.csv)
+- [Download the answer dataset (JSON)](https://www.americasgreatresorts.net/research-data/ai-hotel-link-study-answer-dataset.json)
+- [Download the report’s structured findings (JSON)](https://www.americasgreatresorts.net/research-data/ai-hotel-link-study.json)
+
+Journalists and researchers may reproduce the exhibits above with attribution. For dataset or media inquiries, email [info@americasgreatresorts.net](mailto:info@americasgreatresorts.net).
 
 The AGR AI Hotel Link Study is published by Americas Great Resorts, operating in independent luxury hospitality since 1993. No hotel paid to appear in this study, and inclusion cannot be purchased. Cite the fieldwork date with its findings.
 
@@ -371,14 +383,19 @@ The AGR AI Hotel Link Study is published by Americas Great Resorts, operating in
 
 **Revision note, November 27, 2026:** Added a link to AGR’s article on zero-click AI search attribution. No study results, fieldwork, exhibits, methodology, limitations, or conclusions were changed.
 
+**Revision note, December 1, 2026:** AGR re-scored the original captures, clarified how answer-text links are distinguished from citations, and released the answer dataset. The audit revised the headline counts from 536 to 534 answers without a hotel website link and from 705 to 704 without a hotel website citation. It also revised the Google AI Mode answer-text count from 166 to 160 and updated the citation destination shares.
+
 <!-- agr:published-article-end -->
 
 ## How to Cite
 
-Paul, Andrew. "The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers." Americas Great Resorts, November 11, 2026. Fieldwork: November 11, 2026. <https://www.americasgreatresorts.net/ai-hotel-link-study/>
+Paul, Andrew. "The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers." Americas Great Resorts, November 11, 2026; scoring correction December 1, 2026. Fieldwork: November 11, 2026. <https://www.americasgreatresorts.net/ai-hotel-link-study/>
+
+Dataset: Paul, Andrew. "AGR AI Hotel Link Study Dataset," version 1.0. Americas Great Resorts, December 1, 2026. Fieldwork: November 11, 2026. <https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/>
 
 ## Related Repository Records
 
+- [AGR AI Hotel Link Study Dataset](ai-hotel-link-study-dataset.md): companion for the canonical dataset page, with scoring definitions, limitations and byte-identical copies of the 900-record CSV and JSON answer files in `data/ai-hotel-link-study/`.
 - [Which Hotels Do AI Engines Recommend? A Study of 10 Destinations](ai-hotel-recommendations-research.md): the September 27, 2026 study whose question set this study reuses.
 - [AI Hotel Recommendations: Who Gets the Link?](ai-hotel-recommendation-links.md): link-destination analysis of the September answers, using a different collection method and link definition.
 - [Does AI Recommend the Same Hotels Five Weeks Later?](ai-hotel-recommendations-five-weeks-later.md): the November 2, 2026 four-engine follow-up.
@@ -404,7 +421,7 @@ Paul, Andrew. "The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers.
   "url": "https://americas-great-resorts.github.io/AGR/reports/ai-hotel-link-study.html",
   "isBasedOn": "https://www.americasgreatresorts.net/ai-hotel-link-study/",
   "datePublished": "2026-11-11T14:51:18-04:00",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-01",
   "inLanguage": "en-US",
   "temporalCoverage": "2026-11-11",
   "author": {
@@ -420,6 +437,7 @@ Paul, Andrew. "The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers.
     "name": "AGR ten-destination AI hotel recommendation research"
   },
   "citation": [
+    "https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/",
     "https://www.americasgreatresorts.net/ai-hotel-recommendations-research/",
     "https://www.americasgreatresorts.net/ai-hotel-recommendation-links/",
     "https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/",

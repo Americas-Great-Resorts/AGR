@@ -1,7 +1,7 @@
 ---
 title: "The Invisible Attribution of Zero-Click AI Search in Hospitality"
 description: "AI recommends your hotel. The OTA, Google or the phone gets the credit. How zero-click AI search hides hotel bookings, and how to measure AI attribution."
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 canonical_source: https://www.americasgreatresorts.net/zero-click-ai-search-hotel-attribution/
 ---
 
@@ -11,12 +11,12 @@ canonical_source: https://www.americasgreatresorts.net/zero-click-ai-search-hote
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 27, 2026  
-**Last Updated:** November 27, 2026  
-**Source Verified:** November 27, 2026  
+**Last Updated:** December 1, 2026  
+**Source Verified:** December 1, 2026  
 **Canonical Page Published:** 2026-11-27T23:20:28-04:00  
-**Canonical Page Modified:** 2026-11-27T23:20:32-04:00  
+**Canonical Page Modified:** 2026-12-01T23:29:30-04:00  
 **SEO Title:** Zero-Click AI Search: Why Hotels Can't Attribute AI Bookings  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/zero-click-ai-search-hotel-attribution/>  
 **Repository Path:** `corpus/zero-click-ai-search-hotel-attribution.md`
 
@@ -28,13 +28,13 @@ canonical_source: https://www.americasgreatresorts.net/zero-click-ai-search-hote
 - It answers the "AI traffic is tiny" objection with figures reported in AGR's AI Hotel Link Study: Booking Holdings management said external AI referrals were significantly less than 1% of Booking.com room nights (November 3, 2026 earnings call), and Adobe found AI traffic to U.S. travel websites up 119% year over year in July 2026. Referral counts miss the traveler who reads the answer and finds the hotel another way.
 - It cites TubStays' 2026 survey of 5,000 U.S. travelers: of 2,520 who used AI for a trip task, 61% took its ideas and booked everything themselves, 12% booked a recommendation by going to the website or app themselves and 6% booked through a link the AI gave. Of 1,517 travelers an AI had recommended a place to, clicking the AI's links (36%) ranked behind five other checks, led by search engines (51%). Of 705 who booked a stay AI helped them choose, 39% booked through an OTA and 30% on the property's own site or app.
 - It separates trip discovery from hotel discovery: TubStays found 8% of 3,426 travelers first looked for accommodation in an AI assistant or agent, and Phocuswright reported 33% usage of generative AI platforms for trip research, while AGR's 2026 traveler survey found 1,530 of 2,768 answering respondents (55.3%) booked a hotel they first heard about from an AI assistant. 50 of 2,381 (2.1%) booked their most recent luxury stay inside an AI assistant.
-- It applies AGR's AI Hotel Link Study: 536 of 899 hotel-naming answers had no official hotel or hotel-brand website link; Google AI Mode sent 95.7% of citation links to Google pages, ChatGPT 47.2% to publishers and 21.0% to Tripadvisor (95.0% of its hotel map pins), and Gemini gave no citations in 34.3% of answers. 59.8% of AGR survey submissions selected the hotel's own website as a place to check an AI recommendation.
+- It applies AGR's AI Hotel Link Study, as corrected December 1, 2026: 534 of 899 hotel-naming answers had no official hotel or hotel-brand website link in either the answer text or the citations; Google AI Mode sent 95.7% of citation links to Google pages and carried a separately identifiable official hotel website link in the answer text of 160 of 300 answers; ChatGPT sent 46.4% to publishers and other sites, 21.0% to Tripadvisor and 3.7% to OTAs and booking sites, with Tripadvisor the recorded provider for 95.0% of its hotel map pins; and Gemini gave no citations in 34.3% of answers and sent 61.8% of its citation links to publishers and other sites. 59.8% of AGR survey submissions selected the hotel's own website as a place to check an AI recommendation.
 - It proposes a zero-click attribution model: two post-stay questions for first-time guests (where did you first hear about this hotel; where did you go next), matched to the reservation, booking channel and distribution cost, plus repeated AI answer testing for the hotels a traveler never heard of. "The survey tells you how booked guests found you. The answer tests show where your hotel was missing."
 - It positions Knowledge Formation Optimization (KFO) for persistent absence, subordination or misdescription, distinguishes plain data-accuracy fixes, calls AI "an introduction layer that sits outside the attribution systems hotels rely on," and closes on the cost of waiting until the next quarterly meeting.
 
 ## Purpose and Evidence Boundary
 
-This companion preserves the published AGR article as first published November 27, 2026, including every heading, the attribution model table and all in-body links. It is an argument about attribution and measurement. Its figures come from AGR's published AI Hotel Link Study (fieldwork November 11, 2026) and 2026 Luxury Traveler AI Survey, the TubStays 2026 traveler survey and Phocuswright's The AI Surge report, as cited in the article; it adds no new data. The canonical website page controls if the two differ. This is another representation of the same AGR publication, not independent corroboration. Website navigation, sharing controls, related-post widgets and footer elements are omitted.
+This companion preserves the published AGR article as revised December 1, 2026, including every heading, the attribution model table and all in-body links. Version 1.1 resynchronizes it with the canonical page, whose section The Answer Often Sends the Traveler Somewhere Else now uses the five corrected AI Hotel Link Study figures from AGR's December 1, 2026 scoring revision: 534 of 899 answers with no official hotel or hotel-brand website link; 160 of 300 Google AI Mode answers with a separately identifiable official hotel website link in the answer text; 46.4% of ChatGPT citation links to publishers and other sites; 61.8% of Gemini citation links to publishers and other sites; and 3.7% of ChatGPT citation links to OTAs and booking sites. The separate figure of 705 travelers comes from the TubStays traveler survey and is unchanged. No other text, heading, table or link changed. It is an argument about attribution and measurement. Its figures come from AGR's published AI Hotel Link Study (fieldwork November 11, 2026) and 2026 Luxury Traveler AI Survey, the TubStays 2026 traveler survey and Phocuswright's The AI Surge report, as cited in the article; it adds no new data. The canonical website page controls if the two differ. This is another representation of the same AGR publication, not independent corroboration. Website navigation, sharing controls, related-post widgets and footer elements are omitted.
 
 ## The Article
 
@@ -105,15 +105,15 @@ Booking inside the AI is still rare. In the same AGR survey, 50 of the 2,381 res
 
 ## The Answer Often Sends the Traveler Somewhere Else
 
-[AGR's link study](https://www.americasgreatresorts.net/ai-hotel-link-study/) tested ChatGPT, Gemini and Google AI Mode. **536 of the 899 answers that named at least one hotel had no link to an official hotel or hotel-brand website, in either the answer text or the citations.**
+[AGR's link study](https://www.americasgreatresorts.net/ai-hotel-link-study/) tested ChatGPT, Gemini and Google AI Mode. **534 of the 899 answers that named at least one hotel had no link to an official hotel or hotel-brand website, in either the answer text or the citations.**
 
 Each engine has its own favorite intermediary:
 
-- **Google AI Mode** sent 95.7% of its citation links to Google's own pages. It did put a hotel website link in the answer text of 166 of 300 answers.
-- **ChatGPT** sent 47.2% of its citation links to publishers and 21.0% to Tripadvisor. Tripadvisor was the recorded provider for **95.0% of ChatGPT's hotel map pins.**
-- **Gemini** gave no citations at all in 34.3% of its answers. When it did cite, 62.4% of the links went to publishers.
+- **Google AI Mode** sent 95.7% of its citation links to Google's own pages. A separately identifiable official hotel website link appeared in the answer text of 160 of 300 answers.
+- **ChatGPT** sent 46.4% of its citation links to publishers and other sites and 21.0% to Tripadvisor. Tripadvisor was the recorded provider for **95.0% of ChatGPT's hotel map pins.**
+- **Gemini** gave no citations at all in 34.3% of its answers. When it did cite, 61.8% of the links went to publishers and other sites.
 
-OTAs got 3.1% of ChatGPT's citation links and 0.3% of Google AI Mode's. The intermediaries that dominate are Google, Tripadvisor and publishers. That doesn't let the OTA off the hook. It moves the OTA one step down the chain. Tripadvisor is a [metasearch site](https://www.cloudbeds.com/articles/level-the-playing-field-with-metasearch-advertising/) that hands the booking to an OTA or the hotel. The hotel earned the recommendation, and somebody else wrote the next page the traveler read.
+OTAs and booking sites got 3.7% of ChatGPT's citation links and 0.3% of Google AI Mode's. The intermediaries that dominate are Google, Tripadvisor and publishers. That doesn't let the OTA off the hook. It moves the OTA one step down the chain. Tripadvisor is a [metasearch site](https://www.cloudbeds.com/articles/level-the-playing-field-with-metasearch-advertising/) that hands the booking to an OTA or the hotel. The hotel earned the recommendation, and somebody else wrote the next page the traveler read.
 
 Travelers still want the source. In [AGR's survey](https://www.americasgreatresorts.net/luxury-traveler-ai-survey/), **59.8% of all submissions selected the hotel's own website** as a place they check when AI recommends a hotel. No option was selected more often. The traveler is looking for the front door. Whether she finds it is up to the hotel.
 
@@ -189,7 +189,7 @@ Paul, Andrew. "The Invisible Attribution of Zero-Click AI Search in Hospitality.
 ## Source and Relationship Record
 
 - Published article: <https://www.americasgreatresorts.net/zero-click-ai-search-hotel-attribution/>
-- The AGR AI Hotel Link Study, linked in the published body: <https://www.americasgreatresorts.net/ai-hotel-link-study/>. [Repository companion](../reports/ai-hotel-link-study.md). The canonical page links back to this article (paragraph added November 27, 2026 under What this means for a luxury hotel).
+- The AGR AI Hotel Link Study, linked in the published body: <https://www.americasgreatresorts.net/ai-hotel-link-study/>. [Repository companion](../reports/ai-hotel-link-study.md). The canonical page links back to this article (paragraph added November 27, 2026 under What this means for a luxury hotel). The study's 900 answer records, released December 1, 2026, are documented on the AGR AI Hotel Link Study Dataset page: <https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/>. [Repository companion](../reports/ai-hotel-link-study-dataset.md).
 - AGR 2026 Luxury Traveler AI Survey, linked in the published body: <https://www.americasgreatresorts.net/luxury-traveler-ai-survey/>. [Repository companion](../reports/luxury-traveler-ai-survey.md).
 - The Hotel That Wasn't There, linked in the published body: <https://www.americasgreatresorts.net/hotel-that-wasnt-there-ai-agents/>. [Repository companion](hotel-that-wasnt-there-ai-agents.md).
 - Knowledge Formation Optimization (KFO), linked in the published body: <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>. Canonical KFO definition: [framework record](../frameworks/knowledge-formation-optimization.md).
@@ -218,7 +218,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
   "url": "https://americas-great-resorts.github.io/AGR/corpus/zero-click-ai-search-hotel-attribution.html",
   "isBasedOn": "https://www.americasgreatresorts.net/zero-click-ai-search-hotel-attribution/",
   "datePublished": "2026-11-27T23:20:28-04:00",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-01",
   "inLanguage": "en-US",
   "author": {
     "@type": "Person",

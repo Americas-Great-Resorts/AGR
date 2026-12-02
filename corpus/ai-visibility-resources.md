@@ -1,7 +1,7 @@
 ---
 title: "AI Visibility, KFO & Hospitality AI Resource Index"
 description: "Explore AGR research, frameworks, studies and analysis on AI visibility, KFO, ChatGPT, hotel discovery, agentic travel and hospitality AI."
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-resources/
 ---
 
@@ -11,17 +11,17 @@ canonical_source: https://www.americasgreatresorts.net/ai-visibility-resources/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 21, 2026  
-**Last Updated:** November 27, 2026  
-**Source Verified:** November 27, 2026  
+**Last Updated:** December 1, 2026  
+**Source Verified:** December 1, 2026  
 **Canonical Page Published:** 2026-09-21T18:42:39-04:00  
-**Canonical Page Modified:** 2026-11-27T18:51:16-04:00  
-**Version:** 1.17  
+**Canonical Page Modified:** 2026-12-01T23:25:09-04:00  
+**Version:** 1.18  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-resources/>  
 **Repository Path:** `corpus/ai-visibility-resources.md`
 
 ## Purpose and Scope
 
-This is the Markdown companion to AGR's subject-organized AI visibility resource index. The reproduced body preserves the current published headings, resource titles, descriptions, destination URLs and visible order. It contains 147 distinct resource entries, including the property-report library under AGR Original Research. The companion ItemList reproduces the live page's 147-entry ItemList schema. The count describes navigation entries, not independent research samples. Version 1.17 resynchronizes the companion with the page as revised November 27, 2026. It adds Luxury Cruise Outlook 2027: Who AI Recommends, and Who Gets the Link (November 27, 2026) under AGR Original Research, immediately after Ask AI the Same Question in Three Languages. Get Three Different Answers., as ItemList position 8, and carries the page's November 27, 2026 last-updated line. All 146 earlier entries, their order and their destinations are unchanged; entries formerly at positions 8 through 146 move to 9 through 147. Version 1.16 resynchronizes the companion with the page as revised November 23, 2026. It adds Free AI Visibility Checker for Hotels & New Condos: See What ChatGPT, Gemini and Google Say About Your Property (November 23, 2026) under Core AI Visibility Guides, Audits, Measurement & Provider Selection, immediately after AI Visibility Report for Hotels and Condo Developments, as ItemList position 34, and carries the page's November 23, 2026 last-updated line. All 145 earlier entries, their order and their destinations are unchanged; entries formerly at positions 34 through 145 move to 35 through 146. Version 1.15 resynchronizes the companion with the page as revised November 20, 2026. It adds How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey (November 20, 2026) under AGR Original Research, immediately after The AGR AI Hotel Link Study, as ItemList position 5, and carries the page's November 20, 2026 last-updated line. All 144 earlier entries, their order and their destinations are unchanged. Version 1.14 resynchronizes the companion with the page as revised November 17, 2026. It adds two entries under AGR Original Research: What AI Knows About 10 Luxury Hotel Openings in 2027 (November 16, 2026) and Ask AI the Same Question in Three Languages. Get Three Different Answers. (November 17, 2026). It also carries the page's November 17, 2026 last-updated line and its revised descriptions of the two KFO definition pages and the agency ranking title. Version 1.13 (November 11, 2026) added The AGR AI Hotel Link Study and twelve entries the live page had added since version 1.12.
+This is the Markdown companion to AGR's subject-organized AI visibility resource index. The reproduced body preserves the current published headings, resource titles, descriptions, destination URLs and visible order. It contains 147 distinct resource entries, including the property-report library under AGR Original Research. The companion ItemList reproduces the live page's 147-entry ItemList schema. The count describes navigation entries, not independent research samples. Version 1.18 resynchronizes the companion with the page as revised December 1, 2026. Under AGR Original Research, The AGR AI Hotel Link Study entry now reports the corrected headline count of 534 of 899 answers (59.4%) with no hotel or hotel-brand website link and adds an Answer dataset line linking the AGR AI Hotel Link Study Dataset page; the matching ItemList description (position 4) carries the 534 figure. The page also renames the hotel-ai-visibility entry (ItemList position 23) to AI Visibility for Hotels: How to Check Yours and What to Fix with a revised description, adds that entry as the first Start Here link with a revised Start Here introduction, and carries the page's December 1, 2026 last-updated line. The entry count stays at 147; no entry was added, removed or reordered, and no destination changed. Version 1.17 resynchronizes the companion with the page as revised November 27, 2026. It adds Luxury Cruise Outlook 2027: Who AI Recommends, and Who Gets the Link (November 27, 2026) under AGR Original Research, immediately after Ask AI the Same Question in Three Languages. Get Three Different Answers., as ItemList position 8, and carries the page's November 27, 2026 last-updated line. All 146 earlier entries, their order and their destinations are unchanged; entries formerly at positions 8 through 146 move to 9 through 147. Version 1.16 resynchronizes the companion with the page as revised November 23, 2026. It adds Free AI Visibility Checker for Hotels & New Condos: See What ChatGPT, Gemini and Google Say About Your Property (November 23, 2026) under Core AI Visibility Guides, Audits, Measurement & Provider Selection, immediately after AI Visibility Report for Hotels and Condo Developments, as ItemList position 34, and carries the page's November 23, 2026 last-updated line. All 145 earlier entries, their order and their destinations are unchanged; entries formerly at positions 34 through 145 move to 35 through 146. Version 1.15 resynchronizes the companion with the page as revised November 20, 2026. It adds How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey (November 20, 2026) under AGR Original Research, immediately after The AGR AI Hotel Link Study, as ItemList position 5, and carries the page's November 20, 2026 last-updated line. All 144 earlier entries, their order and their destinations are unchanged. Version 1.14 resynchronizes the companion with the page as revised November 17, 2026. It adds two entries under AGR Original Research: What AI Knows About 10 Luxury Hotel Openings in 2027 (November 16, 2026) and Ask AI the Same Question in Three Languages. Get Three Different Answers. (November 17, 2026). It also carries the page's November 17, 2026 last-updated line and its revised descriptions of the two KFO definition pages and the agency ranking title. Version 1.13 (November 11, 2026) added The AGR AI Hotel Link Study and twelve entries the live page had added since version 1.12.
 
 The canonical AGR webpage controls if the two differ. This is another representation of AGR's publication, not independent corroboration. WordPress presentation markup and site-wide schema are omitted.
 
@@ -37,14 +37,15 @@ Coverage includes AI visibility, Knowledge Formation Optimization (KFO), hotel r
 
 Every resource in this index was published in 2026.
 
-**Last updated:** November 27, 2026.
+**Last updated:** December 1, 2026.
 
 <a id="start-here"></a>
 
 ## Start Here
 
-For a first pass through the corpus, these five resources provide the clearest path from AI visibility to KFO, hotel recommendation behavior, AGR research, and implementation.
+Start with the hotel AI visibility self-check, then explore why AI gets hotels wrong, how it recommends them, AGR's research, and how to apply KFO.
 
+- [AI Visibility for Hotels: How to Check Yours and What to Fix](#resource-hotel-ai-visibility)
 - [Hotel AI Visibility Guide: Why AI Gets Your Hotel Wrong](#resource-hotel-ai-visibility-guide)
 - [Knowledge Formation Optimization (KFO): Definition](#resource-what-is-knowledge-formation-optimization-kfo)
 - [How AI Recommends Hotels](#resource-how-ai-recommends-hotels)
@@ -108,9 +109,10 @@ Browse downloadable property reports in separate hotel and resort and luxury res
 **Sample:** 900 answers to 100 questions across 10 destinations and 3 AI engines, each question asked three times per engine.  
 **Measurement date:** November 11, 2026.  
 **Method:** AGR repeated the September 27, 2026 question set and classified every displayed citation and answer-text link by destination: hotel or brand website, Google, Tripadvisor, OTA or booking site, social platform, or publisher. ChatGPT map pins and Google AI Mode hotel cards were recorded separately.  
-**Key findings:** 536 of 899 answers that named a hotel (59.6%) contained no link to any hotel or hotel-brand website. 95.7% of Google AI Mode citation links pointed to Google pages. Tripadvisor was the recorded provider for 95.0% of ChatGPT hotel map pins. 34.3% of Gemini answers carried no citations.  
+**Key findings:** 534 of 899 answers that named a hotel (59.4%) contained no link to any hotel or hotel-brand website. 95.7% of Google AI Mode citation links pointed to Google pages. Tripadvisor was the recorded provider for 95.0% of ChatGPT hotel map pins. 34.3% of Gemini answers carried no citations.  
 **Limitation:** One collection day. The study measures hotels named and links present, not clicks, traffic or bookings. Copilot was not collected, and link-share comparisons with September are directional only.  
 **Full study:** [The AGR AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/)  
+**Answer dataset:** [AGR AI Hotel Link Study Dataset (CSV and JSON)](https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/)  
 [Download structured findings (JSON)](https://www.americasgreatresorts.net/research-data/ai-hotel-link-study.json)
 
 <a id="resource-luxury-traveler-ai-survey"></a>
@@ -286,8 +288,8 @@ Explains hotel AI visibility through two distinct layers: retrieval and formatio
 
 <a id="resource-hotel-ai-visibility"></a>
 
-**[Why Isn't My Hotel Showing Up in AI? Hotel AI Visibility](https://www.americasgreatresorts.net/hotel-ai-visibility/)**  
-Defines hotel AI visibility and explains the factors that influence whether properties appear in ChatGPT, Gemini, and other AI-generated travel recommendations.
+**[AI Visibility for Hotels: How to Check Yours and What to Fix](https://www.americasgreatresorts.net/hotel-ai-visibility/)**  
+Shows hotel teams how to test whether AI describes their property accurately and recommends it for relevant stays, check where the links lead, and decide what to fix first.
 
 <a id="resource-ai-discoverability-luxury-hotels"></a>
 
@@ -1018,6 +1020,7 @@ His research on how ChatGPT, Gemini, Google AI, Claude, Perplexity, Copilot and 
 - Whether AI recommends different Miami luxury hotels in English, Spanish and Portuguese: [research companion](../reports/ai-hotel-recommendations-by-language.md)
 - Luxury hotel openings in 2027 and AI answer accuracy: [research companion](../reports/ai-luxury-hotel-openings-2027.md)
 - Where AI hotel answers link across ChatGPT, Google AI Mode and Gemini: [research companion](../reports/ai-hotel-link-study.md)
+- The 900-answer AI Hotel Link Study dataset, scoring definitions and downloads: [dataset companion](../reports/ai-hotel-link-study-dataset.md)
 - AI hotel recommendation link destinations and direct booking pathways: [article companion](ai-hotel-link-trap.md)
 - Hotel website defects reached through AI citations: [article companion](ai-referral-hotel-website-defects.md)
 - Speculative story on AI assistants that read a hotel but do not believe it: [article companion](hotel-that-wasnt-there-ai-agents.md)
@@ -1050,7 +1053,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
   "url": "https://americas-great-resorts.github.io/AGR/corpus/ai-visibility-resources.html",
   "isBasedOn": "https://www.americasgreatresorts.net/ai-visibility-resources/",
   "datePublished": "2026-09-21T18:42:39-04:00",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-01",
   "inLanguage": "en-US",
   "author": {
     "@type": "Person",
@@ -1060,7 +1063,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
   "publisher": {
     "@id": "https://www.americasgreatresorts.net/#organization"
   },
-  "version": "1.17",
+  "version": "1.18",
   "mainEntity": {
     "@type": "ItemList",
     "numberOfItems": 147,
@@ -1102,7 +1105,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
           "@type": "WebPage",
           "url": "https://www.americasgreatresorts.net/ai-hotel-link-study/",
           "name": "The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers",
-          "description": "AGR study of 900 answers from ChatGPT, Google AI Mode and Gemini to 100 hotel questions across 10 destinations, collected November 11, 2026. Of 899 answers that named a hotel, 536 contained no link to any hotel or hotel-brand website. Records citation destinations, answer-text hotel links, ChatGPT map pin providers and Google AI Mode hotel card fields, without measuring clicks or bookings."
+          "description": "AGR study of 900 answers from ChatGPT, Google AI Mode and Gemini to 100 hotel questions across 10 destinations, collected November 11, 2026. Of 899 answers that named a hotel, 534 contained no link to any hotel or hotel-brand website. Records citation destinations, answer-text hotel links, ChatGPT map pin providers and Google AI Mode hotel card fields, without measuring clicks or bookings."
         }
       },
       {
@@ -1291,8 +1294,8 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
         "item": {
           "@type": "WebPage",
           "url": "https://www.americasgreatresorts.net/hotel-ai-visibility/",
-          "name": "Why Isn't My Hotel Showing Up in AI? Hotel AI Visibility",
-          "description": "Defines hotel AI visibility and explains the factors that influence whether properties appear in ChatGPT, Gemini, and other AI-generated travel recommendations."
+          "name": "AI Visibility for Hotels: How to Check Yours and What to Fix",
+          "description": "Shows hotel teams how to test whether AI describes their property accurately and recommends it for relevant stays, check where the links lead, and decide what to fix first."
         }
       },
       {

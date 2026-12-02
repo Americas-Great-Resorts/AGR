@@ -4,6 +4,7 @@ title: "Reports"
 
 # Reports
 
+- [AI Hotel Link Study Dataset | 900 AI Answers | AGR](ai-hotel-link-study-dataset.md)
 - [AI Hotel Recommendations: Where the Links Go | AGR Study](ai-hotel-link-study.md)
 - [AI Hotel Recommendations: Who Gets the Link?](ai-hotel-recommendation-links.md)
 - [AI Hotel Recommendations in English, Spanish and Portuguese: A Miami Study](ai-hotel-recommendations-by-language.md)
