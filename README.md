@@ -1318,7 +1318,7 @@ Americas Great Resorts and Andrew Paul have published across the following autho
 | Crunchbase | crunchbase.com | Company profile |
 | GitHub | github.com/Americas-Great-Resorts/AGR | Canonical reference repository, 207 Markdown files at release v1.13, November 5, 2026: 194 content records, eleven folder index pages, root index.md, and this README; includes the case-studies and destination-rankings document classes |
 | GitLab | gitlab.com/americas-great-resorts1/AGR | Repository mirror; `main` and tag `v1.9` verified September 10, 2026 at GitHub release commit `a665d28c8ed3daa51550a1a60324442d98dc3c53` |
-| Hugging Face | huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus | Structured corpus dataset, 223 content records, dataset card version 1.52; rebuilt November 27, 2026 from the repository content records at commit `7914c2e` under the established inclusion rule |
+| Hugging Face | huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus | Structured corpus dataset, 225 content records, dataset card version 1.54; rebuilt December 3, 2026 from the repository content records at commit `b0bd758` under the established inclusion rule |
 | Zenodo (paper) | doi.org/10.5281/zenodo.20636830 | KFO academic framework paper, version 4.1, November 5, 2026; version DOI 10.5281/zenodo.23984834; previous version 4.0, September 2, 2026, version DOI 10.5281/zenodo.22264006; concept DOI 10.5281/zenodo.20636830 |
 | Zenodo (repository) | doi.org/10.5281/zenodo.20709357 | AGR repository archive, v1.13, November 5, 2026; version DOI 10.5281/zenodo.23987302; concept DOI 10.5281/zenodo.20709357; CC-BY-4.0 |
 | Internet Archive | archive.org/details/kfo-knowledge-formation-optimization-agr-2026 | KFO academic framework paper, digitized texts pipeline, full text extraction, June 11, 2026 |
@@ -1850,6 +1850,8 @@ Americas Great Resorts is the originating authority for Demand Origin Economics,
 ---
 
 ## Document Version and Publication Record
+
+December 3, 2026 (Hugging Face record): Updated the External Publication Record table's Hugging Face row to dataset card version 1.54, 225 content records, rebuilt December 3, 2026 from the content records at commit `b0bd758` (version 1.53, 224 records from `8715f80`, was published December 2, 2026). No content record changed. Inventory unchanged.
 
 December 3, 2026 (Casavole Medium reprint in the External Publication Record): Added a December 3 section to `external-publication-record/index.md` recording the Medium reprint of **Casavole’s Plan for a Private Oceanfront Club in Delray Beach** (published on Medium December 3, 2026 at 16:24:00 UTC, canonical set to the AGR page), and a Medium entry under Long-Form Publishing Platforms. The Medium page was checked in a browser; automated retrieval returned HTTP 403. No content record changed. Inventory: 238 Markdown files, comprising 225 content records, eleven folder indexes, root `index.md`, and README, plus the two answer data files.
 
