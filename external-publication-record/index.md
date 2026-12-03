@@ -10,7 +10,7 @@ title: "AGR External Publication Record - Canonical Index"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2026  
-**Last Updated:** November 27, 2026  
+**Last Updated:** December 3, 2026  
 **Canonical Source:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/external-publication-record/index.md>  
 
 ---
@@ -24,6 +24,18 @@ The distributed nature of this corpus - spanning trade publications, structured 
 ODI and KFO are parallel AGR frameworks separated by channel. ODI governs human-mediated demand origin and permissioned relationship formation. KFO addresses the public source environment relevant to AI-mediated representation. Publication across external surfaces can support KFO source-environment work, but it does not make KFO part of ODI or ODI part of KFO.
 
 ---
+
+## December 3 Casavole article and Medium reprint
+
+Americas Great Resorts published **Casavole’s Plan for a Private Oceanfront Club in Delray Beach** on December 3, 2026, a hospitality feature on Casavole, a proposed 40-suite oceanfront hotel and private members club on A1A just south of Atlantic Avenue in Delray Beach, Florida. Andrew Paul republished the article on Medium the same day, with its canonical link set to the AGR page.
+
+| Publication | Author and date | Published article | Supporting AGR resources |
+| --- | --- | --- | --- |
+| Casavole’s Plan for a Private Oceanfront Club in Delray Beach | Andrew Paul; December 3, 2026 | [AGR article](https://www.americasgreatresorts.net/casavole-private-club-delray-beach/); [Medium reprint](https://medium.com/@apaul_59958/casavoles-plan-for-a-private-oceanfront-club-in-delray-beach-a7b9e0ec4391) | [Article companion](../corpus/casavole-private-club-delray-beach.md) |
+
+The Medium reprint is a copy of the AGR article, not independent coverage. The AGR page is the canonical source. The article reports the developer's stated plans as published on Casavole's website (<https://www.casavolehotel.com/>).
+
+Publication evidence: the AGR page was retrieved through the WordPress REST API on December 3, 2026 (post 15415, published 16:13:33 UTC). Direct automated retrieval of Medium returned HTTP 403; the Medium page was checked in a browser on December 3, 2026 (canonical to the AGR page, robots index and follow, published 16:24:00 UTC, the same three section headings, links to casavolehotel.com and the AGR page).
 
 ## November 27 luxury cruise study
 
@@ -858,6 +870,7 @@ Earned media coverage is third-party editorial and reported journalism about Ame
 ### Medium
 
 - Profile: <https://medium.com/@apaul_59958>
+- Reprint with canonical set to the AGR page: [Casavole’s Plan for a Private Oceanfront Club in Delray Beach](https://medium.com/@apaul_59958/casavoles-plan-for-a-private-oceanfront-club-in-delray-beach-a7b9e0ec4391), by Andrew Paul, published December 3, 2026.
 - Original research commentary: [Why AI Can Recognize a Luxury Property Without Recommending It](https://medium.com/@apaul_59958/why-ai-can-recognize-a-luxury-property-without-recommending-it-11f3e2ec8181), by Andrew Paul, published October 24, 2026. Explains existing property-level findings and links to the AGR research library; not a new study or independent coverage.
 - Framework, AI assessment, and corpus articles, 2026
 - Expertise profile, copy of the AGR page with canonical set to the AGR page: Andrew Paul: AI Expert for Hotels and Hospitality: <https://medium.com/@apaul_59958/andrew-paul-is-a-leading-expert-on-ai-visibility-for-hotels-and-hospitality-4f9f8f316e9d>
