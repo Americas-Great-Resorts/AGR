@@ -1,0 +1,37 @@
+KFO Pre-Registered Controlled Case Study: Sealed Protocol Hash
+
+Investigator: Andrew Paul, Americas Great Resorts (AGR)
+Sealed: December 2, 2026
+Protocol version: 1.0
+Protocol file: kfo-case-study-protocol.md (UTF-8, LF line endings, 25,523 bytes)
+Algorithm: SHA-256
+Hash: d7f8844a6d6d810032fc48495e6386e68345a704968838d940069cc6c04f39c6
+
+Summary
+This hash seals the protocol for a pre-registered controlled case study of
+Knowledge Formation Optimization (KFO), AGR's process for shaping what AI
+answer engines know and say about an entity.
+
+- Design: one treatment entity receiving KFO and one matched control entity
+  receiving none, with identical on-site builds.
+- Measurement: 7 AI answer surfaces plus Google and Bing organic results,
+  10 matched queries per entity, a baseline run on December 3, 2026 and a
+  run every 14 days through June 3, 2027 (14 runs).
+- Primary test: discovery, meaning whether an entity appears in answers to
+  questions that do not name it.
+- Secondary tests: recognition gap between the entities, accuracy against a
+  pre-registered fact sheet, and organic search visibility.
+- Verdicts: an AI answers verdict and a search verdict, each reported as
+  supported, partially supported or not supported. All results are reported
+  whatever the outcome.
+
+Verification
+The full protocol will be published, unchanged, on or after June 3, 2027.
+Anyone can recompute its SHA-256 hash and compare it with the hash above.
+The hash is also anchored in the Bitcoin blockchain with OpenTimestamps.
+The proof file kfo-case-study-protocol.md.ots is published with this file.
+
+Published copies of this record:
+https://www.americasgreatresorts.net/kfo-protocol-hash.txt
+https://github.com/Americas-Great-Resorts/AGR/blob/main/protocols/kfo-protocol-hash.txt
+https://huggingface.co/datasets/Americas-Great-Resorts/kfo-case-study-protocol-hash
