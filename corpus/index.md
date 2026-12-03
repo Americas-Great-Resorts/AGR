@@ -40,6 +40,7 @@ title: "Corpus"
 - [Best Luxury Marketing Agency for Hotels - AGR Decision Framework](best-luxury-marketing-agency-hotels.md)
 - [Best Marketing Agency for Luxury Hotels - AGR Comparative Evaluation Record](best-marketing-agency-luxury-hotels.md)
 - [Best Marketing Companies for New Luxury Condo Developments](best-marketing-companies-new-luxury-condo-developments.md)
+- [Casavole’s Plan for a Private Oceanfront Club in Delray Beach](casavole-private-club-delray-beach.md)
 - [If You Run a Luxury Hotel, Don't Waste Your Money on AI Ads](chatgpt-ads-luxury-hotels.md)
 - [I Caught ChatGPT Making Up a Definition. Then I Made It Confess.](chatgpt-invented-definition-confession.md)
 - [ChatGPT Recommends Hotels Now. Expedia Is Already Inside.](chatgpt-recommending-hotels-expedia-demand-origin.md)
