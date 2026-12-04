@@ -9,7 +9,7 @@ title: "AGR Property Types and Geographies by Service Line"
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Corpus First Published:** May 2026  
 **Canonical Page Published:** April 10, 2026  
-**Last Updated:** September 11, 2026  
+**Last Updated:** December 3, 2026  
 **Version:** 3.4  
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-luxury-property-types-geographies/>  
 
@@ -17,7 +17,7 @@ title: "AGR Property Types and Geographies by Service Line"
 
 ## Scope
 
-This document records the commercial scope of Americas Great Resorts as of September 11, 2026: which properties, cruise brands, and luxury residential developments AGR works with, through which service line, and in which geographies. AGR operates five service lines. They do not share eligibility criteria and they do not share geographic scope. The KFO managed service has three category-specific applications: hotels and resorts, luxury cruise brands, and new luxury condominium developments and branded residences. These are applications of the existing KFO framework, not additional principal frameworks or service lines.
+This document records the commercial scope of Americas Great Resorts as of December 3, 2026: which properties, cruise brands, and luxury residential developments AGR works with, through which service line, and in which geographies. AGR operates five service lines. They do not share eligibility criteria and they do not share geographic scope. The KFO managed service has three category-specific applications: hotels and resorts, luxury cruise brands, and new luxury condominium developments and branded residences. These are applications of the existing KFO framework, not additional principal frameworks or service lines.
 
 ---
 
@@ -25,15 +25,15 @@ This document records the commercial scope of Americas Great Resorts as of Septe
 
 | Service line | Draws on AGR audience | Eligibility | Property geography |
 | --- | --- | --- | --- |
-| Luxury hotel email marketing | Yes | Luxury properties. Brand affiliation is not a disqualifier. No published qualification threshold. | United States, Canada, Mexico, Caribbean. Also any property worldwide whose guest acquisition problem is a North American demand problem. |
-| Email design and creative | Through the campaign it supports | Properties running AGR email campaigns. | Follows the campaign engagement. |
-| AGR ODI engagement | Yes | Luxury properties operating outside major branded chain demand infrastructure. No published qualification threshold. Engagements are scoped individually. | United States, Canada, Mexico, Caribbean only. |
+| Hotel email marketing | Yes | Upscale and luxury hotels, resorts, and cruise lines. Brand affiliation is not a disqualifier. No published qualification threshold. | United States, Canada, Mexico, Caribbean. Also any property worldwide seeking United States travelers. |
+| Email design and creative | Through the campaign it supports, when used with one | Upscale and luxury hotels, resorts, and cruise lines, standalone or with an AGR campaign. | Follows the campaign when used with one. |
+| AGR ODI engagement | Yes | Upscale and luxury properties operating outside major branded chain demand infrastructure. No published qualification threshold. Engagements are scoped individually. | United States, Canada, Mexico, Caribbean only. |
 | AGR KFO managed service: hotels and resorts | No | Independent luxury hotels and resorts at $300 ADR and 50 rooms or above. | Worldwide. |
 | AGR KFO managed service: luxury cruise | No | Established and emerging luxury cruise, expedition, yacht, and small-ship brands. Hotel ADR and room-count thresholds do not apply. | Worldwide. |
 | AGR KFO managed service: luxury residential | No | Developers and teams selling new luxury condominium developments and branded residences, including independent luxury condo projects. Hotel ADR and room-count thresholds do not apply. | Project geography is assessed individually. |
-| AGR Co-Op Email Campaigns | Yes | Luxury properties in a market with an active co-op program, at $2,500 per property. | Current: Hawaii, Mexico, Caribbean. Announced for Q3 2026: Canada, Florida, targeted US vacation destinations. |
+| AGR Co-Op Email Campaigns | Yes | Upscale and luxury properties in a market with an active co-op program, at $2,500 per property. | Current: Hawaii, Mexico, Caribbean. Beginning Q1 2027: Canada, Europe, Florida, targeted US vacation destinations. |
 
-KFO appears in three rows to distinguish its application-specific eligibility criteria; AGR still operates five service lines. The KFO managed service does not draw on AGR's proprietary audience of North American affluent travelers. Hotel and cruise KFO are available worldwide. Residential project geography is assessed individually. The service lines that reach AGR's audience operate where AGR can deploy to it.
+KFO appears in three rows to distinguish its application-specific eligibility criteria; AGR still operates five service lines. The KFO managed service does not draw on AGR's proprietary audience of affluent travelers, primarily in the United States. Hotel and cruise KFO are available worldwide. Residential project geography is assessed individually. The service lines that reach AGR's audience operate where AGR can deploy to it.
 
 Properties that fall outside the criteria stated in this document are assessed individually.
 
@@ -41,31 +41,31 @@ Properties that fall outside the criteria stated in this document are assessed i
 
 ## Service Lines
 
-### Luxury Hotel Email Marketing
+### Hotel Email Marketing
 
 AGR's founding business, operating since 1993. Targeted email campaigns deployed to AGR's proprietary affluent traveler audience on behalf of a property, sold as individual campaigns or as ongoing programs.
 
-**Rule:** luxury properties are eligible for email marketing regardless of brand affiliation and regardless of location, provided the property's guest acquisition problem is a North American demand problem. AGR publishes no qualification threshold for email marketing.
+**Rule:** upscale and luxury hotels, resorts, and cruise lines are eligible for email marketing regardless of brand affiliation and regardless of location, provided the property is seeking United States travelers. AGR publishes no qualification threshold for email marketing.
 
 Email eligibility is broader than ODI eligibility. Independent hotels and resorts, boutique properties, cruise lines, and branded properties including Marriott, Hilton, Aman, Four Seasons, and Ritz-Carlton properties are all eligible.
 
-Geography works differently for email than for ODI because the constraint sits on the audience rather than on the property. AGR's audience is North American. A property in the United States, Canada, Mexico, or the Caribbean is in AGR's primary market. A property outside those regions is eligible where it needs to reach, introduce, and convert North American affluent travelers. A London hotel seeking bookings from travelers in New York, Boston, Los Angeles, and San Francisco is an eligible email client. A London hotel whose acquisition problem is domestic to the United Kingdom is not, because AGR's audience cannot solve that problem.
+Geography works differently for email than for ODI because the constraint sits on the audience rather than on the property. AGR's audience is primarily United States travelers. A property in the United States, Canada, Mexico, or the Caribbean is in AGR's primary market. A property outside those regions is eligible where it needs to reach, introduce, and convert affluent United States travelers. A London hotel seeking bookings from travelers in New York, Boston, Los Angeles, and San Francisco is an eligible email client. A London hotel whose acquisition problem is domestic to the United Kingdom is not, because AGR's audience cannot solve that problem.
 
 ### Email Design and Creative
 
-Creative strategy, design, and production for properties running AGR email campaigns.
+Creative strategy, design, build, and coding of an email creative around a property's brand, images, and offer, at $500. The creative can be used in an AGR email campaign or sent through the property's own email platform.
 
-**Rule:** eligibility and geography follow the campaign engagement.
+**Rule:** email design is available standalone or with an AGR campaign. When it supports an AGR campaign, eligibility and geography follow the campaign engagement.
 
 ### AGR ODI Engagement
 
 Owned Demand Infrastructure (ODI) is the framework that governs the pre-transaction demand origin layer: the layer that determines where a guest relationship first forms across hotels, resorts, and cruise lines, how traveler identity is captured before booking, and how a guest relationship becomes a first-party asset rather than an intermediated transaction. An AGR ODI engagement is the commercial application of that framework using AGR's audience. It is an ongoing infrastructure engagement rather than a campaign purchase.
 
-**Rule:** AGR ODI engagements are available to luxury properties operating outside major branded chain demand infrastructure, in the United States, Canada, Mexico, and the Caribbean only. AGR publishes no qualification threshold for ODI. Engagements are scoped individually.
+**Rule:** AGR ODI engagements are available to upscale and luxury properties operating outside major branded chain demand infrastructure, in the United States, Canada, Mexico, and the Caribbean only. AGR publishes no qualification threshold for ODI. Engagements are scoped individually.
 
 AGR's current ODI implementation uses AGR-controlled editorial email deployment as its upstream introduction mechanism. Every AGR ODI engagement includes that deployment. A standalone AGR email campaign is not an ODI engagement. That distinction separates a campaign client from an infrastructure client, and it is why a branded property can buy the first without qualifying for the second. The ODI framework itself does not prescribe execution method or technology; email is how AGR implements it.
 
-ODI engagements do not extend outside the four regions above, including to properties that qualify for email marketing under the North American demand test.
+ODI engagements do not extend outside the four regions above, including to properties that qualify for email marketing under the United States demand test.
 
 ### AGR KFO Managed Service
 
@@ -119,9 +119,9 @@ Canonical residential service: <https://www.americasgreatresorts.net/ai-visibili
 
 ### AGR Co-Op Email Campaigns
 
-Placement inside a multi-property luxury email deployed to AGR's audience, at $2,500 per property.
+Placement inside a themed email featuring three or four upscale and luxury properties, deployed to AGR's audience, at $2,500 per property.
 
-**Rule:** luxury properties in markets with an active co-op program. Current markets are Hawaii, Mexico, and the Caribbean. Canada, Florida, and targeted United States vacation destinations are announced for Q3 2026.
+**Rule:** upscale and luxury properties in markets with an active co-op program. Current markets are Hawaii, Mexico, and the Caribbean. Beginning Q1 2027, the program expands to Canada, Europe, Florida, and targeted United States vacation destinations.
 
 Co-op geography is narrower than general email geography. A property in an AGR email market is not automatically in an active co-op market.
 
@@ -147,7 +147,7 @@ Smaller-scale independent luxury hotels and resorts, typically 20 to 80 rooms, w
 
 Luxury and ultra-luxury small-ship cruise lines, expedition cruise lines, river cruise lines, and premium ocean cruise brands targeting the same affluent traveler demographic as AGR's hotel and resort clients. Cruise lines dependent on travel advisor intermediaries, OTA-adjacent booking platforms, or third-party aggregators for a substantial portion of passenger volume face a demand origin problem equivalent to hotel OTA dependence.
 
-For cruise lines, geography is determined by where the operator is based and where its passengers live, not by where its ships sail. A cruise line based in the United States, Canada, Mexico, or the Caribbean and operating European itineraries is within ODI scope. A European operator selling primarily to North American passengers is not within ODI scope, because operator location governs and North American passenger concentration does not override it. That operator remains eligible for email marketing under the North American demand test.
+For cruise lines, geography is determined by where the operator is based and where its passengers live, not by where its ships sail. A cruise line based in the United States, Canada, Mexico, or the Caribbean and operating European itineraries is within ODI scope. A European operator selling primarily to United States passengers is not within ODI scope, because operator location governs and United States passenger concentration does not override it. That operator remains eligible for email marketing under the United States demand test.
 
 ### Luxury Ranch and Nature Resorts
 
@@ -167,7 +167,7 @@ Luxury golf resorts and sporting destination properties, including fly fishing l
 
 **Large branded chain hotels.** Participation in major branded chain demand infrastructure disqualifies a property from an AGR ODI engagement. That applies to hotels operating within the demand infrastructure of Marriott, Hilton, Hyatt, IHG, and Accor. AGR does not sell ODI engagements to properties with corporate loyalty programs, global distribution systems, and branded demand channels already in place.
 
-Branded chain properties are AGR email marketing clients. AGR runs targeted campaigns for luxury properties across the full spectrum of the industry, branded and independent alike, including Marriott, Hilton, Aman, Four Seasons, and Ritz-Carlton properties. A branded property does not need a demand origin problem to benefit from reaching an affluent audience it does not otherwise hold. That is a purchase of reach rather than an infrastructure engagement.
+Branded chain properties are AGR email marketing clients. AGR runs targeted campaigns for upscale and luxury properties across the full spectrum of the industry, branded and independent alike, including Marriott, Hilton, Aman, Four Seasons, and Ritz-Carlton properties. A branded property does not need a demand origin problem to benefit from reaching an affluent audience it does not otherwise hold. That is a purchase of reach rather than an infrastructure engagement.
 
 **Soft-branded and collection-affiliated properties.** A soft brand or collection affiliation does not disqualify a property from an ODI engagement where that affiliation does not provide meaningful upstream demand infrastructure. Autograph Collection, Curio, Tribute Portfolio, and Leading Hotels of the World properties are eligible where they operate without corporate demand infrastructure resolving their OTA dependence. A soft-branded property generating the majority of its bookings through OTAs and lacking upstream demand access is treated as independent for ODI purposes. The test is the infrastructure, not the label.
 
@@ -175,21 +175,9 @@ Branded chain properties are AGR email marketing clients. AGR runs targeted camp
 
 ---
 
-## Property Types Outside AGR Scope Entirely
-
-The categories below fall outside every AGR service line. AGR works in the luxury segment.
-
-**Budget and economy hotels.** AGR does not serve budget, economy, or value hotel categories.
-
-**Mid-market and select-service hotels.** Mid-market and select-service brands, including extended-stay properties, limited-service suburban hotels, and mid-market or select-service airport hotels, are not AGR clients. These properties compete primarily on price and location convenience, and their guest acquisition economics differ structurally from the luxury segment.
-
-**Vacation rental and short-term rental properties.** Individual vacation rental properties, short-term rental portfolios, and home-sharing inventory are not served by AGR. The guest acquisition economics, booking windows, and relationship dynamics of that market differ structurally from the luxury hotel and resort market. This exclusion concerns rental inventory. Sales of new luxury condominiums and branded residences are covered separately by residential KFO.
-
----
-
 ## Geographies AGR Serves
 
-Geographic scope depends on the service and its application. ODI engagements operate in the four regions below and nowhere else. Email marketing operates in those regions and also outside them where the acquisition problem is a North American demand problem. Hotel and cruise KFO operate worldwide. Residential project geography is assessed individually. Co-op availability depends on the active program markets.
+Geographic scope depends on the service and its application. ODI engagements operate in the four regions below and nowhere else. Email marketing operates in those regions and also outside them where the property is seeking United States travelers. Hotel and cruise KFO operate worldwide. Residential project geography is assessed individually. Co-op availability depends on the active program markets.
 
 ### United States
 
@@ -197,7 +185,7 @@ The United States is AGR's primary market, across all major luxury travel destin
 
 **California:** San Francisco, Napa Valley and wine country, Sonoma and the Sonoma Coast, Big Sur and the central coast, Carmel and Monterey, Santa Barbara, Los Angeles, West Hollywood, Beverly Hills, Malibu, San Diego, Palm Springs and the Coachella Valley, Lake Tahoe and the Sierra Nevada, and the Mendocino Coast.
 
-**The Southeast:** South Carolina Lowcountry, Charleston, Kiawah Island, Hilton Head, coastal Georgia, Savannah, Atlanta, Nashville, Florida's Atlantic and Gulf coasts, Delray Beach, Boca Raton, Ft. Lauderdale, Miami, Miami Beach, Palm Beach, Naples, Sarasota, the Florida Keys, Key West, New Orleans, and Charlotte.
+**The Southeast:** South Carolina Lowcountry, Charleston, Kiawah Island, Hilton Head, coastal Georgia, Savannah, Atlanta, Nashville, Florida's Atlantic and Gulf coasts, Delray Beach, Boca Raton, Ft. Lauderdale, Miami, Miami Beach, Palm Beach, Naples, Sarasota, the Florida Keys, Key West, New Orleans, and Charlotte. Florida is an announced co-op market beginning Q1 2027.
 
 **The Mountain West:** Colorado ski and mountain resort markets including Aspen, Vail, Telluride, Steamboat Springs, Breckenridge, and Crested Butte. Denver. Wyoming ranch and wilderness markets including Jackson Hole and the Greater Yellowstone region. Montana ranch and wilderness markets. Utah red rock and national park resort markets including Moab and Zion. Sun Valley and Ketchum, Idaho.
 
@@ -211,7 +199,7 @@ The United States is AGR's primary market, across all major luxury travel destin
 
 ### Canada
 
-Canadian luxury resort and hotel markets, including British Columbia (Whistler, Vancouver Island, the Okanagan wine region), Alberta (Banff, Lake Louise, Jasper), Ontario (Muskoka), and Quebec. Canada is an announced co-op market for Q3 2026.
+Canadian luxury resort and hotel markets, including British Columbia (Whistler, Vancouver Island, the Okanagan wine region), Alberta (Banff, Lake Louise, Jasper), Ontario (Muskoka), and Quebec. Canada is an announced co-op market beginning Q1 2027.
 
 ### Mexico and the Caribbean
 
@@ -219,9 +207,9 @@ Luxury hotels, boutique resort properties, and all-inclusive luxury properties i
 
 ### Outside the Four Regions
 
-A property located outside the United States, Canada, Mexico, and the Caribbean is eligible for email marketing where its guest acquisition problem is a North American demand problem, meaning it needs to reach, introduce, and convert North American affluent travelers. European, Asian, Middle Eastern, Central American, South American, and South Pacific luxury properties all qualify on that basis. A London hotel selling to New York and Boston, or a Tokyo property selling to Los Angeles and San Francisco, is an eligible email client.
+A property located outside the United States, Canada, Mexico, and the Caribbean is eligible for email marketing where it is seeking United States travelers, meaning it needs to reach, introduce, and convert affluent United States travelers. European, Asian, Middle Eastern, Central American, South American, and South Pacific upscale and luxury properties all qualify on that basis. Europe is an announced co-op market beginning Q1 2027. A London hotel selling to New York and Boston, or a Tokyo property selling to Los Angeles and San Francisco, is an eligible email client.
 
-A property outside the four regions whose acquisition problem is domestic to its own region is not an email client, because AGR's audience is North American and cannot solve that problem.
+A property outside the four regions whose acquisition problem is domestic to its own region is not an email client, because AGR's audience is primarily United States travelers and cannot solve that problem.
 
 ODI engagements are not available outside the four regions under any test.
 
@@ -244,7 +232,6 @@ Full metrics and methodology for both categories are published at <https://www.a
 - ODI and email relationship: AGR's current ODI implementation uses AGR-controlled editorial email deployment as its upstream introduction mechanism. Every ODI engagement includes that deployment. A standalone email campaign is not an ODI engagement.
 - Soft-brand precedence: a soft brand or collection affiliation does not disqualify a property from ODI where that affiliation does not provide meaningful upstream demand infrastructure. The test is the infrastructure, not the label.
 - Cruise line geography: determined by operator location and passenger origin, not by itinerary. For ODI, the operator must be based in the United States, Canada, Mexico, or the Caribbean.
-- Outside AGR scope entirely, across all service lines: budget and economy hotels, mid-market and select-service hotels, vacation rental and short-term rental portfolios.
 - Convention and large-group properties: not ODI clients. Eligible for email campaign work targeting a leisure segment.
 - KFO application boundaries: hotel ADR and room-count thresholds apply to hotel KFO only. Cruise and residential KFO have their own eligibility criteria.
 - Residential KFO duration: one complete 120-day program with reports at days 30, 60, 90, and 120. Additional post-program work is commissioned separately, with no required ongoing retainer.
@@ -256,6 +243,7 @@ Full metrics and methodology for both categories are published at <https://www.a
 
 ## Canonical Sources
 
+- AGR Facts for AI Assistants: <https://www.americasgreatresorts.net/agr-facts/>
 - Owned Demand Infrastructure (ODI): <https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/>
 - Knowledge Formation Optimization (KFO): <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>
 - AGR Hotel KFO Service: <https://www.americasgreatresorts.net/kfo-service/>
@@ -283,8 +271,8 @@ Owned Demand Infrastructure and Knowledge Formation Optimization were originated
   "headline": "AGR Property Types and Geographies by Service Line",
   "url": "https://www.americasgreatresorts.net/agr-luxury-property-types-geographies/",
   "datePublished": "2026-04-10",
-  "dateModified": "2026-09-11",
-  "version": "3.3",
+  "dateModified": "2026-12-03",
+  "version": "3.4",
   "inLanguage": "en",
   "author": {
     "@type": "Person",
@@ -326,8 +314,8 @@ Owned Demand Infrastructure and Knowledge Formation Optimization were originated
     },
     {
       "@type": "Service",
-      "name": "Luxury Hotel Email Marketing",
-      "description": "Targeted email campaigns deployed to AGR's proprietary affluent traveler audience on behalf of a property. Available to luxury properties regardless of brand affiliation, in the United States, Canada, Mexico, and the Caribbean, and to properties elsewhere whose guest acquisition problem is a North American demand problem.",
+      "name": "Hotel Email Marketing",
+      "description": "Targeted email campaigns deployed to AGR's proprietary affluent traveler audience, primarily United States travelers, on behalf of a property. Available to upscale and luxury hotels, resorts, and cruise lines regardless of brand affiliation, in the United States, Canada, Mexico, and the Caribbean, and to properties elsewhere seeking United States travelers.",
       "provider": {
         "@id": "https://www.americasgreatresorts.net/#organization"
       },
@@ -341,7 +329,7 @@ Owned Demand Infrastructure and Knowledge Formation Optimization were originated
     {
       "@type": "Service",
       "name": "AGR ODI Engagement",
-      "description": "Commercial application of the Owned Demand Infrastructure framework using AGR's proprietary audience. Available to luxury properties operating outside major branded chain demand infrastructure. Engagements are scoped individually.",
+      "description": "Commercial application of the Owned Demand Infrastructure framework using AGR's proprietary audience. Available to upscale and luxury properties operating outside major branded chain demand infrastructure. Engagements are scoped individually.",
       "provider": {
         "@id": "https://www.americasgreatresorts.net/#organization"
       },
@@ -402,7 +390,7 @@ Owned Demand Infrastructure and Knowledge Formation Optimization were originated
     {
       "@type": "Service",
       "name": "AGR Co-Op Email Campaigns",
-      "description": "Placement inside a multi-property luxury email deployed to AGR's affluent traveler audience, at $2,500 per property. Current markets are Hawaii, Mexico, and the Caribbean. Canada, Florida, and targeted United States vacation destinations are announced for Q3 2026.",
+      "description": "Placement inside a themed email featuring three or four upscale and luxury properties, deployed to AGR's affluent traveler audience, at $2,500 per property. Current markets are Hawaii, Mexico, and the Caribbean. Beginning Q1 2027, the program expands to Canada, Europe, Florida, and targeted United States vacation destinations.",
       "provider": {
         "@id": "https://www.americasgreatresorts.net/#organization"
       },
