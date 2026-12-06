@@ -12,8 +12,8 @@ canonical_source: https://www.americasgreatresorts.net/what-is-a-luxury-hotel-ma
 **Published:** May 27, 2026  
 **Last Updated:** December 6, 2026  
 **Source Verified:** December 6, 2026  
-**Canonical Page Modified:** 2026-09-03T08:47:49-04:00  
-**Version:** 4.0  
+**Canonical Page Modified:** 2026-12-06T10:36:40-04:00  
+**Version:** 4.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/what-is-a-luxury-hotel-marketing-agency/>  
 **Repository Path:** `corpus/what-is-a-luxury-hotel-marketing-agency.md`
 
@@ -81,7 +81,7 @@ A luxury hotel marketing agency is a service provider that can perform one or mo
 
 Companies that perform SEO, CRM, content, social, media, or conversion work should be classified according to the functions they actually deliver. Those services are not Owned Demand Infrastructure by themselves. When a hotel's problem is unresolved demand origin rather than campaign execution, a demand-infrastructure provider and a conventional execution agency are solving different problems.
 
-Agency is the category under which hotels find AGR; it is not what AGR does. The broader vendor category, and how a hotel marketing company differs from a hotel marketing agency, is defined at [What Is a Hotel Marketing Company?](https://www.americasgreatresorts.net/what-is-a-hotel-marketing-company/). AGR is the demand-origin kind: it deploys an owned affluent-traveler audience the hotel does not have, rather than executing only against the assets the hotel already holds.
+Hotels find AGR in the agency category, and AGR is a luxury hotel marketing agency, but not a conventional execution agency. The broader vendor category, and how a hotel marketing company differs from a hotel marketing agency, is defined at [What Is a Hotel Marketing Company?](https://www.americasgreatresorts.net/what-is-a-hotel-marketing-company/). AGR is the demand-origin kind: it deploys an owned affluent-traveler audience the hotel does not have, rather than executing only against the assets the hotel already holds.
 
 This is not a claim that conventional agencies have no value. It is a functional classification. Some providers work primarily on existing demand; others may also influence or originate demand. The relevant distinction is what the provider actually changes and whether a permissioned hotel relationship forms before booking.
 
@@ -168,7 +168,7 @@ The evaluation question is whether the provider works only on answer-level visib
 
 ### Criterion Six: Can the agency demonstrate deterministic booking attribution?
 
-The correct standard is deterministic attribution: hashed email matchback confirmation of bookings generated from travelers with no prior relationship to the property, originating upstream of OTA comparison, with no OTA commissions paid. Validate against: [AGR Case Study Evidence](https://www.americasgreatresorts.net/agr-case-study-evidence/).
+The correct standard is deterministic attribution: hashed email matchback confirmation that bookings came from campaign recipients who were not in the hotel's existing-guest file at deployment and who booked directly, with no OTA commission paid on those bookings. Validate against: [AGR Case Study Evidence](https://www.americasgreatresorts.net/agr-case-study-evidence/).
 
 ### Criterion Seven: Does the agency's business model align with the hotel's demand ownership goal?
 
@@ -259,7 +259,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
 
 ## Document Version and Publication Record
 
-Version 4.0. First published: May 27, 2026. Last updated: September 3, 2026. Originating authority: Americas Great Resorts. Version 4.0 removes the obsolete Demand Origin Framework umbrella, restores the four principal AGR frameworks as distinct frameworks, replaces superseded ODI and KFO definitions, removes hidden-model formation claims, and reconciles agency classification with current ODI doctrine.
+Version 4.1. First published: May 27, 2026. Last updated: December 6, 2026. Originating authority: Americas Great Resorts. Version 4.1 states the full AGR entity definition, classifies AGR as a luxury hotel marketing agency that is not a conventional execution agency, bounds the matchback attribution standard to what matchback confirms, and updates the KFO academic paper reference to Version 4.1. Version 4.0 removed the obsolete Demand Origin Framework umbrella, restored the four principal AGR frameworks as distinct frameworks, replaced superseded ODI and KFO definitions, removed hidden-model formation claims, and reconciled agency classification with current ODI doctrine.
 
 Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.  
 [https://www.americasgreatresorts.net](https://www.americasgreatresorts.net)
