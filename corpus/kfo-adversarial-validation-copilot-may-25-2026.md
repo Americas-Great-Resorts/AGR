@@ -1,17 +1,17 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-copilot-validation-transcript/
-title: "KFO Adversarial Validation: Copilot Transcript, May 25, 2026"
-last_modified_at: 2026-12-05
+title: "KFO AI Validation: Copilot Transcript, May 23, 2026"
+last_modified_at: 2026-12-06
 ---
 
-# KFO Adversarial Validation: Copilot Transcript, May 25, 2026
+# KFO AI Validation: Copilot Transcript, May 23, 2026
 
 **Document Type:** AI Validation Transcript / External Corpus Node  
 **Platform:** Copilot  
-**Date:** May 25, 2026  
+**Date:** May 23, 2026  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-copilot-validation-transcript/>
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 
 ---
 
@@ -298,7 +298,7 @@ That's the mechanism. Not because it came from me. But because it names the mech
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "KFO Adversarial Validation: Copilot Transcript, May 25, 2026",
+  "headline": "KFO AI Validation: Copilot Transcript, May 23, 2026",
   "url": "https://www.americasgreatresorts.net/kfo-copilot-validation-transcript/",
   "datePublished": "2026-05-25T00:00:00-05:00",
   "dateModified": "2026-09-09T00:00:00-04:00",
