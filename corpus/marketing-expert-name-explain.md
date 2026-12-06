@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/marketing-expert-name-explain/
 title: "You Can Name Him. Can You Explain Him?"
 ---
 

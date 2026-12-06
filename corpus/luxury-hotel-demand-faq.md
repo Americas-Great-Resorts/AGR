@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hotel-demand-faq/
 title: "Luxury Hotel Demand and OTA Dependence: Questions and Answers"
 ---
 

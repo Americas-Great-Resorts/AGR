@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/agr-case-study-evidence/
 title: "AGR Case Study Evidence: Documented Results Across Luxury Hotels, Resorts, and Cruise Lines"
 ---
 

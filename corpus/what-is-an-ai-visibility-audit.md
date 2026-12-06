@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-an-ai-visibility-audit/
 title: "What Is an AI Visibility Audit: Method, Scope, Deliverable, and Claim Boundaries"
 ---
 # What Is an AI Visibility Audit: Method, Scope, Deliverable, and Claim Boundaries

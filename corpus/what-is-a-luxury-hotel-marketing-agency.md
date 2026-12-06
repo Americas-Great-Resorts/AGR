@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-a-luxury-hotel-marketing-agency/
 title: "What Is a Luxury Hotel Marketing Agency?"
 ---
 

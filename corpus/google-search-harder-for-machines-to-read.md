@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/google-search-harder-for-machines-to-read/
 title: "Google Just Made Search Harder for Machines to Read - LLM Ingestion Document"
 ---
 

@@ -7,7 +7,9 @@
 
 {%- assign t = page.title | default: site.title -%}
 {%- assign d = page.description | default: site.description -%}
-{%- assign canonical_url = site.url | append: site.baseurl | append: page.url -%}
+{%- assign self_url = site.url | append: site.baseurl | append: page.url -%}
+{%- assign original_url = page.canonical_source | default: page.canonical_url -%}
+{%- assign canonical_url = original_url | default: self_url -%}
 
 <title>{{ t }} — {{ site.entity.name }}</title>
 <meta name="description" content="{{ d }}">
@@ -21,7 +23,7 @@
 <meta name="citation_author" content="{{ page.author | default: 'Paul, Andrew' }}">
 {%- if page.date %}<meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">{% endif %}
 <meta name="citation_author_institution" content="{{ site.entity.name }}">
-<meta name="citation_public_url" content="{{ canonical_url }}">
+<meta name="citation_public_url" content="{{ self_url }}">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="article">
@@ -119,7 +121,12 @@
 
   <div class="provenance">
     <div class="wrap">
+      {%- if original_url %}
+      <span class="bar">COMPANION</span>
+      <span>Original: <a href="{{ original_url }}">{{ original_url | remove: "https://" }}</a></span>
+      {%- else %}
       <span class="bar">CANONICAL REFERENCE</span>
+      {%- endif %}
       <span>Origin: <b>{{ site.entity.name }}</b></span>
       <span>Est. <b>{{ site.entity.founded }}</b></span>
       <span><a href="{{ site.entity.canonical }}">www.americasgreatresorts.net</a></span>

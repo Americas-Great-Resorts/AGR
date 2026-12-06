@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility-score/
 title: "What a Hotel’s AI Visibility Score Can Actually Tell You"
 ---
 

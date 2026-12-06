@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility-market-split/
 title: "Hotel AI Visibility Market Split - LLM Ingestion Document"
 ---
 

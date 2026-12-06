@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/three-day-old-page-outranked-forbes/
 title: "A Three-Day-Old Page Outranked Forbes and Condé Nast: A Documented Google Ranking and Answer-Formation Instability Observation"
 ---
 

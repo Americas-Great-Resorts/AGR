@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/mckinsey-skift-ai-visibility-demand-ownership/
 title: "What McKinsey and Skift’s New Travel Research Means for AI Visibility and Demand Ownership"
 ---
 

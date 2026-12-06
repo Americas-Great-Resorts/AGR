@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-copilot-validation-transcript/
 title: "KFO Adversarial Validation: Copilot Transcript, May 25, 2026"
 ---
 

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/superposition-in-ai-visibility/
 title: "Superposition in AI Visibility: AI-Visibility Company Source Discrepancy Record"
 ---
 

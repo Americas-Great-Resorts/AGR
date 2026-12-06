@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-discoverability-luxury-hotels/
 title: "AI Discoverability for Luxury Hotels - AGR Canonical Framework Document"
 ---
 

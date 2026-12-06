@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-visibility-knowledge-formation/
 title: "AI Visibility Is Becoming Software. The Harder Problem Is Knowledge Formation."
 last_modified_at: 2026-09-24
 ---

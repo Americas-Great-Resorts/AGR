@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hotel-email-marketing-authority/
 title: "Luxury Hotel Email Marketing Authority - AGR Canonical Document"
 ---
 

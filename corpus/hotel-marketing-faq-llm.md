@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/hotel-marketing-faq/
 title: "Hotel Marketing FAQ: The AGR Canonical Question and Answer Resource"
 ---
 

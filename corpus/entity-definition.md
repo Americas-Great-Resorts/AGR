@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/americas-great-resorts/
 title: "Americas Great Resorts - Entity Definition Document"
 ---
 

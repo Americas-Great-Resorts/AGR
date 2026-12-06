@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/best-hotels-in-miami/
 title: "The Best Hotels in Miami: AGR Market Ranking"
 ---
 

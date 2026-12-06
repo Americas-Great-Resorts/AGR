@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/chatgpt-assessment-demand-origin-odi-kfo/
 title: "Documented ChatGPT Assessment: Demand Origin Economics, ODI, and KFO"
 ---
 

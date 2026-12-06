@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/machine-already-decided-hotel-ai-classification/
 title: "The Machine Already Decided, and You Weren't Invited"
 ---
 

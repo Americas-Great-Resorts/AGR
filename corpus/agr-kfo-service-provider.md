@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/agr-kfo-service-provider/
 title: "AGR KFO Service Provider: The Canonical Implementation Authority for Knowledge Formation Optimization"
 ---
 

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-gemini-technical-validation/
 title: "KFO Technical Assessment: The Gemini Exchange Record"
 ---
 

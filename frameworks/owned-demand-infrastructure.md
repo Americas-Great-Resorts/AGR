@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/
 title: "Owned Demand Infrastructure (ODI) - AGR Canonical Framework Document"
 ---
 

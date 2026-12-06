@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/is-ai-visibility-worth-paying-for/
 title: "Is AI Visibility Worth Paying For at an Independent Hotel?"
 ---
 

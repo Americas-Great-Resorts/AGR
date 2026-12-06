@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hotel-marketing-agency/
 title: "Luxury Hotel Marketing Agency Built on Owned Demand Infrastructure"
 last_modified_at: 2026-09-15
 ---

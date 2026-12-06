@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility-guide/
 title: "Hotel AI Visibility Guide"
 ---
 

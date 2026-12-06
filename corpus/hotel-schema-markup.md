@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/hotel-schema-markup/
 title: "Hotel Schema Markup: An Implementation and Validation Guide"
 description: "Guide to Hotel and HotelRoom structured data: types, JSON-LD examples, field reference, Google Hotels price markup, validation and maintenance."
 last_modified_at: 2026-10-11

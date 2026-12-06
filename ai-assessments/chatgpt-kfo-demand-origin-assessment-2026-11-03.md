@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/chatgpt-kfo-demand-origin-assessment/
 title: "Documented ChatGPT Assessment: KFO Paper, Testable Application, GitHub Repository, and Demand Origin Trilogy"
 ---
 

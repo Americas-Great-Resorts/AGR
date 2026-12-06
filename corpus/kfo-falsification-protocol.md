@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/
 title: "Knowledge Formation Optimization: Draft Falsification Protocol"
 ---
 

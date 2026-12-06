@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/how-ai-describes-your-hotel/
 title: "How AI Describes Your Hotel When You Haven't Told It - AGR Source-Environment Failure Record"
 description: "Structured companion to AGR's argument that hotel AI misdescription can arise when systems must assemble an answer from incomplete, contradictory, generic, or intermediary-defined public information."
 ---

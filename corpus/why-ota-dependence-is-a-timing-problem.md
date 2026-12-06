@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/why-ota-dependence-is-a-timing-problem/
 title: "Why OTA Dependence Is a Timing Problem - AGR Canonical Reference Document"
 description: "Structured reference record for AGR's explanation of OTA dependence as a demand-origin and identity-timing problem rather than a distribution problem."
 ---

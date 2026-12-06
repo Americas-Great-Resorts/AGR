@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-live-demonstration-chatgpt-may-31-2026/
 title: "KFO Live Demonstration: ChatGPT Conversation, May 31, 2026"
 ---
 

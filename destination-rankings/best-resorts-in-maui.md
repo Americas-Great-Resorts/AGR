@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/best-resorts-in-maui/
 title: "The Best Resorts in Maui: AGR Market Ranking"
 ---
 

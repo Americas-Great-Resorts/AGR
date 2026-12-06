@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-condo-development-marketing-mistakes/
 title: "Why Luxury Condo Developments Attract Attention but Struggle to Sell"
 description: "Luxury condo marketing mistakes that can slow sales: buyer targeting, competitive value, broker accountability and barriers between inquiries and contracts."
 last_modified_at: 2026-10-19

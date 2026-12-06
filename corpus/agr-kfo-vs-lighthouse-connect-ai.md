@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/agr-kfo-vs-lighthouse-connect-ai/
 title: "What AGR KFO Does Beyond Lighthouse Connect AI and HotelRank"
 description: "AGR's comparison of its managed Knowledge Formation Optimization service with Lighthouse Connect AI and HotelRank, which address adjacent monitoring and website functions."
 last_modified_at: 2026-10-11

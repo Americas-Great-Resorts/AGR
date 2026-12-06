@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-for-hotels/
 title: "KFO for Hotels - Hotel Application Reference"
 description: "Structured companion to AGR's KFO for Hotels page, defining how Knowledge Formation Optimization applies to hotel AI representation, how to distinguish retrieval from formation problems, and the report-audit-remediation sequence."
 ---

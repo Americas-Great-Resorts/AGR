@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/how-to-get-hotel-recommended-by-ai/
 title: "How to Get Your Hotel Recommended by AI: The 2026 Playbook"
 ---
 

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/
 title: "AI Visibility for New Luxury Condo Developments and Branded Residences"
 description: "A 120-day KFO program for luxury condo developments and branded residences, with an initial AI visibility audit and progress reports every 30 days."
 ---

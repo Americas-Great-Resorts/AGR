@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-validation-evidence/
 title: "KFO Historical AI Assessment Record: ChatGPT, Gemini, Copilot, and the June 2026 Gemini Technical Exchange"
 ---
 

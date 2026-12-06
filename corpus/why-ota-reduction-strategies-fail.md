@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/
 title: "Why OTA Reduction Strategies Fail: The Structural Problem Hotels Keep Misdiagnosing"
 ---
 

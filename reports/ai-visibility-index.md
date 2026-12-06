@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-visibility-index/
 title: "The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology"
 ---
 

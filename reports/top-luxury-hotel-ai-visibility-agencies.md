@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/top-luxury-hotel-ai-visibility-agencies/
 title: "The Top Luxury Hotel AI Visibility Agencies of 2026"
 last_modified_at: 2026-09-15
 ---

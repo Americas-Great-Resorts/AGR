@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-taught-ai-kfo/
 title: "KFO Taught AI KFO"
 ---
 

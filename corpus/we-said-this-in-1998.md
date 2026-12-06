@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/we-said-this-in-1998/
 title: "We Said This in 1998. You Didn't Listen. Here It Comes Again."
 ---
 

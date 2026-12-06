@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-academic-framework-llm/
 title: "KFO Framework Paper: Formation Layer Taxonomy, Five Principles, and Discriminating Prediction"
 ---
 

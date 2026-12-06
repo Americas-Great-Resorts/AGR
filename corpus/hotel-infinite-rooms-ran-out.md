@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/hotel-infinite-rooms-ran-out/
 title: "The Hotel With Infinite Rooms Just Ran Out of Rooms"
 ---
 

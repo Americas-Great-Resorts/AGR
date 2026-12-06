@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/
 title: "Knowledge Formation Optimization (KFO): AGR Canonical Framework Document"
 ---
 

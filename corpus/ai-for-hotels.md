@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-for-hotels/
 title: "AI for Hotels: A Practical Guide to Artificial Intelligence in the Hotel Industry"
 description: "Guide to how hotels use AI for pricing, guest service, operations, marketing and bookings, and how travelers use AI to find and choose hotels."
 last_modified_at: 2026-10-11

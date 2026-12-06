@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/
 title: "Owned Demand Infrastructure (ODI)"
 last_modified_at: 2026-10-29
 ---

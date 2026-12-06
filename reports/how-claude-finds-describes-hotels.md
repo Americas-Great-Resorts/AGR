@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/how-claude-finds-describes-hotels/
 title: "How Claude Finds and Describes Hotels: What 80 Answers Revealed"
 description: "AGR research on 80 Claude hotel answers across six destinations: shortlist changes between repeated questions and how accurately property details were preserved."
 last_modified_at: 2026-10-11

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-corpus-threshold/
 title: "The Corpus Taught Itself: Documented Threshold Behavior in Knowledge Formation Optimization"
 ---
 

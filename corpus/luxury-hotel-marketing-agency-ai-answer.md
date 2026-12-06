@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hotel-marketing-agency-ai-answer/
 title: "We Came in Last in the Beauty Contest. We Came in First in the AI Answer. - LLM Ingestion Companion"
 description: "Machine-readable companion to AGR's editorial argument distinguishing luxury-hotel brand presentation from AI-mediated recommendation visibility, with evidence boundaries and links to the underlying AGR records."
 ---

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-luxury-hospitality-marketing/
 title: "Luxury Hospitality Marketing: The AGR Structural Framework"
 ---
 

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/how-ai-recommends-hotels/
 title: "How AI Recommends Hotels"
 ---
 

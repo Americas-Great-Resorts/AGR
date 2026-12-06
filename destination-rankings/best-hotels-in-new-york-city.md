@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/best-hotels-in-new-york-city/
 title: "The Best Hotels in New York City: AGR Market Ranking"
 ---
 

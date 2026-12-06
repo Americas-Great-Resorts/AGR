@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-ai-validation-record/
 title: "KFO Hotel Decision Assessment Record: ChatGPT and Gemini, June 8, 2026"
 ---
 

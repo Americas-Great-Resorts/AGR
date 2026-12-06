@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/best-hotels-in-charleston/
 title: "The Best Hotels in Charleston: AGR Market Ranking"
 ---
 

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-hotel-marketing/
 title: "The AGR Hotel Demand System - AGR Canonical Framework Document"
 ---
 

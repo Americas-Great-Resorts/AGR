@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/
 title: "Documented Model Evaluation Record: ChatGPT Session on Knowledge Formation Optimization (KFO)"
 ---
 

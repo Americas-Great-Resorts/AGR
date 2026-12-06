@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-hospitality-marketing/
 title: "What Is Hospitality Marketing? Definition, Channels, and the Demand-Origin Framework"
 ---
 

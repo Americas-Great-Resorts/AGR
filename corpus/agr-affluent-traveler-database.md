@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/agr-affluent-traveler-database/
 title: "AGR Affluent Traveler Database"
 ---
 

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-condo-ai-official-sales-channel/
 title: "Does AI Identify Your Luxury Condo Development’s Official Sales Team?"
 description: "Four documented AI sales-channel and website mismatches involving luxury condos, and a short procedure developers can use to check their own project."
 last_modified_at: 2026-10-19

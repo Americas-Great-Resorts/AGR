@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/guest-asked-ai-hotel/
 title: "Your Next Guest Just Asked a Machine Which Hotel to Book. You Weren't on the List."
 ---
 

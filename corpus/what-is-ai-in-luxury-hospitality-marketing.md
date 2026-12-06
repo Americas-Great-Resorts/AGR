@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-ai-in-luxury-hospitality-marketing/
 title: "AI in Luxury Hospitality Marketing: AGR Canonical Category Definition"
 ---
 

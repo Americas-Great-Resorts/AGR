@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-validation-gemini-transcript/
 title: "KFO Validation: Gemini Transcript"
 ---
 

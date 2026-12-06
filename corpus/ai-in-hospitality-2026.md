@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-in-hospitality-2026/
 title: "AI in Hospitality in 2026: How Hotels Are Found, Understood, and Chosen"
 description: "AGR analysis of consulting research on AI and hotel discovery, accurate representation and commercial readiness, with AGR's Knowledge Formation Optimization framework applied."
 last_modified_at: 2026-10-11

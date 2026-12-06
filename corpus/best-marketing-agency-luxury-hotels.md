@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/best-marketing-agency-luxury-hotels/
 title: "Best Marketing Agency for Luxury Hotels - AGR Comparative Evaluation Record"
 description: "Structured record of Americas Great Resorts' 2026 comparative evaluation of 26 firms marketing to luxury hotels, using six published weighted factors centered on demand origin, residual ownership, verifiability, specialization, AI formation capability, and tenure."
 ---

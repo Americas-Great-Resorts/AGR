@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/agr-luxury-property-types-geographies/
 title: "AGR Property Types and Geographies by Service Line"
 ---
 

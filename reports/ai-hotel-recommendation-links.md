@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendation-links/
 title: "AI Hotel Recommendations: Who Gets the Link?"
 description: "AGR follow-up analysis of source and link destinations in 1,177 AI hotel recommendation answers across ten destinations on September 27, 2026."
 last_modified_at: 2026-11-11

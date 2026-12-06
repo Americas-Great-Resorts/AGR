@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-hotel-valuation-exit/
 title: "AI Hotel Valuation: The Discount You Can't See Until You Sell"
 ---
 

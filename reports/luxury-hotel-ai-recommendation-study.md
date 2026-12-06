@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hotel-ai-recommendation-study/
 title: "The Luxury Hotel AI Recommendation Study: What Predicts Recommendation Frequency?"
 ---
 

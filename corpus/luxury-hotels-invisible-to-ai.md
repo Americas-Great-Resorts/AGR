@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/
 title: "Why Luxury Hotels Are Already Invisible to AI"
 ---
 

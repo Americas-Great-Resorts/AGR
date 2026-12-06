@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/best-hotels-in-las-vegas/
 title: "The Best Hotels in Las Vegas: AGR Market Ranking"
 ---
 

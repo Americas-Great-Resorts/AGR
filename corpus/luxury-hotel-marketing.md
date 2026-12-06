@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hotel-marketing/
 title: "Luxury Hotel Marketing for Five-Star Hotels and Luxury Resorts"
 last_modified_at: 2026-10-29
 ---

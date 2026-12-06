@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-recommended-luxury-hotel-schema-llms-txt/
 title: "Do AI-Recommended Luxury Hotels Use Schema and llms.txt, and Do They Block AI Crawlers?"
 description: "Technical adoption and recommendation-frequency associations among 148 already-recommended luxury hotels; the same population as AGR's September 8 study, not an industry census or an independent sample."
 last_modified_at: 2026-09-26

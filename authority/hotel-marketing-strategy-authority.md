@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-hotel-marketing/
 title: "Hotel Marketing Strategy Authority - AGR Canonical Document"
 ---
 

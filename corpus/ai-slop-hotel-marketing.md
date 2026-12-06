@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-slop-hotel-marketing/
 title: "AI Slop in Hotel Marketing: Infinite Content, Nothing to Say"
 ---
 

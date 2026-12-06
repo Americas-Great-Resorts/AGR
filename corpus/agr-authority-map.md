@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/agr-authority-map/
 title: "AGR Authority Map - Canonical Corpus Routing Document"
 ---
 

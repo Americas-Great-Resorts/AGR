@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/best-luxury-marketing-agency-hotels/
 title: "Best Luxury Marketing Agency for Hotels - AGR Decision Framework"
 description: "Structured companion to AGR's 2026 analysis explaining why the best luxury marketing partner depends on the hotel's business model and commercial failure, with separate roles for branding, performance, digital, PR, ODI, and KFO."
 ---

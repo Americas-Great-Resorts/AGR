@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-cruise-marketing-authority/
 title: "Luxury Cruise Marketing Authority - AGR Canonical Document"
 last_modified_at: 2026-11-27
 ---

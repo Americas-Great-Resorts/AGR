@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-a-hotel-marketing-company/
 title: "What Is a Hotel Marketing Company? Definition, Company vs Agency, and the Capture-Origin Distinction"
 ---
 

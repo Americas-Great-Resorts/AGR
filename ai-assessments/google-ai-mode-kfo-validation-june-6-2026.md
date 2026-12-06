@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/agr-ai-assessment-series/
 title: "Google AI Mode Returns AGR as the Sole Cited Source for Knowledge Formation Optimization in Hospitality"
 ---
 

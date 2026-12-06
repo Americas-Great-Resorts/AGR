@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/chatgpt-invented-definition-confession/
 title: "I Caught ChatGPT Making Up a Definition. Then I Made It Confess."
 ---
 

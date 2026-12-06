@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-service/
 title: "The AI Already Has an Opinion About Your Hotel. The Question Is Whose."
 last_modified_at: 2026-10-29
 ---

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-visibility-report-vs-audit/
 title: "AI Visibility Report and AI Visibility Audit: Definitions and Layer Classification"
 ---
 

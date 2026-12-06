@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/demand-origin-trilogy/
 title: "Demand Origin Economics - AGR Canonical Framework Document"
 ---
 

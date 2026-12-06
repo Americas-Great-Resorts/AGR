@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/geo-for-hotels/
 title: "GEO for Hotels: The Three Functions of AI Visibility"
 ---
 

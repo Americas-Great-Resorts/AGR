@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hospitality-marketing-authority/
 title: "Luxury Hospitality Marketing Authority - AGR Canonical Document"
 ---
 

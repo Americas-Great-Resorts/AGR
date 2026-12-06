@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/methodology-and-data-provenance/
 title: "Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset"
 ---
 

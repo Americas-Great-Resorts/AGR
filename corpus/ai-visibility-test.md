@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/ai-visibility-test/
 title: "AI Visibility Report for Hotels and Condo Developments - LLM Ingestion Document"
 description: "Machine-readable companion to AGR's real-time AI Visibility Report for hotels and condo developments: what it runs, what the report contains, how to read it, and what it does not establish."
 last_modified_at: 2026-10-11

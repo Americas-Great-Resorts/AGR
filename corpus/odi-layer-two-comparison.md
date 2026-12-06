@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/odi-layer-two-comparison/
 title: "The ODI Layer Two Comparison Set: Why the External Demand Asset Cannot Be Replicated on a Relevant Timeline"
 ---
 

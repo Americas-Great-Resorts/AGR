@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-changed-chatgpt-assessment-agr-odi-kfo/
 title: "What Changed ChatGPT's Assessment of AGR's Demand Origin, ODI, and KFO?"
 ---
 

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/which-hotels-ai-recommends/
 title: "Which Hotels Do AI Systems Actually Recommend? 824 Recommendations Measured"
 ---
 

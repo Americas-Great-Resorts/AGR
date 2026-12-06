@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility/
 title: "AI Visibility for Hotels: Who AI Recommends, Who It Skips and How to Check Yours"
 last_modified_at: 2026-11-07
 ---

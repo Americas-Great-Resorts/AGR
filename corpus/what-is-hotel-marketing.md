@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/what-is-hotel-marketing/
 title: "What Is Hotel Marketing?"
 last_modified_at: 2026-11-23
 ---

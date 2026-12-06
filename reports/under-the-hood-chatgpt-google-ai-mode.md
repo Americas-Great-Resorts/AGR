@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/under-the-hood-chatgpt-google-ai-mode/
 title: "A Look Under the Hood of ChatGPT and Google AI Mode"
 last_modified_at: 2026-09-30
 ---

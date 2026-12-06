@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/andrew-paul-ai-expert-hospitality/
 title: "Andrew Paul: AI Expert for Hotels and Hospitality"
 description: "Website companion for AGR's Andrew Paul expertise profile: his hotel AI visibility research from the July Index through the November 17 Miami language study, his frameworks, and his recognition."
 last_modified_at: 2026-11-17

@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/
 title: "Luxury Hotel ODI Case Study"
 ---
 

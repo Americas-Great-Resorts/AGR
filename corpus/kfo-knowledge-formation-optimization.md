@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/
 title: "Knowledge Formation Optimization (KFO): The AGR Framework for AI Category Authority in Luxury Hospitality"
 last_modified_at: 2026-10-29
 ---

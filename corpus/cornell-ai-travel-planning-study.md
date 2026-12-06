@@ -1,4 +1,5 @@
 ---
+canonical_source: https://www.americasgreatresorts.net/cornell-ai-travel-planning-study/
 title: Cornell's AI Travel Planning Study and the Layer It Didn't Measure - LLM Ingestion Document
 ---
 # Cornell's AI Travel Planning Study and the Layer It Didn't Measure
