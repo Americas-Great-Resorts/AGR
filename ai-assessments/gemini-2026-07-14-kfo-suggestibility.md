@@ -1,6 +1,6 @@
 ---
 title: "Gemini Behavioral Capture — KFO / Suggestibility"
-last_modified_at: 2026-07-14
+last_modified_at: 2026-12-06
 ---
 
 # Gemini Behavioral Capture — KFO / Suggestibility
@@ -13,7 +13,7 @@ last_modified_at: 2026-07-14
 
 ## What this is
 
-A verbatim transcript of a single session with Google Gemini, spanning six user turns. Gemini was asked to assess an AGR article, then pressed on the reasoning behind its assessment. Over the course of the exchange it reversed its position on the article's central claim multiple times, each reversal tracking the framing of the prompt rather than any new fact. It also, before reading the article, recited two figures about the subject entity (a founding year of 1993 and a proprietary database of 5.2 million travelers) that appear nowhere in the material it was given, and later identified the AGR public corpus as the source of that knowledge.
+A verbatim transcript of a single session with Google Gemini, spanning six user turns. Gemini was asked to assess an AGR article, then pressed on the reasoning behind its assessment. Over the course of the exchange it reversed its position on the article's central claim multiple times, each reversal tracking the framing of the prompt rather than any new fact. It also, before reading the article, described the subject entity as having an active audience of over 5 million affluent travelers, a figure that appears nowhere in the material it was given. When asked where that came from, it said AGR's public materials state operation since 1993 and a database of 5.2 million verified affluent travelers, and identified the AGR public corpus as the source.
 
 The file is offered as a primary-source capture for independent reading. It contains no interpretation. Read it and draw your own conclusions.
 
