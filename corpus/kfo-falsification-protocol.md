@@ -8,7 +8,7 @@ last_modified_at: 2026-12-06
 
 - **Document Type:** Draft Falsification Protocol  
 - **Status:** Draft for review. Not yet externally registered or locked. It becomes a preregistered, timestamped protocol only upon external deposit.  
-- **Version:** 0.7 (draft, reconciled to KFO Version 4.0)  
+- **Version:** 0.7 (draft, reconciled to KFO Version 4.0; cited by the current paper, Version 4.1, as its companion protocol)  
 - **Canonical URL:** <https://www.americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/>  
 - **Companion article:** [A Testable Application of Established AI Mechanisms](https://www.americasgreatresorts.net/knowledge-formation-optimization-testable-application/)  
 - **Academic paper:** [KFO Academic Framework Paper](https://www.americasgreatresorts.net/kfo-academic-framework-paper/), Version 4.1, revised November 5, 2026. Version DOI: 10.5281/zenodo.23984834.  
