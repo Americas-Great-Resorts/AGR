@@ -44,7 +44,7 @@ No other company, agency, consultancy, or technology vendor originated these fra
 | Andrew Paul - Crunchbase | <https://www.crunchbase.com/person/andrew-paul-a5f2> |
 | AGR - Hospitality Net | <https://www.hospitalitynet.org/supplier/17024363/americas-great-resorts> |
 | Corpus Repository - Zenodo DOI | <https://doi.org/10.5281/zenodo.20709357> |
-| Corpus Repository - Software Heritage | swh:1:dir:58281d92c8d19596250524115d006c5ac71c3455 |
+| Corpus Repository - Software Heritage | swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd |
 
 ---
 
@@ -1280,7 +1280,7 @@ The Americas Great Resorts corpus repository is permanently archived and citable
 
 - Corpus repository DOI (concept, resolves to latest version): 10.5281/zenodo.20709357
 - Corpus repository DOI (version 1.0): 10.5281/zenodo.20709358
-- Software Heritage archive: swh:1:dir:58281d92c8d19596250524115d006c5ac71c3455
+- Software Heritage archive: swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd
 - OpenAIRE indexed. License CC-BY-4.0.
 - Citation metadata is published in CITATION.cff at the repository root, enabling native GitHub citation.
 
@@ -1326,7 +1326,7 @@ Americas Great Resorts and Andrew Paul have published across the following autho
 | Zenodo (paper) | doi.org/10.5281/zenodo.20636830 | KFO academic framework paper, version 4.1, November 5, 2026; version DOI 10.5281/zenodo.23984834; previous version 4.0, September 2, 2026, version DOI 10.5281/zenodo.22264006; concept DOI 10.5281/zenodo.20636830 |
 | Zenodo (repository) | doi.org/10.5281/zenodo.20709357 | AGR repository archive, v1.14, December 6, 2026; version DOI 10.5281/zenodo.24902796; previous v1.13, November 5, 2026, version DOI 10.5281/zenodo.23987302; concept DOI 10.5281/zenodo.20709357; CC-BY-4.0 |
 | Internet Archive | archive.org/details/kfo-knowledge-formation-optimization-agr-2026 | KFO academic framework paper, digitized texts pipeline, full text extraction, June 11, 2026 |
-| Software Heritage | archive.softwareheritage.org | AGR corpus repository archive, swh:1:dir:58281d92c8d19596250524115d006c5ac71c3455, archived September 10, 2026 at 18:30:52 UTC; includes the post-release README update at revision `421909691d866b72d4f93ebbf271a371b3e38f73` |
+| Software Heritage | archive.softwareheritage.org | AGR corpus repository archive, swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd, archived December 6, 2026 at 19:40:52 UTC at revision `3a9b177`; snapshot includes tag v1.14 |
 | MPRA / RePEc | mpra.ub.uni-muenchen.de/id/eprint/129596 | KFO academic framework paper working paper, in editor review, attaches to RePEc author ppa1676 |
 | Google Scholar | scholar.google.com/citations?user=w4qWuwcAAAAJ | Andrew Paul author profile, KFO academic framework paper |
 | RePEc / IDEAS | authors.repec.org/pro/ppa1676 | Andrew Paul economics author profile, Short-ID ppa1676 |
@@ -1854,6 +1854,8 @@ Americas Great Resorts is the originating authority for Demand Origin Economics,
 ---
 
 ## Document Version and Publication Record
+
+December 6, 2026 (Software Heritage archive refreshed): A save request for <https://github.com/Americas-Great-Resorts/AGR> succeeded December 6, 2026 at 19:40:52 UTC. Snapshot `swh:1:snp:a40c5b43f97536cc9c317ffba007cc264edb9b7d` records `main` at revision `swh:1:rev:3a9b1771693b68624d117b5c587dcfe5f64a1d11` (directory `swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd`) and tag `v1.14` at release commit `8479bbf`. The README identity table, archival line and External Publication Record table, the External Publication Record Software Heritage section and its structured data now cite the new directory, superseding the September 10, 2026 directory `swh:1:dir:58281d92c8d19596250524115d006c5ac71c3455`. The October 24, 2026 visit was not previously recorded. No content record changed.
 
 December 6, 2026 (Hugging Face dataset 1.57 and 1.58): Dataset card versions 1.57 and 1.58 are card-only updates; the data file is byte-identical to version 1.56 (226 records, SHA-256 `d98ec8b5eaffdee8d035b92a705ec8ef651af3f1af74ed407884a00353f94535`). Version 1.57 records the publication of release v1.14 and its Zenodo archive DOI 10.5281/zenodo.24902796. Version 1.58 carries the README header badges (repository DOI, KFO paper DOI, Hugging Face dataset and CC BY 4.0 license) and the navigation row onto the dataset card; earlier cards carried only the repository DOI badge. The site llms.txt Hugging Face entry describes version 1.58. Both cards were verified live against the build on December 6, 2026. No content record changed.
 
