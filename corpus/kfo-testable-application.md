@@ -92,7 +92,7 @@ Guu, K., Lee, K., Tung, Z., Pasupat, P., and Chang, M. (2020). REALM: Retrieval-
 
 Aggarwal, P., Murahari, V., Rajpurohit, T., Kalyan, A., Narasimhan, K., and Deshpande, A. (2024). GEO: Generative Engine Optimization. Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 5-16.
 
-Algaba, A., Mazijn, C., Holst, V., Tori, F., Wenmackers, S., and Ginis, V. (2025). Large Language Models Reflect Human Citation Patterns with a Heightened Citation Bias. Findings of the Association for Computational Linguistics: NAACL 2025, 6844-6879.
+Algaba, A., Mazijn, C., Holst, V., Tori, F., Wenmackers, S., and Ginis, V. (2025). Large Language Models Reflect Human Citation Patterns with a Heightened Citation Bias. Findings of the Association for Computational Linguistics: NAACL 2025, 6829-6864.
 
 ## Related AGR sources
 
@@ -102,9 +102,11 @@ KFO Academic Framework Paper, Version 4.1 (Andrew Paul; first published June 2, 
 
 KFO Draft Falsification Protocol: <https://www.americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/>
 
+ChatGPT assessment of this document, November 3, 2026: <https://www.americasgreatresorts.net/chatgpt-kfo-demand-origin-assessment/>
+
 KFO Academic Framework Paper, Version DOI 10.5281/zenodo.23984834: <https://doi.org/10.5281/zenodo.23984834>  
 Concept DOI 10.5281/zenodo.20636830: <https://doi.org/10.5281/zenodo.20636830>
 
 ---
 
-**Document status:** Updated September 3, 2026. This article reflects the current KFO framework (paper Version 4.1, which retains the Version 4.0 positions) and the current four-arm draft falsification protocol.
+**Document status:** Updated December 6, 2026. This article reflects the current KFO framework (paper Version 4.1, which retains the Version 4.0 positions) and the current four-arm draft falsification protocol.
