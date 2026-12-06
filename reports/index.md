@@ -4,14 +4,14 @@ title: "Reports"
 
 # Reports
 
-- [AI Hotel Link Study Dataset | 900 AI Answers | AGR](ai-hotel-link-study-dataset.md)
-- [AI Hotel Recommendations: Where the Links Go | AGR Study](ai-hotel-link-study.md)
+- [AGR AI Hotel Link Study Dataset](ai-hotel-link-study-dataset.md)
+- [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](ai-hotel-link-study.md)
 - [AI Hotel Recommendations: Who Gets the Link?](ai-hotel-recommendation-links.md)
 - [AI Hotel Recommendations in English, Spanish and Portuguese: A Miami Study](ai-hotel-recommendations-by-language.md)
 - [AI Hotel Recommendations: Same Leaders, Changing Lists](ai-hotel-recommendations-five-weeks-later.md)
 - [Which Hotels Do AI Engines Recommend? A Study of 10 Destinations](ai-hotel-recommendations-research.md)
 - [Luxury Condo Developers Could Be Paying Millions in Commissions They Never Had to Pay](ai-lookalike-sites-luxury-condo-buyers.md)
-- [What AI Knows About 10 Luxury Hotel Openings in 2027 | AGR Study](ai-luxury-hotel-openings-2027.md)
+- [What AI Knows About 10 Luxury Hotel Openings in 2027](ai-luxury-hotel-openings-2027.md)
 - [Do AI-Recommended Luxury Hotels Use Schema and llms.txt, and Do They Block AI Crawlers?](ai-recommended-luxury-hotel-schema-llms-txt.md)
 - [The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology](ai-visibility-index.md)
 - [AI Visibility Research Library for Luxury Hotels and Condo Developments](ai-visibility-reports.md)
@@ -21,7 +21,7 @@ title: "Reports"
 - [Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets](luxury-condo-ai-visibility-study.md)
 - [Luxury Cruise Outlook 2027: Who AI Recommends](luxury-cruise-outlook-2027.md)
 - [The Luxury Hotel AI Recommendation Study: What Predicts Recommendation Frequency?](luxury-hotel-ai-recommendation-study.md)
-- [AI and Luxury Hotel Booking: 2026 Traveler Survey | AGR](luxury-traveler-ai-survey.md)
+- [How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey](luxury-traveler-ai-survey.md)
 - [Perplexity Hotel Recommendations: Do the Sources Support the Facts?](perplexity-hotel-citations-study.md)
 - [South Florida Luxury Condo AI Visibility Report: Absent, Misrepresented, or Found?](south-florida-luxury-condo-ai-visibility-report.md)
 - [South Florida Luxury Condo AI Visibility: 2 Months Later](south-florida-luxury-condos-two-months-later.md)
