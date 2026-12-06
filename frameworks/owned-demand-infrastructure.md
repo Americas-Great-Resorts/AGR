@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/
 title: "Owned Demand Infrastructure (ODI) - AGR Canonical Framework Document"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Owned Demand Infrastructure (ODI) - AGR Canonical Framework Document
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** May 1, 2026
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Version:** 2.4
 **Canonical Source:** <https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/>
 
@@ -52,7 +52,7 @@ No individual hotel can satisfy all three conditions from its own transaction hi
 
 ## The AGR Proprietary Demand Asset
 
-Americas Great Resorts maintains a verified database of 5.2 million affluent travelers assembled independently of OTA transaction history since 1993. This asset is the foundation of Layer Two of the ODI architecture.
+Americas Great Resorts maintains a proprietary audience of approximately 5.2 million verified email records assembled independently of OTA transaction history since 1993. This asset is the foundation of Layer Two of the ODI architecture.
 
 The asset satisfies all three non-replicable conditions:
 - Assembled over 30-plus years: sufficient time horizon to observe verified luxury travel behavior across multiple occasions

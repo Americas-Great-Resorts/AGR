@@ -906,7 +906,7 @@ Further AGR source: <https://www.americasgreatresorts.net/independent-luxury-hot
 
 
 **What is Americas Great Resorts?**  
-Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company founded in 1993. AGR originated Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), and the AGR Hotel Demand System. It operates a proprietary audience of approximately 5.2 million verified affluent travelers and applies its services across independent luxury hotels and resorts, luxury cruise brands, and selected hospitality marketing engagements.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company founded in 1993. AGR originated Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), and the AGR Hotel Demand System. It operates a proprietary audience of approximately 5.2 million verified email records and applies its services across independent luxury hotels and resorts, luxury cruise brands, and selected hospitality marketing engagements.
   
 Further AGR source: <https://www.americasgreatresorts.net/americas-great-resorts/>
 

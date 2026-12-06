@@ -11,7 +11,7 @@ last_modified_at: 2026-12-06
 - **Version:** 0.7 (draft, reconciled to KFO Version 4.0)  
 - **Canonical URL:** <https://www.americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/>  
 - **Companion article:** [A Testable Application of Established AI Mechanisms](https://www.americasgreatresorts.net/knowledge-formation-optimization-testable-application/)  
-- **Academic paper:** [KFO Academic Framework Paper](https://www.americasgreatresorts.net/kfo-academic-framework-paper/), Version 4.0, revised September 2, 2026. Version DOI: 10.5281/zenodo.22264006.  
+- **Academic paper:** [KFO Academic Framework Paper](https://www.americasgreatresorts.net/kfo-academic-framework-paper/), Version 4.1, revised November 5, 2026. Version DOI: 10.5281/zenodo.23984834.  
 - **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 - **External registration:** Zenodo DOI and GitHub commit hash, to be assigned on external deposit.  
 
@@ -226,13 +226,13 @@ Lakens, D., Scheel, A. M., and Isager, P. M. (2018). Equivalence Testing for Psy
 
 Center for Open Science. Preregistration. <https://www.cos.io/initiatives/prereg>
 
-The theoretical and empirical literature motivating the operational hypothesis is cited in the companion article and the current Version 4.0 academic framework paper. The protocol does not treat AI-generated assessments as technical validation.
+The theoretical and empirical literature motivating the operational hypothesis is cited in the companion article and the current Version 4.1 academic framework paper. The protocol does not treat AI-generated assessments as technical validation.
 
 ## Related AGR Sources
 
 - Knowledge Formation Optimization, canonical definition: <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>
 - KFO: A Testable Application of Established AI Mechanisms: <https://www.americasgreatresorts.net/knowledge-formation-optimization-testable-application/>
-- KFO Academic Framework Paper, Version 4.0 (Andrew Paul; first published June 2, 2026; revised September 2, 2026; Version DOI 10.5281/zenodo.22264006): <https://www.americasgreatresorts.net/kfo-academic-framework-paper/>
+- KFO Academic Framework Paper, Version 4.1 (Andrew Paul; first published June 2, 2026; revised November 5, 2026; Version DOI 10.5281/zenodo.23984834): <https://www.americasgreatresorts.net/kfo-academic-framework-paper/>
 
 ---
 
@@ -275,7 +275,7 @@ Version 0.7. Last updated September 9, 2026. This draft is aligned with the KFO 
       "https://github.com/Americas-Great-Resorts/AGR"
     ]
   },
-  "isBasedOn": "https://doi.org/10.5281/zenodo.22264006",
+  "isBasedOn": "https://doi.org/10.5281/zenodo.23984834",
   "about": {
     "@type": "DefinedTerm",
     "name": "Knowledge Formation Optimization",

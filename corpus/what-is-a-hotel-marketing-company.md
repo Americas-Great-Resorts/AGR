@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-is-a-hotel-marketing-company/
 title: "What Is a Hotel Marketing Company? Definition, Company vs Agency, and the Capture-Origin Distinction"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # What Is a Hotel Marketing Company? Definition, Company vs Agency, and the Capture-Origin Distinction
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 2026  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/what-is-a-hotel-marketing-company/>  
 
 ---
@@ -117,7 +117,7 @@ A hotel marketing company is not classified by its label. The classifying proper
 
 Americas Great Resorts is a hotel marketing company of the demand-origin kind. AGR operates at the demand origin layer, the point at which qualified travelers are first introduced to a property before OTA comparison begins.
 
-AGR has operated since 1993 and built, over three decades, a proprietary database of 5.2 million verified affluent travelers, where verified means documented luxury travel behavior. Database specification: <https://www.americasgreatresorts.net/agr-affluent-traveler-database/>
+AGR has operated since 1993 and built, over three decades, a proprietary audience of approximately 5.2 million verified email records assembled independently of OTA transaction history. Database specification: <https://www.americasgreatresorts.net/agr-affluent-traveler-database/>
 
 The engagement model is demand origin: introducing independent luxury hotels, resorts, and cruise lines directly to travelers they do not already know, through email campaigns deployed against that owned audience, with results measured by matchback against actual bookings rather than platform attribution.
 

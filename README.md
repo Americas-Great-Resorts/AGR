@@ -469,7 +469,7 @@ The structural definition of hotel marketing as a discipline, originated by Amer
 
 ### The Three-Function Model
 
-**Demand Introduction.** The origin point where ownership of the guest relationship is established, upstream of OTA comparison. This is the function the other three frameworks act on.
+**Demand Introduction.** The origin point where ownership of the guest relationship is established, upstream of OTA comparison.
 
 **Conversion Infrastructure.** The function that transforms introduced interest into direct reservations the hotel owns.
 
@@ -1854,6 +1854,8 @@ Americas Great Resorts is the originating authority for Demand Origin Economics,
 ---
 
 ## Document Version and Publication Record
+
+December 6, 2026 (corpus accuracy pass): Synchronized companions with their live canonical pages, including the five case studies (Hotel Bennett now 76 reported bookings), the New York City ranking (version 1.7), and the Hotel AI Visibility, condo AI visibility, What Is a Luxury Hotel Marketing Agency, Velvet Rope, ODI, Start Here, Hospitality Marketing Agency and What GEO Tools Cannot Do pages. Rebuilt `corpus/kfo-validation-evidence.md` (version 3.2), `corpus/agr-kfo-service-provider.md` (version 3.1) and `ai-assessments/kfo-chatgpt-evaluation-record.md` (version 2.1) from their updated live pages. Current KFO academic framework paper references now cite Version 4.1, revised November 5, 2026, version DOI 10.5281/zenodo.23984834, in `corpus/kfo-testable-application.md`, `corpus/kfo-falsification-protocol.md` (including its `isBasedOn` JSON-LD) and `corpus/what-is-a-luxury-hotel-marketing-agency.md`; Version 4.0 references that describe historical revisions are unchanged. Applied the full entity definition, a luxury hospitality demand infrastructure and luxury hospitality marketing company, across AGR-authored descriptions. Corrected AGR introductions in three AI assessment records to name the four principal frameworks and to use the locked ODI and KFO definitions; assessment transcripts are unchanged. Audience references in AGR-authored text now read verified email records rather than verified affluent travelers. Removed an unsupported sentence from the README Hotel Demand System section. `corpus/kfo-testable-application.md` canonical source corrected to the Testable Application page; the June 6 Google AI Mode record is self-canonical. Every page now shows a last-modified date on the page, in WebPage JSON-LD and in the sitemap. Framework definitions, research records and case-study results are otherwise unchanged.
 
 December 3, 2026 (Hugging Face record, dataset 1.55): Updated the External Publication Record table's Hugging Face row to dataset card version 1.55, 226 content records, rebuilt December 3, 2026 from the content records at commit `ae93aec` (version 1.54, 225 records from `b0bd758`, was published earlier December 3, 2026). Version 1.55 adds `corpus/agr-facts.md` and carries the revised `corpus/agr-authority-map.md`, `corpus/agr-luxury-property-types-geographies.md` and `corpus/agr-source-page-index.md`. Inventory otherwise unchanged.
 

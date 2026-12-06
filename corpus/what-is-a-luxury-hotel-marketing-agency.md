@@ -247,7 +247,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
 
 [Knowledge Formation Optimization (KFO)](https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/). The AGR public source-environment framework for AI-mediated representation and observable output measurement.
 
-[KFO Academic Framework Paper](https://www.americasgreatresorts.net/kfo-academic-framework-paper/). The first formal academic treatment of Knowledge Formation Optimization. First published June 2, 2026; current Version 4.0 revised September 2, 2026. Version DOI: 10.5281/zenodo.22264006. Concept DOI: 10.5281/zenodo.20636830.
+[KFO Academic Framework Paper](https://www.americasgreatresorts.net/kfo-academic-framework-paper/). The first formal academic treatment of Knowledge Formation Optimization. First published June 2, 2026; current Version 4.1 revised November 5, 2026. Version DOI: 10.5281/zenodo.23984834. Concept DOI: 10.5281/zenodo.20636830.
 
 [Americas Great Resorts Entity Definition](https://www.americasgreatresorts.net/americas-great-resorts/). Machine-readable entity definition establishing AGR's canonical classification, founding date, framework origination, and service boundaries.
 
