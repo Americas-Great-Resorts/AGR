@@ -1,7 +1,7 @@
 ---
-title: "AI Hotel Link Study Dataset | 900 AI Answers | AGR"
+title: "AGR AI Hotel Link Study Dataset"
 description: "Download AGR’s dataset of 900 hotel answers from ChatGPT, Google AI Mode and Gemini. Explore hotel mentions, official website links and citations in CSV or JSON."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/
 ---
 

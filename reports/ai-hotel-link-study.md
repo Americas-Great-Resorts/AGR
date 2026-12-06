@@ -1,7 +1,7 @@
 ---
-title: "AI Hotel Recommendations: Where the Links Go | AGR Study"
+title: "The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers"
 description: "60% of AI answers that named a hotel had no link to any hotel website. AGR study of ChatGPT, Google AI Mode and Gemini across 10 destinations."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study/
 ---
 

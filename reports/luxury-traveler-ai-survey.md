@@ -1,7 +1,7 @@
 ---
-title: "AI and Luxury Hotel Booking: 2026 Traveler Survey | AGR"
+title: "How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey"
 description: "55.3% of respondents answering AGR's 2026 luxury-traveler survey reported booking a hotel first heard about through AI. Findings from 3,562 submissions."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/luxury-traveler-ai-survey/
 ---
 
