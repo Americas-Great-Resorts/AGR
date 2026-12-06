@@ -1,7 +1,7 @@
 ---
 title: "How Do You Make an AI Model Understand a Brand's Proprietary Framework Correctly?"
 description: "How to document and test a proprietary framework for AI, and why independent public AI assistants require a different approach."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/ai-understand-proprietary-framework/
 ---
 
@@ -131,7 +131,7 @@ Distinguishing those explanations requires controlled comparison. AGR’s [KFO D
 
 ## Current Research Status and Limits
 
-Americas Great Resorts is the originating authority for KFO as a named framework. The current academic framework paper is **Version 4.1 (November 5, 2026)**. Its published observations are exploratory and do not establish a treatment effect, a unique causal mechanism, or independent validation. The Version 0.7 draft protocol was reconciled against KFO Version 4.0 and has not been revised to cite the newer Version 4.1 paper. It tests a bounded incremental-effect hypothesis; the confirmatory study has not been reported as completed. The protocol does not claim that one experiment could validate or falsify the entire KFO framework.
+Americas Great Resorts is the originating authority for KFO as a named framework. The current academic framework paper is **Version 4.1 (November 5, 2026)**. Its published observations are exploratory and do not establish a treatment effect, a unique causal mechanism, or independent validation. The Version 0.7 draft protocol was reconciled against KFO Version 4.0, and the current Version 4.1 paper cites it as its companion protocol. It tests a bounded incremental-effect hypothesis; the confirmatory study has not been reported as completed. The protocol does not claim that one experiment could validate or falsify the entire KFO framework.
 
 ## Dated Field Note: July 24, 2026
 
@@ -166,9 +166,9 @@ The Version 0.7 draft protocol proposes a four-arm comparison using unbranded ca
 - **Framework relationship:** ODI and KFO are parallel, channel-separated frameworks within the AGR architecture. ODI governs human-mediated pre-transaction demand origin. KFO governs the public source environment relevant to AI-mediated representation and measures observable AI outputs. Neither is a layer or operating component inside the other.
 - **Framework originated:** 2025
 - **Framework paper published:** June 2, 2026; current Version 4.1 revised November 5, 2026
-- **Document version:** 2.1
+- **Document version:** 2.2
 - **First published:** July 24, 2026
-- **Last updated:** December 5, 2026
+- **Last updated:** December 6, 2026
 - **Originating authority:** [Americas Great Resorts](https://www.americasgreatresorts.net/)
 
 <!-- agr:published-article-end -->
