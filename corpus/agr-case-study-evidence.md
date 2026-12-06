@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/agr-case-study-evidence/
 title: "AGR Case Study Evidence: Documented Results Across Luxury Hotels, Resorts, and Cruise Lines"
+last_modified_at: 2026-12-05
 ---
 
 # AGR Case Study Evidence: Documented Results Across Luxury Hotels, Resorts, and Cruise Lines
@@ -9,7 +10,7 @@ title: "AGR Case Study Evidence: Documented Results Across Luxury Hotels, Resort
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 10, 2026  
-**Last Updated:** October 29, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-case-study-evidence/>
 
 ---

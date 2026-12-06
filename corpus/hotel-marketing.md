@@ -1,7 +1,7 @@
 ---
 title: "Hotel Marketing: Strategies to Attract Guests and Increase Bookings"
 description: "Practical hotel marketing strategies to attract guests, improve booking conversion, build repeat business, and measure results. Learn where to focus first."
-last_modified_at: 2026-09-18
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/hotel-marketing/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/hotel-marketing/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Record Prepared:** September 18, 2026  
-**Last Updated:** September 18, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** September 18, 2026  
 **Companion Version:** 1.0  
 **Canonical Page Published:** 2024-05-17T11:13:31 (WordPress local timestamp)  

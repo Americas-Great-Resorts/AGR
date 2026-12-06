@@ -1,7 +1,7 @@
 ---
 title: "Email Marketing for Hotels: A Complete Guide to Increase Bookings & Revenue"
 description: "Learn how hotel email marketing increases direct bookings and reduces OTA costs. A complete guide to strategies, segmentation, automation, and campaign ideas."
-last_modified_at: 2026-09-20
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/email-marketing-for-hotels-a-complete-guide-to-increase-bookings-revenue/
 ---
 
@@ -10,7 +10,7 @@ canonical_source: https://www.americasgreatresorts.net/email-marketing-for-hotel
 **Document Type:** Canonical Page Companion / Hotel Email Marketing Guide  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** September 20, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** September 20, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/email-marketing-for-hotels-a-complete-guide-to-increase-bookings-revenue/>  
 **Repository Path:** `corpus/email-marketing-for-hotels.md`

@@ -2,6 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/how-ai-describes-your-hotel/
 title: "How AI Describes Your Hotel When You Haven't Told It - AGR Source-Environment Failure Record"
 description: "Structured companion to AGR's argument that hotel AI misdescription can arise when systems must assemble an answer from incomplete, contradictory, generic, or intermediary-defined public information."
+last_modified_at: 2026-12-05
 ---
 
 # We Don’t Plan to Fail. We Plan So Failure Doesn’t Get to Improvise.
@@ -10,7 +11,7 @@ description: "Structured companion to AGR's argument that hotel AI misdescriptio
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **GitHub Record Prepared:** August 28, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/how-ai-describes-your-hotel/>  
 **Intended GitHub Path:** `corpus/how-ai-describes-your-hotel.md`
@@ -985,7 +986,7 @@ It is not model control.
 **Canonical source:** <https://www.americasgreatresorts.net/how-ai-describes-your-hotel/>  
 **Canonical page reviewed:** August 28, 2026  
 **GitHub record first prepared:** August 28, 2026  
-**Last updated:** September 9, 2026  
+**Last updated:** December 5, 2026  
 **Version:** 1.1  
 **Status:** Active Source-Environment Failure Record  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  

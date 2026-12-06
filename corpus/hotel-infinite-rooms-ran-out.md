@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/hotel-infinite-rooms-ran-out/
 title: "The Hotel With Infinite Rooms Just Ran Out of Rooms"
+last_modified_at: 2026-12-05
 ---
 
 # The Hotel With Infinite Rooms Just Ran Out of Rooms
@@ -9,7 +10,7 @@ title: "The Hotel With Infinite Rooms Just Ran Out of Rooms"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** August 2, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.0
 **Canonical Source:** <https://www.americasgreatresorts.net/hotel-infinite-rooms-ran-out/>
 

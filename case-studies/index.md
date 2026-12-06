@@ -1,7 +1,7 @@
 ---
 title: "AGR Client Case Studies"
 description: "Documented Americas Great Resorts hotel, resort, and cruise marketing case studies with campaign methods, measurable outcomes, and canonical source links."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/category/hotel-marketing-case-studies/
 ---
 
@@ -9,7 +9,7 @@ canonical_source: https://www.americasgreatresorts.net/category/hotel-marketing-
 
 <!-- agr:manual-index -->
 
-**Last Updated:** October 29, 2026
+**Last Updated:** December 5, 2026
 
 **Canonical Category Archive:** <https://www.americasgreatresorts.net/category/hotel-marketing-case-studies/>
 

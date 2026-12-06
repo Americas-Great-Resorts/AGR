@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-overview-liability/
 title: "AI Overview Liability and Hotel Reputation: The Munich Injunction, Wolf River Electric v. Google, and Knowledge Formation Governance"
+last_modified_at: 2026-12-05
 ---
 
 # AI Overview Liability and Hotel Reputation: The Munich Injunction, Wolf River Electric v. Google, and Knowledge Formation Governance
@@ -9,7 +10,7 @@ title: "AI Overview Liability and Hotel Reputation: The Munich Injunction, Wolf 
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** July 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.3
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-overview-liability/>
 

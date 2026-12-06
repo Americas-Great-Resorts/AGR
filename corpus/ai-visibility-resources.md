@@ -1,7 +1,7 @@
 ---
 title: "AI Visibility, KFO & Hospitality AI Resource Index"
 description: "Explore AGR research, frameworks, studies and analysis on AI visibility, KFO, ChatGPT, hotel discovery, agentic travel and hospitality AI."
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-resources/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-visibility-resources/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 21, 2026  
-**Last Updated:** December 1, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** December 1, 2026  
 **Canonical Page Published:** 2026-09-21T18:42:39-04:00  
 **Canonical Page Modified:** 2026-12-01T23:25:09-04:00  
@@ -37,7 +37,7 @@ Coverage includes AI visibility, Knowledge Formation Optimization (KFO), hotel r
 
 Every resource in this index was published in 2026.
 
-**Last updated:** December 1, 2026.
+**Last updated:** December 5, 2026.
 
 <a id="start-here"></a>
 

@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/marketing-expert-name-explain/
 title: "You Can Name Him. Can You Explain Him?"
+last_modified_at: 2026-12-05
 ---
 
 # You Can Name Him. Can You Explain Him?
@@ -9,7 +10,7 @@ title: "You Can Name Him. Can You Explain Him?"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** August 11, 2026  
-**Last Updated:** November 22, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 22, 2026  
 **Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/marketing-expert-name-explain/>

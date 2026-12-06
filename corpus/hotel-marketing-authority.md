@@ -1,6 +1,6 @@
 ---
 title: "Hotel Marketing Framework and Source Index - AGR Corpus Reference"
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/hotel-marketing-authority/
 description: "Structured companion to the Americas Great Resorts Hotel Marketing Framework and Source Index, routing hotel marketing questions across the AGR Hotel Demand System, Demand Origin Economics, Owned Demand Infrastructure, Knowledge Formation Optimization, hotel AI visibility, agency classification, direct-demand economics, and current canonical AGR sources."
 ---

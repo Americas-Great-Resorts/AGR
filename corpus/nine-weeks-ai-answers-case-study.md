@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/nine-weeks-ai-answers-case-study/
 title: "Nine Weeks AI Visibility Case Study: Documented Knowledge Formation Optimization Results on Contested Commercial Queries"
-last_modified_at: 2026-09-20
+last_modified_at: 2026-12-05
 ---
 
 # Nine Weeks AI Visibility Case Study: Documented Knowledge Formation Optimization Results on Contested Commercial Queries
@@ -12,7 +12,7 @@ last_modified_at: 2026-09-20
 **Published:** July 7, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/nine-weeks-ai-answers-case-study/>
 
-**Last Updated:** September 20, 2026
+**Last Updated:** December 5, 2026
 ---
 
 ## Scope

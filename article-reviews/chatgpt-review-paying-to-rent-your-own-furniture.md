@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT Review: Paying to Rent Your Own Furniture"
+last_modified_at: 2026-09-09
 ---
 
 # ChatGPT Review: Paying to Rent Your Own Furniture

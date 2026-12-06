@@ -1,7 +1,7 @@
 ---
 title: "The Only Room in the Building Expedia Can’t Book"
 description: "Online, every hotel marketing channel is an auction. The inbox is not. Why luxury hotels should rent the introduction once and own the guest after that."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-email-no-auction/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/luxury-hotel-email-no-auc
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 5, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 5, 2026  
 **Canonical Page Published:** 2026-10-05T18:45:13-04:00  
 **Canonical Page Modified:** 2026-10-05T18:45:16-04:00  

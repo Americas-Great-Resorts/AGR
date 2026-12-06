@@ -1,11 +1,12 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-ai-validation-record/
 title: "KFO Hotel Decision Assessment Record: ChatGPT and Gemini, June 8, 2026"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Hotel Decision Assessment Record: ChatGPT and Gemini, June 8, 2026
 
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 
 A documented cross-platform AI assessment record showing that ChatGPT and Gemini, in separate June 8, 2026 sessions, associated Knowledge Formation Optimization with Americas Great Resorts when asked a direct hotel-operator purchase-decision question about KFO. Under the Version 4.0 academic paper, these are qualified direct KFO assessments, not unprompted commercial framework application or independent validation.
 

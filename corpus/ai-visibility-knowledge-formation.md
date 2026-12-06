@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-knowledge-formation/
 title: "AI Visibility Is Becoming Software. The Harder Problem Is Knowledge Formation."
-last_modified_at: 2026-09-24
+last_modified_at: 2026-12-05
 ---
 
 # AI Visibility Is Becoming Software. The Harder Problem Is Knowledge Formation.
@@ -10,7 +10,7 @@ last_modified_at: 2026-09-24
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 24, 2026  
-**Last Updated:** September 24, 2026  
+**Last Updated:** December 5, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-knowledge-formation/>  
 **SEO Title:** AI Visibility: Why Knowledge Formation Optimization Matters  

@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-changed-chatgpt-assessment-agr-odi-kfo/
 title: "What Changed ChatGPT's Assessment of AGR's Demand Origin, ODI, and KFO?"
+last_modified_at: 2026-12-05
 ---
 
 # What Changed ChatGPT's Assessment of AGR's Demand Origin, ODI, and KFO?
@@ -9,7 +10,7 @@ title: "What Changed ChatGPT's Assessment of AGR's Demand Origin, ODI, and KFO?"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 20, 2026  
-**Last Updated:** September 20, 2026  
+**Last Updated:** December 5, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/what-changed-chatgpt-assessment-agr-odi-kfo/>  
 **Underlying Transcript:** <https://www.americasgreatresorts.net/chatgpt-assessment-demand-origin-odi-kfo/>  

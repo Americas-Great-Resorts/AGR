@@ -1,7 +1,7 @@
 ---
 title: "Hotel Email Marketing Services for Luxury Hotels: New Guest Acquisition"
 description: "AGR's hotel email marketing services help luxury hotels reach affluent travelers beyond their guest lists through managed campaigns and booking attribution."
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/agr-hotel-email-marketing-services/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/agr-hotel-email-marketing
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 10, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 20, 2026  
 **Canonical Page Published:** 2026-04-10T09:04:00-04:00  
 **Canonical Page Modified:** 2026-11-20T10:02:22-04:00  

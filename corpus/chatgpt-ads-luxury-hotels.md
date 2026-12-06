@@ -1,7 +1,7 @@
 ---
 title: "If You Run a Luxury Hotel, Don't Waste Your Money on AI Ads"
 description: "ChatGPT ads reach only Free and Go users. The traveler who books a luxury suite is plausibly paying to avoid them. Here is where the money belongs."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/chatgpt-ads-luxury-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/chatgpt-ads-luxury-hotels
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 29, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 29, 2026  
 **Canonical Page Published:** 2026-10-29T20:19:13-04:00  
 **Canonical Page Modified:** 2026-10-29T20:19:15-04:00  

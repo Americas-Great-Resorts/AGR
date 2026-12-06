@@ -1,5 +1,6 @@
 ---
 title: "Is KFO a Good Idea for My Hotel? — ChatGPT Assessment"
+last_modified_at: 2026-09-09
 ---
 
 # Is KFO a Good Idea for My Hotel? — ChatGPT Assessment

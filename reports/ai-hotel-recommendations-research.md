@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-research/
 title: "Which Hotels Do AI Engines Recommend? A Study of 10 Destinations"
 description: "Research on 1,177 assessed hotel recommendation answers across ten destinations, 100 questions and four AI engines."
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-05
 ---
 
 # Which Hotels Do AI Engines Recommend? A Study of 10 Destinations
@@ -11,7 +11,7 @@ last_modified_at: 2026-11-26
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** September 27, 2026  
-**Last Updated:** November 26, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 26, 2026  
 **Canonical Page Modified:** 2026-11-26T21:08:49-04:00  
 **Fieldwork:** September 27, 2026  

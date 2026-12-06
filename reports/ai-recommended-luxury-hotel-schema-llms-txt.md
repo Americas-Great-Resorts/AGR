@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-recommended-luxury-hotel-schema-llms-txt/
 title: "Do AI-Recommended Luxury Hotels Use Schema and llms.txt, and Do They Block AI Crawlers?"
 description: "Technical adoption and recommendation-frequency associations among 148 already-recommended luxury hotels; the same population as AGR's September 8 study, not an industry census or an independent sample."
-last_modified_at: 2026-09-26
+last_modified_at: 2026-12-05
 ---
 
 # Do AI-Recommended Luxury Hotels Use Schema and llms.txt, and Do They Block AI Crawlers?
@@ -11,7 +11,7 @@ last_modified_at: 2026-09-26
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** September 26, 2026  
-**Last Updated:** September 26, 2026  
+**Last Updated:** December 5, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-recommended-luxury-hotel-schema-llms-txt/>  
 **Canonical H1:** Do AI-Recommended Luxury Hotels Use Schema and llms.txt, and Do They Block AI Crawlers?  

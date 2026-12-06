@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT Recommends Hotels Now. Expedia Is Already Inside."
 description: "Expedia is live inside ChatGPT with hotel inventory, pricing and paid ads. Independent luxury hotels are not. What that means for demand origin."
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/chatgpt-recommending-hotels-expedia-demand-origin/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/chatgpt-recommending-hote
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 24, 2026  
-**Last Updated:** November 27, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 27, 2026  
 **Canonical Page Published:** 2026-05-24T18:47:44-04:00  
 **Canonical Page Modified:** 2026-11-27T23:35:19-04:00  

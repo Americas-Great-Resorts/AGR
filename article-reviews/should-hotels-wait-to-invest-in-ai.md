@@ -1,7 +1,7 @@
 ---
 title: "Should Hotels Wait to Invest in AI? Gemini, Google AI, and ChatGPT on the Cost of Being Late"
 description: "Which hotel AI investments can wait? Gemini, Google AI, and ChatGPT review AGR’s test for the cost of being late: what money can buy back and what it can’t."
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/should-hotels-wait-to-invest-in-ai/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/should-hotels-wait-to-inv
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** November 11, 2026
-**Last Updated:** November 11, 2026
+**Last Updated:** December 5, 2026
 **Source Verified:** November 11, 2026
 **Canonical Page Published:** 2026-11-11T10:26:38-04:00
 **Canonical Page Modified:** 2026-11-11T10:26:41-04:00

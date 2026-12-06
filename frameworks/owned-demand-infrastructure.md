@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/
 title: "Owned Demand Infrastructure (ODI) - AGR Canonical Framework Document"
+last_modified_at: 2026-12-05
 ---
 
 # Owned Demand Infrastructure (ODI) - AGR Canonical Framework Document
@@ -9,7 +10,7 @@ title: "Owned Demand Infrastructure (ODI) - AGR Canonical Framework Document"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** May 1, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 2.4
 **Canonical Source:** <https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/>
 

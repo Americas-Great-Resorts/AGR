@@ -1,5 +1,6 @@
 ---
 title: "Documented Capture Record: ChatGPT KFO Fabrication and Correction, with Gemini and Google AI Controls"
+last_modified_at: 2026-08-20
 ---
 
 # Documented Capture Record: ChatGPT KFO Fabrication and Correction, with Gemini and Google AI Controls

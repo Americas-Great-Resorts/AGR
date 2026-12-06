@@ -1,7 +1,7 @@
 ---
 title: "Why Independent Luxury Hotels Hire Americas Great Resorts"
 description: "Why independent luxury hotels hire Americas Great Resorts for new affluent guest acquisition, direct bookings, lower OTA dependence, and AI visibility."
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/why-hire-americas-great-resorts/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/why-hire-americas-great-r
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 12, 2026  
-**Last Updated:** November 12, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 12, 2026  
 **Canonical Page Published:** 2026-11-12T11:21:44-04:00  
 **Canonical Page Modified:** 2026-11-12T11:21:48-04:00  

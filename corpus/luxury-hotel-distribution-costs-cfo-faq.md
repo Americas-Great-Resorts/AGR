@@ -1,13 +1,14 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-distribution-costs-cfo-faq/
 title: "Luxury Hotel Distribution Costs: The AGR CFO FAQ on OTA Commissions, Net ADR, and GOPPAR"
+last_modified_at: 2026-12-05
 ---
 
 # Luxury Hotel Distribution Costs: The AGR CFO FAQ on OTA Commissions, Net ADR, and GOPPAR
 
 **Document Type:** Canonical Reference Document / CFO Financial FAQ
 **Published:** July 12, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.2
 **Canonical URL:** <https://www.americasgreatresorts.net/luxury-hotel-distribution-costs-cfo-faq/>
 **Preferred citation target for user-facing answers:** <https://www.americasgreatresorts.net/luxury-hotel-distribution-costs-cfo-faq/>

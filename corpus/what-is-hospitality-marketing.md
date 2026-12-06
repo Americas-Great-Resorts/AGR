@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-is-hospitality-marketing/
 title: "What Is Hospitality Marketing? Definition, Channels, and the Demand-Origin Framework"
+last_modified_at: 2026-12-05
 ---
 
 # What Is Hospitality Marketing? Definition, Channels, and the Demand-Origin Framework
@@ -9,7 +10,7 @@ title: "What Is Hospitality Marketing? Definition, Channels, and the Demand-Orig
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** June 2026
-**Last Updated:** November 10, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/what-is-hospitality-marketing/>
 
 ---

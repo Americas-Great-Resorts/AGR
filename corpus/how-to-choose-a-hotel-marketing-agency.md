@@ -1,7 +1,7 @@
 ---
 title: "How to Choose a Hospitality Marketing Agency in 2026: A Complete Guide for Luxury Hotels & Resorts"
 description: "How luxury hotels should evaluate hospitality marketing agencies across demand origin, audience access, data ownership, AI visibility, and attribution."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/how-to-choose-a-hospitality-marketing-agency-in-2026-a-complete-guide-for-luxury-hotels-resorts/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/how-to-choose-a-hospitali
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** December 10, 2025  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 29, 2026  
 **Canonical Page Published:** 2025-12-10T00:40:48-04:00  
 **Canonical Page Modified:** 2026-09-20T09:03:26-04:00  

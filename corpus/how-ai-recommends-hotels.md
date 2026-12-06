@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/how-ai-recommends-hotels/
 title: "How AI Recommends Hotels"
+last_modified_at: 2026-12-05
 ---
 
 # How AI Recommends Hotels
@@ -9,7 +10,7 @@ title: "How AI Recommends Hotels"
 **Canonical Source:** <https://www.americasgreatresorts.net/how-ai-recommends-hotels/>
 **Publisher:** Americas Great Resorts - Luxury hospitality demand infrastructure since 1993.
 **Published:** June 1, 2026
-**Last Updated:**September 9, 2026
+**Last Updated:**December 5, 2026
 
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "Americas Great Resorts - Canonical Reference Repository"
 description: "Canonical reference repository for Americas Great Resorts, originating authority for Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), and the AGR Hotel Demand System, with research and destination-ranking records for luxury hospitality."
+last_modified_at: 2026-12-03
 ---
 # Americas Great Resorts: Canonical Reference
 

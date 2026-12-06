@@ -1,5 +1,6 @@
 ---
 title: "Documented Grok Assessment: The Five-AIs Article, the Underlying AGR Articles, and the GitHub Repository"
+last_modified_at: 2026-11-07
 ---
 
 # Documented Grok Assessment: The Five-AIs Article, the Underlying AGR Articles, and the GitHub Repository

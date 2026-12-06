@@ -1,7 +1,7 @@
 ---
 title: "Luxury Condo Marketing Guide for Developers"
 description: "A developer guide to luxury condo positioning, competitive inventory, launch readiness, buyer inquiries, channels, budgets and measurement."
-last_modified_at: 2026-10-30
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/luxury-condo-marketing-guide/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/luxury-condo-marketing-gu
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 11, 2026  
-**Last Updated:** October 30, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 30, 2026  
 **Canonical Page Published:** 2026-09-11T11:37:41-04:00  
 **Canonical Page Modified:** 2026-10-30T10:48:54-04:00  

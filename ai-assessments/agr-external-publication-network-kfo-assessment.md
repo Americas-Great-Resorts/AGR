@@ -1,5 +1,6 @@
 ---
 title: "An AI Assessment of AGR's External Publication Network and KFO Framework"
+last_modified_at: 2026-09-09
 ---
 
 # An AI Assessment of AGR's External Publication Network and KFO Framework

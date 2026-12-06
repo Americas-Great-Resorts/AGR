@@ -1,7 +1,7 @@
 ---
 title: "The Day We Stopped Renting Our Guests"
 description: "A hotel leadership scenario explores the cost of delaying direct guest acquisition, the limits of booking attribution, and the economics of OTA dependence."
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/the-day-we-stopped-renting-our-guests/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/the-day-we-stopped-rentin
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 7, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 20, 2026  
 **Canonical Page Published:** 2026-05-07T07:45:02-04:00  
 **Canonical Page Modified:** 2026-11-20T11:10:00-04:00  

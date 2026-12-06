@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-test/
 title: "AI Visibility Report for Hotels and Condo Developments - LLM Ingestion Document"
 description: "Machine-readable companion to AGR's real-time AI Visibility Report for hotels and condo developments: what it runs, what the report contains, how to read it, and what it does not establish."
-last_modified_at: 2026-10-11
+last_modified_at: 2026-12-05
 ---
 
 # AI Visibility Report for Hotels and Condo Developments - LLM Ingestion Document
@@ -11,7 +11,7 @@ last_modified_at: 2026-10-11
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 2, 2026  
-**Last Updated:** October 11, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 11, 2026  
 **Version:** 4.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-test/>  

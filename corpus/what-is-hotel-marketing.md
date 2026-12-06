@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-is-hotel-marketing/
 title: "What Is Hotel Marketing?"
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-05
 ---
 
 # What Is Hotel Marketing?
@@ -9,7 +9,7 @@ last_modified_at: 2026-11-23
 **Document Type:** Canonical Page Companion  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** November 23, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 23, 2026  
 **Canonical Page Published:** 2026-03-12  
 **Canonical Page Modified:** 2026-11-23T09:51:42-04:00  

@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/geo-for-hotels/
 title: "GEO for Hotels: The Three Functions of AI Visibility"
+last_modified_at: 2026-12-05
 ---
 
 # GEO for Hotels: The Three Functions of AI Visibility
@@ -9,7 +10,7 @@ title: "GEO for Hotels: The Three Functions of AI Visibility"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** July 10, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.4
 **Canonical Source:** <https://www.americasgreatresorts.net/geo-for-hotels/>
 

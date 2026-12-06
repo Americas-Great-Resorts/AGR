@@ -1,5 +1,6 @@
 ---
 title: "Gemini Behavioral Capture — KFO / Suggestibility"
+last_modified_at: 2026-07-14
 ---
 
 # Gemini Behavioral Capture — KFO / Suggestibility

@@ -27,6 +27,9 @@
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="article">
+{%- if page.last_modified_at %}
+<meta property="article:modified_time" content="{{ page.last_modified_at | date: '%Y-%m-%d' }}">
+{%- endif %}
 <meta property="og:site_name" content="{{ site.entity.name }}">
 <meta property="og:title" content="{{ t }}">
 <meta property="og:description" content="{{ d }}">
@@ -63,6 +66,25 @@
       "{{ site.entity.hospitalitynet }}"
     ]
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "{{ self_url }}#webpage",
+  "url": "{{ self_url }}",
+  "name": {{ t | jsonify }},
+  "description": {{ d | strip_html | strip_newlines | jsonify }},
+  "inLanguage": "en-US",
+  {%- if page.last_modified_at %}
+  "dateModified": "{{ page.last_modified_at | date: '%Y-%m-%d' }}",
+  {%- endif %}
+  {%- if original_url %}
+  "isBasedOn": "{{ original_url }}",
+  {%- endif %}
+  "publisher": { "@id": "{{ site.entity.id }}" },
+  "author": { "@id": "{{ site.entity.person_id }}" }
 }
 </script>
 
@@ -130,6 +152,9 @@
       <span>Origin: <b>{{ site.entity.name }}</b></span>
       <span>Est. <b>{{ site.entity.founded }}</b></span>
       <span><a href="{{ site.entity.canonical }}">www.americasgreatresorts.net</a></span>
+      {%- if page.last_modified_at %}
+      <span>Last modified: <b>{{ page.last_modified_at | date: "%B %-d, %Y" }}</b></span>
+      {%- endif %}
     </div>
   </div>
   <style>

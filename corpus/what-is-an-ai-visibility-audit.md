@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-is-an-ai-visibility-audit/
 title: "What Is an AI Visibility Audit: Method, Scope, Deliverable, and Claim Boundaries"
+last_modified_at: 2026-12-05
 ---
 # What Is an AI Visibility Audit: Method, Scope, Deliverable, and Claim Boundaries
 
@@ -8,7 +9,7 @@ title: "What Is an AI Visibility Audit: Method, Scope, Deliverable, and Claim Bo
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** August 31, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.2  
 **Canonical Source:** <https://www.americasgreatresorts.net/what-is-an-ai-visibility-audit/>
 
@@ -238,7 +239,7 @@ The AI Visibility Audit is not a subscription, a monitoring product, a certifica
 ## Document Version and Publication Record
 
 First published: August 31, 2026  
-Last updated: September 9, 2026
+Last updated: December 5, 2026
 Version: 1.2  
 Status: Active Corpus Authority Page  
 Document type: Canonical Reference Document / Method Specification  

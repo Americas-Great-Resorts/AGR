@@ -1,7 +1,7 @@
 ---
 title: "What Three AIs Understood About How Travelers Discover Hotels"
 description: "Learn how to check if ChatGPT, Gemini, and Google AI recommend your hotel when travelers ask where to stay, and see where the links lead."
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-readings-hotel-ai-discovery/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-readings-hotel-ai-disc
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** November 11, 2026
-**Last Updated:** November 11, 2026
+**Last Updated:** December 5, 2026
 **Source Verified:** November 11, 2026
 **Canonical Page Published:** 2026-11-11T09:28:47-04:00
 **Canonical Page Modified:** 2026-11-11T09:28:51-04:00

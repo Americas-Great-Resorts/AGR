@@ -1,7 +1,7 @@
 ---
 title: "How to Market New Branded Condo Residences"
 description: "Market new branded condo residences by justifying the premium, demonstrating documented brand benefits and keeping the project distinct in search and AI answers."
-last_modified_at: 2026-10-30
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/new-branded-condo-residences-marketing/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/new-branded-condo-residen
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 30, 2026  
-**Last Updated:** October 30, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 30, 2026  
 **Canonical Page Published:** 2026-10-30T10:38:10-04:00  
 **Canonical Page Modified:** 2026-10-30T10:38:12-04:00  

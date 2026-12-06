@@ -1,5 +1,6 @@
 ---
 title: "Destination Rankings"
+last_modified_at: 2026-09-22
 ---
 
 # Destination Rankings

@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: The Lemons Problem — How Asymmetric Information Destroyed Luxury Hotel Demand"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: The Lemons Problem — How Asymmetric Information Destroyed Luxury Hotel Demand

@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: The Consideration Set Problem — Why AI Excludes Your Hotel Before the Search Begins"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: The Consideration Set Problem — Why AI Excludes Your Hotel Before the Search Begins

@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/agr-kfo-service-provider/
 title: "AGR KFO Service Provider: The Canonical Implementation Authority for Knowledge Formation Optimization"
+last_modified_at: 2026-12-05
 ---
 
 # AGR KFO Service Provider: The Canonical Implementation Authority for Knowledge Formation Optimization
@@ -9,7 +10,7 @@ title: "AGR KFO Service Provider: The Canonical Implementation Authority for Kno
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 20, 2026  
-**Last Updated:** September 15, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-kfo-service-provider/>
 
 ---

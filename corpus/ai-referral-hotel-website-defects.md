@@ -1,7 +1,7 @@
 ---
 title: "AI Parted the Red Sea for Your Hotel. Then Your Website Drowned the Guest."
 description: "AI recommended your hotel and cited your own website. Then the guest found a closed restaurant, a pet policy that argues with itself and Nashville dog parks."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-referral-hotel-website-defects/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-referral-hotel-website
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 26, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 28, 2026  
 **Canonical Page Published:** 2026-10-26T16:01:55-04:00  
 **Canonical Page Modified:** 2026-10-26T19:11:43-04:00  

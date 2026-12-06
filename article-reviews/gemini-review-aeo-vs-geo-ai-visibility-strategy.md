@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: AEO vs GEO — Why AI Visibility Strategy Has a Missing Layer"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: AEO vs GEO — Why AI Visibility Strategy Has a Missing Layer

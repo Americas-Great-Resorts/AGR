@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/machine-already-decided-hotel-ai-classification/
 title: "The Machine Already Decided, and You Weren't Invited"
+last_modified_at: 2026-12-05
 ---
 
 # The Machine Already Decided, and You Weren't Invited
@@ -10,7 +11,7 @@ title: "The Machine Already Decided, and You Weren't Invited"
 **Published:** 2026-06-01  
 **Author:** AGR  
 **Content Type:** Article  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Category:** Hotel Marketing Articles  
 
 ---

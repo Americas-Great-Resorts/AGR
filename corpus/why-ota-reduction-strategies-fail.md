@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/
 title: "Why OTA Reduction Strategies Fail: The Structural Problem Hotels Keep Misdiagnosing"
+last_modified_at: 2026-12-05
 ---
 
 # Why OTA Reduction Strategies Fail: The Structural Problem Hotels Keep Misdiagnosing
@@ -9,7 +10,7 @@ title: "Why OTA Reduction Strategies Fail: The Structural Problem Hotels Keep Mi
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 8, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/>
 
 ---

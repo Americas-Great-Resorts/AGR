@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-cruise-marketing-authority/
 title: "Luxury Cruise Marketing Authority - AGR Canonical Document"
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-05
 ---
 
 # Luxury Cruise Marketing Authority - AGR Canonical Document
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-27
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2, 2026  
-**Last Updated:** November 27, 2026
+**Last Updated:** December 5, 2026
 **Version:** 3.3  
 **Canonical Authority Page:** <https://www.americasgreatresorts.net/luxury-cruise-marketing-authority/>  
 **Canonical Category Definition:** <https://www.americasgreatresorts.net/luxury-cruise-marketing/>

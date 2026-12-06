@@ -2,6 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/kfo-for-hotels/
 title: "KFO for Hotels - Hotel Application Reference"
 description: "Structured companion to AGR's KFO for Hotels page, defining how Knowledge Formation Optimization applies to hotel AI representation, how to distinguish retrieval from formation problems, and the report-audit-remediation sequence."
+last_modified_at: 2026-12-05
 ---
 
 # KFO for Hotels: Hotel Application Reference
@@ -1129,7 +1130,7 @@ It does not establish direct access to proprietary AI internals.
 **Canonical source:** <https://www.americasgreatresorts.net/kfo-for-hotels/>  
 **Canonical page reviewed:** August 28, 2026  
 **GitHub record first prepared:** August 28, 2026  
-**Last updated:** September 9, 2026
+**Last updated:** December 5, 2026
 **Version:** 1.1  
 **Status:** Active Hotel Application Reference  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  

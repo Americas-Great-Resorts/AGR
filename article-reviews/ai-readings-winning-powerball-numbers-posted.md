@@ -1,7 +1,7 @@
 ---
 title: "Gemini’s Lottery Warning for a Hotel Marketing Article"
 description: "Gemini gave lottery-scam advice when asked to review an AGR hotel marketing article. ChatGPT and Google AI recognized the Powerball metaphor."
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-readings-winning-powerball-numbers-posted/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-readings-winning-power
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 5, 2026  
-**Last Updated:** November 5, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 5, 2026  
 **Canonical Page Published:** 2026-11-05T00:48:59-04:00  
 **Canonical Page Modified:** 2026-11-05T00:49:02-04:00  

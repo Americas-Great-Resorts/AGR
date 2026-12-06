@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/
 title: "Documented Model Evaluation Record: ChatGPT Session on Knowledge Formation Optimization (KFO)"
+last_modified_at: 2026-12-05
 ---
 
 # Documented Model Evaluation Record: ChatGPT Session on Knowledge Formation Optimization (KFO)
@@ -14,7 +15,7 @@ title: "Documented Model Evaluation Record: ChatGPT Session on Knowledge Formati
 **Session Date:** July 15, 2026  
 **Published:** July 2026  
 **Version:** 1.1  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Model:** ChatGPT, logged-out guest mode; model version not displayed by the interface, recorded as unknown  
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/>  
 **Full Transcript:** [ai-assessments/chatgpt-kfo-evaluation-session-2026-07-15.md](./chatgpt-kfo-evaluation-session-2026-07-15.md) (in this repository; immutable reference: commit d0c8c65cb4d128eff2431fa43f020e79776d5778)  

@@ -1,7 +1,7 @@
 ---
 title: "South Florida Luxury Condo AI Visibility Report: Absent, Misrepresented, or Found?"
 description: "An analysis of 27 AI answers documenting omissions, conflicting project details, and misidentified sales channels for South Florida luxury condo developments."
-last_modified_at: 2026-11-04
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/south-florida-luxury-condo-ai-visibility-report/
 ---
 

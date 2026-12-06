@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/
 title: "Knowledge Formation Optimization (KFO): AGR Canonical Framework Document"
+last_modified_at: 2026-12-05
 ---
 
 # Knowledge Formation Optimization (KFO): AGR Canonical Framework Document
@@ -9,7 +10,7 @@ title: "Knowledge Formation Optimization (KFO): AGR Canonical Framework Document
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 9, 2026  
-**Last Updated:** September 15, 2026
+**Last Updated:** December 5, 2026
 **Version:** 3.1
 **Canonical Source:** <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>
 

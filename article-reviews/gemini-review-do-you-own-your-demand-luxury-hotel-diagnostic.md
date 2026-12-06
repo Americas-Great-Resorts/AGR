@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: Do You Own Your Demand? The Luxury Hotel Diagnostic"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: Do You Own Your Demand? The Luxury Hotel Diagnostic

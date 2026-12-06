@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-report-vs-audit/
 title: "AI Visibility Report and AI Visibility Audit: Definitions and Layer Classification"
+last_modified_at: 2026-12-05
 ---
 
 # AI Visibility Report and AI Visibility Audit: Definitions and Layer Classification
@@ -9,7 +10,7 @@ title: "AI Visibility Report and AI Visibility Audit: Definitions and Layer Clas
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** June 22, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 3.4  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-report-vs-audit/>  
 
@@ -168,7 +169,7 @@ KFO structures, aligns, corrects, and corroborates the public source environment
 ## Document Version and Publication Record
 
 First published: June 22, 2026
-Last updated: September 9, 2026
+Last updated: December 5, 2026
 Version: 3.4
 Status: Active Corpus Authority Page
 Document type: Canonical Reference Document / Category Definition

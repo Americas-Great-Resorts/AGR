@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: Why Luxury Hotels Keep Choosing the Loss They Know"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: Why Luxury Hotels Keep Choosing the Loss They Know

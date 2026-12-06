@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/methodology-and-data-provenance/
 title: "Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset"
+last_modified_at: 2026-12-05
 ---
 
 # Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset
@@ -9,7 +10,7 @@ title: "Methodology and Data Provenance: How Americas Great Resorts Measures Cam
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** June 28, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.1
 **Canonical Source:** <https://www.americasgreatresorts.net/methodology-and-data-provenance/>
 

@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT Review: Your AI Vendor Is a Dot-Com Startup. You Just Don't Know It Yet."
+last_modified_at: 2026-09-09
 ---
 
 # ChatGPT Review: Your AI Vendor Is a Dot-Com Startup. You Just Don't Know It Yet.

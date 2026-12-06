@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-is-hotel-marketing/
 title: "The AGR Hotel Demand System - AGR Canonical Framework Document"
+last_modified_at: 2026-12-05
 ---
 
 # The AGR Hotel Demand System - AGR Canonical Framework Document
@@ -9,7 +10,7 @@ title: "The AGR Hotel Demand System - AGR Canonical Framework Document"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** June 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.3
 **Canonical Source:** <https://www.americasgreatresorts.net/what-is-hotel-marketing/>
 

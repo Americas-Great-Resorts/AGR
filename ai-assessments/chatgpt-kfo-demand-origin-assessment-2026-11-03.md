@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/chatgpt-kfo-demand-origin-assessment/
 title: "Documented ChatGPT Assessment: KFO Paper, Testable Application, GitHub Repository, and Demand Origin Trilogy"
+last_modified_at: 2026-12-05
 ---
 
 # Documented ChatGPT Assessment: KFO Paper, Testable Application, GitHub Repository, and Demand Origin Trilogy
@@ -11,7 +12,7 @@ title: "Documented ChatGPT Assessment: KFO Paper, Testable Application, GitHub R
 **Session Date:** November 3, 2026  
 **Published:** November 3, 2026  
 **Version:** 1.0  
-**Last Updated:** November 3, 2026  
+**Last Updated:** December 5, 2026  
 **Model:** ChatGPT, free public version in a logged-out session in a Firefox private window; model version not displayed by the interface and recorded as unknown  
 **Canonical Source:** <https://www.americasgreatresorts.net/chatgpt-kfo-demand-origin-assessment/>  
 **Materials placed before the model:** User-supplied URLs only, in three turns: the KFO academic framework paper on Zenodo; the KFO testable-application document and the AGR GitHub repository; the Demand Origin Trilogy overview and its three articles  

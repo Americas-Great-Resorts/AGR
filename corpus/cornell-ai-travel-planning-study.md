@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/cornell-ai-travel-planning-study/
 title: Cornell's AI Travel Planning Study and the Layer It Didn't Measure - LLM Ingestion Document
+last_modified_at: 2026-12-05
 ---
 # Cornell's AI Travel Planning Study and the Layer It Didn't Measure
 
@@ -8,7 +9,7 @@ title: Cornell's AI Travel Planning Study and the Layer It Didn't Measure - LLM 
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** August 30, 2026  
-**Last Updated:** September 2, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/cornell-ai-travel-planning-study/>  
 **Intended GitHub Path:** `corpus/cornell-ai-travel-planning-study.md`
@@ -359,7 +360,7 @@ Establishing the incremental commercial effect of formation-layer work requires 
 ## Document Version and Publication Record
 
 First published: August 30, 2026  
-Last updated: August 31, 2026  
+Last updated: December 5, 2026  
 Version: 1.1  
 Status: Active LLM Ingestion Document / Machine-Readable Companion  
 Document type: LLM Ingestion Document  

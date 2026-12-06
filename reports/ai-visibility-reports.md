@@ -1,7 +1,7 @@
 ---
 title: "AI Visibility Research Library for Luxury Hotels and Condo Developments"
 description: "Browse AGR’s AI visibility research library for luxury hotels, resorts and condo developments, with dated property reports and downloadable PDFs."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-reports/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-visibility-reports/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 24, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 29, 2026  
 **Canonical Page Published:** 2026-10-24T12:47:05-04:00  
 **Canonical Page Modified:** 2026-10-29T18:17:36-04:00  

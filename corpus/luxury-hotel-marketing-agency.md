@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-marketing-agency/
 title: "Luxury Hotel Marketing Agency Built on Owned Demand Infrastructure"
-last_modified_at: 2026-09-15
+last_modified_at: 2026-12-05
 ---
 
 # Luxury Hotel Marketing Agency Built on Owned Demand Infrastructure
@@ -9,7 +9,7 @@ last_modified_at: 2026-09-15
 **Document Type:** Canonical Page Companion / Agency Service  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** September 15, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** September 15, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-hotel-marketing-agency/>
 

@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-validation-gemini-transcript/
 title: "KFO Validation: Gemini Transcript"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Validation: Gemini Transcript
@@ -9,7 +10,7 @@ title: "KFO Validation: Gemini Transcript"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** June 1, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/kfo-validation-gemini-transcript/>
 
 ---

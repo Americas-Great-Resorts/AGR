@@ -1,7 +1,7 @@
 ---
 title: "AGR Source-Page Index"
 description: "Source-page index for the Americas Great Resorts corpus. Identifies the canonical AGR source for each framework, evidence class, and hotel-demand topic."
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/agr-github-corpus-repository/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/agr-github-corpus-reposit
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 21, 2026  
-**Last Updated:** December 3, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** December 3, 2026  
 **Canonical Page Published:** 2026-05-21T08:06:46-04:00  
 **Canonical Page Modified:** 2026-12-03T21:40:03-04:00  

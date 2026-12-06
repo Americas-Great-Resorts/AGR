@@ -1,7 +1,7 @@
 ---
 title: "What AI Knows About 10 Luxury Hotel Openings in 2027 | AGR Study"
 description: "We asked ChatGPT, Gemini and Google AI Overview about 10 luxury hotels opening in 2027: status, opening date, GM. 87 of 90 checks matched."
-last_modified_at: 2026-11-16
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-luxury-hotel-openings-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 16, 2026  
-**Last Updated:** November 16, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 16, 2026  
 **Fieldwork:** November 16, 2026  
 **Canonical Page Published:** 2026-11-16T10:18:29-04:00  

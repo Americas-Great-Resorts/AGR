@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/late-is-cheap-until-it-isnt/
 title: "The Two Kinds of Late: Purchasable Delay and Time-Compounding Delay in Hotel Technology Adoption"
+last_modified_at: 2026-12-05
 ---
 
 ## Scope and Purpose

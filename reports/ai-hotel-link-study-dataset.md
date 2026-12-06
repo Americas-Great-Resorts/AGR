@@ -1,7 +1,7 @@
 ---
 title: "AI Hotel Link Study Dataset | 900 AI Answers | AGR"
 description: "Download AGR’s dataset of 900 hotel answers from ChatGPT, Google AI Mode and Gemini. Explore hotel mentions, official website links and citations in CSV or JSON."
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study-datas
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** December 1, 2026  
-**Last Updated:** December 1, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** December 1, 2026  
 **Fieldwork:** November 11, 2026  
 **Canonical Page Published:** 2026-12-01T23:19:11-04:00  

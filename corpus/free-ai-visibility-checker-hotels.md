@@ -1,7 +1,7 @@
 ---
 title: "Free AI Visibility Checker for Hotels & New Condos: See What ChatGPT, Gemini and Google Say About Your Property"
 description: "Free AI visibility checker for hotels and condo developments. See if ChatGPT, Gemini and Google AI Mode recommend your property, which competitors appear, and where links lead."
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/free-ai-visibility-checker-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/free-ai-visibility-checke
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 23, 2026  
-**Last Updated:** November 23, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 23, 2026  
 **Canonical Page Published:** 2026-11-23T09:40:29-04:00  
 **Canonical Page Modified:** 2026-11-23T09:47:59-04:00  

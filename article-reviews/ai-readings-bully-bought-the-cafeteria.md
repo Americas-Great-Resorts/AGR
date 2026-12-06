@@ -1,7 +1,7 @@
 ---
 title: "What AI Made of “The Bully Bought the Cafeteria”"
 description: "Google AI, ChatGPT, and Gemini read “The Bully Bought the Cafeteria.” See where they differed on OTA influence, AI training data, and hotel discovery."
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-readings-bully-bought-the-cafeteria/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-readings-bully-bought-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 4, 2026  
-**Last Updated:** November 5, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 5, 2026  
 **Canonical Page Published:** 2026-11-04T23:30:45-04:00  
 **Canonical Page Modified:** 2026-11-04T23:30:48-04:00  

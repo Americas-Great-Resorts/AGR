@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-taught-ai-kfo/
 title: "KFO Taught AI KFO"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Taught AI KFO
@@ -10,7 +11,7 @@ title: "KFO Taught AI KFO"
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2026  
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-taught-ai-kfo/>
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 
 ---
 

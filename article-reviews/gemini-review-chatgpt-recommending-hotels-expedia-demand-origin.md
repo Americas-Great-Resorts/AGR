@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: ChatGPT Just Started Recommending Hotels. Expedia Is Already in the Room."
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: ChatGPT Just Started Recommending Hotels. Expedia Is Already in the Room.

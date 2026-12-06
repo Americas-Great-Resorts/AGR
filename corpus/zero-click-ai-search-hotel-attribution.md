@@ -1,7 +1,7 @@
 ---
 title: "The Invisible Attribution of Zero-Click AI Search in Hospitality"
 description: "AI recommends your hotel. The OTA, Google or the phone gets the credit. How zero-click AI search hides hotel bookings, and how to measure AI attribution."
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/zero-click-ai-search-hotel-attribution/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/zero-click-ai-search-hote
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 27, 2026  
-**Last Updated:** December 1, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** December 1, 2026  
 **Canonical Page Published:** 2026-11-27T23:20:28-04:00  
 **Canonical Page Modified:** 2026-12-01T23:29:30-04:00  

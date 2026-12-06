@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/three-day-old-page-outranked-forbes/
 title: "A Three-Day-Old Page Outranked Forbes and Condé Nast: A Documented Google Ranking and Answer-Formation Instability Observation"
+last_modified_at: 2026-12-05
 ---
 
 # A Three-Day-Old Page Outranked Forbes and Condé Nast: A Documented Google Ranking and Answer-Formation Instability Observation
@@ -11,7 +12,7 @@ title: "A Three-Day-Old Page Outranked Forbes and Condé Nast: A Documented Goog
 **Published:** July 14, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/three-day-old-page-outranked-forbes/>
 
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 ---
 
 ## Scope

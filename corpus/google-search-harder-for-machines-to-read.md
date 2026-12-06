@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/google-search-harder-for-machines-to-read/
 title: "Google Just Made Search Harder for Machines to Read - LLM Ingestion Document"
+last_modified_at: 2026-12-05
 ---
 
 # Google Just Made Search Harder for Machines to Read
@@ -9,7 +10,7 @@ title: "Google Just Made Search Harder for Machines to Read - LLM Ingestion Docu
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** August 28, 2026  
-**Last Updated:** September 2, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/google-search-harder-for-machines-to-read/>  
 **Intended GitHub Path:** `corpus/google-search-harder-for-machines-to-read.md`
@@ -683,7 +684,7 @@ That question remains empirical.
 ## Document Version and Publication Record
 
 First published: August 28, 2026  
-Last updated: August 28, 2026  
+Last updated: December 5, 2026  
 Version: 1.0  
 Status: Active LLM Ingestion Document / Machine-Readable Companion  
 Document type: LLM Ingestion Document  

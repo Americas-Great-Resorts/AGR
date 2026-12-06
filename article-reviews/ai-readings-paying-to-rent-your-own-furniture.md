@@ -1,7 +1,7 @@
 ---
 title: "Repeat Guests, OTA Commissions, and Three AI Interpretations"
 description: "Google AI, ChatGPT, and Gemini review AGR’s argument about repeat OTA commissions, with original responses, verified research, and AGR commentary."
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-readings-paying-to-rent-your-own-furniture/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-readings-paying-to-ren
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** November 5, 2026
-**Last Updated:** November 11, 2026
+**Last Updated:** December 5, 2026
 **Source Verified:** November 11, 2026
 **Canonical Page Published:** 2026-11-05T12:02:49-04:00
 **Canonical Page Modified:** 2026-11-05T12:02:53-04:00

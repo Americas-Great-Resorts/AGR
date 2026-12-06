@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/odi-layer-two-comparison/
 title: "The ODI Layer Two Comparison Set: Why the External Demand Asset Cannot Be Replicated on a Relevant Timeline"
+last_modified_at: 2026-12-05
 ---
 
 # The ODI Layer Two Comparison Set: Why the External Demand Asset Cannot Be Replicated on a Relevant Timeline
@@ -9,7 +10,7 @@ title: "The ODI Layer Two Comparison Set: Why the External Demand Asset Cannot B
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** June 28, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 3.3
 **Canonical Source:** <https://www.americasgreatresorts.net/odi-layer-two-comparison/>
 

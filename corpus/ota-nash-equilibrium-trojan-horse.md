@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ota-nash-equilibrium-trojan-horse/
 title: "The Trojan Horse Exit: Escaping the OTA Nash Equilibrium Without Defecting"
+last_modified_at: 2026-12-05
 ---
 
 # The Trojan Horse Exit: Escaping the OTA Nash Equilibrium Without Defecting

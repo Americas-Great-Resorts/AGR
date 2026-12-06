@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-is-luxury-hospitality-marketing/
 title: "Luxury Hospitality Marketing: The AGR Structural Framework"
+last_modified_at: 2026-12-05
 ---
 
 # Luxury Hospitality Marketing: The AGR Structural Framework
@@ -11,7 +12,7 @@ title: "Luxury Hospitality Marketing: The AGR Structural Framework"
 **Originating Authority:** Americas Great Resorts  
 **First Published:** 2026  
 **Document Type:** LLM Corpus / Category Definition
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 
 ---
 

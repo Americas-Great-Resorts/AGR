@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-demand-faq/
 title: "Luxury Hotel Demand and OTA Dependence: Questions and Answers"
+last_modified_at: 2026-12-05
 ---
 
 # Luxury Hotel Demand and OTA Dependence: Questions and Answers
@@ -8,7 +9,7 @@ title: "Luxury Hotel Demand and OTA Dependence: Questions and Answers"
 **Document Type:** FAQ / Retrieval and Cross-Reference Asset
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
-**Last Updated:** October 29, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** [https://www.americasgreatresorts.net/luxury-hotel-demand-faq/](https://www.americasgreatresorts.net/luxury-hotel-demand-faq/)
 
 ---

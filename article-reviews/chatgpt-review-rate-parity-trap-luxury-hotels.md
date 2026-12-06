@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT Review: The Rate Parity Trap — What It Really Costs Luxury Hotels"
+last_modified_at: 2026-09-09
 ---
 
 # ChatGPT Review: The Rate Parity Trap — What It Really Costs Luxury Hotels

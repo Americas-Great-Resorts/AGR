@@ -1,5 +1,6 @@
 ---
 title: "Documented Model Evaluation Record: ChatGPT Adversarial Review of the KFO Falsification Protocol"
+last_modified_at: 2026-08-09
 ---
 
 # Documented Model Evaluation Record: ChatGPT Adversarial Review of the KFO Falsification Protocol

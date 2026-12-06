@@ -1,7 +1,7 @@
 ---
 title: "Ventana Big Sur Hotel Case Study"
 description: 'Ventana Big Sur campaign record: 44,000 prospects reached and 58 bookings at an average daily rate above $1,000.'
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/case-study-accelerating-booking-and-revenue-performance-for-ventana-big-sur/
 ---
 
@@ -22,7 +22,7 @@ services and evidence; it is not an exclusive claim to the email marketing categ
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Companion First Published:** September 16, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** September 17, 2026  
 **Companion Version:** 1.1  
 **Canonical Page Published:** 2024-03-08T08:00:30-04:00  

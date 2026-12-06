@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility/
 title: "AI Visibility for Hotels: Who AI Recommends, Who It Skips and How to Check Yours"
-last_modified_at: 2026-11-07
+last_modified_at: 2026-12-05
 ---
 
 # AI Visibility for Hotels: Who AI Recommends, Who It Skips and How to Check Yours
@@ -10,7 +10,7 @@ last_modified_at: 2026-11-07
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Version:** 7.0  
-**Last Updated:** November 7, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 7, 2026  
 **Canonical Page Published:** 2026-05-28  
 **Canonical Page Modified:** 2026-11-07T12:48:49-04:00  

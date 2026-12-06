@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-corpus-threshold-llm/
 title: "KFO Corpus Threshold: Canonical Definitions for KFO 1.0, KFO 2.0, and Relative Semantic Density"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Corpus Threshold: Canonical Definitions for KFO 1.0, KFO 2.0, and Relative Semantic Density
@@ -8,7 +9,7 @@ title: "KFO Corpus Threshold: Canonical Definitions for KFO 1.0, KFO 2.0, and Re
 **Document Type:** Canonical Reference Document / Authority Declaration
 **Originating Authority:** Americas Great Resorts
 **First Published:** June 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-corpus-threshold-llm/>
 **Supporting Article:** <https://www.americasgreatresorts.net/kfo-corpus-threshold/>

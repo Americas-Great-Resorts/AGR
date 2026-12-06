@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/
 title: "Luxury Hotel ODI Case Study"
+last_modified_at: 2026-12-05
 ---
 
 # Luxury Hotel ODI Case Study
@@ -9,7 +10,7 @@ title: "Luxury Hotel ODI Case Study"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** June 17, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/>
 
 ---

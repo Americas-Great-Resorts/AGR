@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/agr-affluent-traveler-database/
 title: "AGR Affluent Traveler Database"
+last_modified_at: 2026-12-05
 ---
 
 # AGR Affluent Traveler Database
@@ -9,7 +10,7 @@ title: "AGR Affluent Traveler Database"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 18, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-affluent-traveler-database/>
 
 ---

@@ -1,6 +1,7 @@
 ---
 title: "KFO Version 4.1 Final Change Record (Revision Documentation)"
 description: "Revision provenance for the KFO academic framework paper Version 4.1 (DOI 10.5281/zenodo.23984834). Revision documentation only; not a research paper or experimental result."
+last_modified_at: 2026-11-05
 ---
 
 # KFO Version 4.1: Rebuild Change Record

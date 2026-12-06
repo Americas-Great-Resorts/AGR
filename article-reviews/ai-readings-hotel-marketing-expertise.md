@@ -1,7 +1,7 @@
 ---
 title: "What Makes a Hotel Marketing Expert? Three AI Readings"
 description: "Gemini, Google AI, and ChatGPT read AGR’s test for hotel marketing expertise. ChatGPT asks what evidence would show that AGR’s work improved hotel results."
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-readings-hotel-marketing-expertise/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-readings-hotel-marketi
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 4, 2026  
-**Last Updated:** November 5, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 5, 2026  
 **Canonical Page Published:** 2026-11-04T23:10:35-04:00  
 **Canonical Page Modified:** 2026-11-04T23:10:39-04:00  

@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: We Said This in 1998"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: We Said This in 1998

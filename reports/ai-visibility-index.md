@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-index/
 title: "The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology"
+last_modified_at: 2026-12-05
 ---
 
 # The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology
@@ -10,7 +11,7 @@ title: "The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, 
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Edition:** 2026, published July 29, 2026  
 **Version:** 1.4  
-**Last Updated:** November 17, 2026  
+**Last Updated:** December 5, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-index/>  
 **PDF Edition:** <https://www.americasgreatresorts.net/ai-visibility-index-2026.pdf>  
 

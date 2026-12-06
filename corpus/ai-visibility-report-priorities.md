@@ -1,7 +1,7 @@
 ---
 title: "AI Visibility Reports for Luxury Hotels and Condo Developments: What to Fix First"
 description: "Luxury hotel and condo teams can use these documented AI visibility findings to prioritize factual checks, inquiry routes, discovery gaps and responsibility."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-report-priorities/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-visibility-report-prio
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 29, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 29, 2026  
 **Canonical Page Published:** 2026-10-29T15:16:37-04:00  
 **Canonical Page Modified:** 2026-10-29T15:32:08-04:00  

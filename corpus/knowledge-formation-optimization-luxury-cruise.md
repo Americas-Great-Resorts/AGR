@@ -1,7 +1,7 @@
 ---
 title: "AI Visibility for Luxury Cruise Lines: Knowledge Formation Optimization (KFO)"
 description: "Improve AI visibility for luxury cruise lines with KFO. AGR corrects public sources and measures brand accuracy, discovery, and official inquiry routing."
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/knowledge-formation-optimization-luxury-cruise/
 ---
 

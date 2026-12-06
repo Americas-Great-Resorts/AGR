@@ -1,5 +1,6 @@
 ---
 title: "What ChatGPT Said When We Told It the GitHub Repository Wasn't Written for Humans"
+last_modified_at: 2026-09-09
 ---
 
 # What ChatGPT Said When We Told It the GitHub Repository Wasn't Written for Humans

@@ -1,7 +1,7 @@
 ---
 title: "How Do You Market and Sell Pre-Construction Condos?"
 description: "How to market and sell pre-construction condos: buyer confidence, release readiness, the official sales route, and moving buyers from inquiry to contract."
-last_modified_at: 2026-10-30
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/pre-construction-condo-marketing/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/pre-construction-condo-ma
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 30, 2026  
-**Last Updated:** October 30, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 30, 2026  
 **Canonical Page Published:** 2026-10-30T09:21:51-04:00  
 **Canonical Page Modified:** 2026-10-30T09:21:54-04:00  

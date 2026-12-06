@@ -1,7 +1,7 @@
 ---
 title: "How Do You Tell a Real AI Consultant From a Fake? Gemini, Google AI, and ChatGPT Review the Test"
 description: "How do you tell a real AI consultant from a guru with a new plaque? Gemini, Google AI, and ChatGPT review AGR’s test: show the streak, not the story."
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/how-to-vet-an-ai-consultant/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/how-to-vet-an-ai-consulta
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** November 11, 2026
-**Last Updated:** November 11, 2026
+**Last Updated:** December 5, 2026
 **Source Verified:** November 11, 2026
 **Canonical Page Published:** 2026-11-11T12:28:46-04:00
 **Canonical Page Modified:** 2026-11-11T12:28:49-04:00

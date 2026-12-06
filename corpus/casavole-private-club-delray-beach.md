@@ -1,7 +1,7 @@
 ---
 title: "Casavole’s Plan for a Private Oceanfront Club in Delray Beach"
 description: "Casavole plans an invitation-based oceanfront club in Delray Beach with 300 founding members, a 40-suite hotel, and spaces shared by members and guests."
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/casavole-private-club-delray-beach/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/casavole-private-club-del
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** December 3, 2026  
-**Last Updated:** December 3, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** December 3, 2026  
 **Canonical Page Published:** 2026-12-03T12:13:33-04:00  
 **Canonical Page Modified:** 2026-12-03T12:13:37-04:00  

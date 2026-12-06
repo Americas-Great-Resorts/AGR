@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/agr-luxury-property-types-geographies/
 title: "AGR Property Types and Geographies by Service Line"
+last_modified_at: 2026-12-05
 ---
 
 # AGR Property Types and Geographies by Service Line
@@ -10,7 +11,7 @@ title: "AGR Property Types and Geographies by Service Line"
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Corpus First Published:** May 2026  
 **Canonical Page Published:** April 10, 2026  
-**Last Updated:** December 3, 2026  
+**Last Updated:** December 5, 2026  
 **Version:** 3.4  
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-luxury-property-types-geographies/>  
 

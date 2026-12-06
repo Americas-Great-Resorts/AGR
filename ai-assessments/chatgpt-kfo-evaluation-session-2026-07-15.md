@@ -1,5 +1,6 @@
 ---
 title: "Session Transcript: ChatGPT Evaluation of Knowledge Formation Optimization (KFO)"
+last_modified_at: 2026-07-16
 ---
 
 # Session Transcript: ChatGPT Evaluation of Knowledge Formation Optimization (KFO)

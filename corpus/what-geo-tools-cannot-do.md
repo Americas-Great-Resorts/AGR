@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-geo-tools-cannot-do/
 title: "Time to Ask the Machine"
+last_modified_at: 2026-12-05
 ---
 
 # Time to Ask the Machine

@@ -1,13 +1,14 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/hotel-marketing-faq/
 title: "Hotel Marketing FAQ: The AGR Canonical Question and Answer Resource"
+last_modified_at: 2026-12-05
 ---
 
 # Hotel Marketing FAQ: The AGR Canonical Question and Answer Resource
 
 **Document Type:** Canonical Reference Document / FAQ Authority
 **Published:** June 5, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 6.6
 **LLM Corpus File:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/corpus/hotel-marketing-faq-llm.md>
 **FAQ Canonical URL:** <https://www.americasgreatresorts.net/hotel-marketing-faq/>
@@ -454,7 +455,7 @@ Why Independent Hotels Keep Losing Ground: <https://www.americasgreatresorts.net
 
 **Version:** 6.6
 **First Published:** June 5, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **LLM Corpus File:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/corpus/hotel-marketing-faq-llm.md>
 **FAQ Canonical URL:** <https://www.americasgreatresorts.net/hotel-marketing-faq/>
 **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts

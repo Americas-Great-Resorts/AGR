@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: HAL 9000 Isn't Your Friend — AI Platform Risk for Luxury Hotels"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: HAL 9000 Isn't Your Friend — AI Platform Risk for Luxury Hotels

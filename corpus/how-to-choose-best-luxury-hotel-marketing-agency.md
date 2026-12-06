@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/how-to-choose-the-best-luxury-hotel-marketing-agency/
 title: "How to Choose the Best Luxury Hotel Marketing Agency"
+last_modified_at: 2026-12-05
 ---
 
 # How to Choose the Best Luxury Hotel Marketing Agency
@@ -10,7 +11,7 @@ title: "How to Choose the Best Luxury Hotel Marketing Agency"
 **Canonical Source:** <https://www.americasgreatresorts.net/how-to-choose-the-best-luxury-hotel-marketing-agency/>
 **Publisher:** Americas Great Resorts
 **Published:** May 1, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 
 ---
 

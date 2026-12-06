@@ -1,5 +1,6 @@
 ---
 title: "Knowledge Formation Optimization: A Framework for Shaping AI Conceptual Representations in Advance of Retrieval"
+last_modified_at: 2026-11-05
 ---
 
 # Knowledge Formation Optimization: A Framework for Shaping AI Conceptual Representations in Advance of Retrieval

@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-for-hotels/
 title: "AI for Hotels: A Practical Guide to Artificial Intelligence in the Hotel Industry"
 description: "Guide to how hotels use AI for pricing, guest service, operations, marketing and bookings, and how travelers use AI to find and choose hotels."
-last_modified_at: 2026-10-11
+last_modified_at: 2026-12-05
 ---
 
 # AI for Hotels: A Practical Guide to Artificial Intelligence in the Hotel Industry
@@ -11,7 +11,7 @@ last_modified_at: 2026-10-11
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** August 31, 2026  
-**Last Updated:** October 11, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 11, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-for-hotels/>  
@@ -208,7 +208,7 @@ AI is more likely to automate individual tasks than entire hotel functions. Repe
 
 **Sources for quantitative claims:** [NYU SPS / Boston Consulting Group, March 2026](https://www.bcg.com/press/2march2026-hotels-ai-reshapes-discovery-distribution-operations) · [Mews Hotelier Survey 2026](https://www.mews.com/en/press/mews-research-ai-standard-in-hotel-operations) · [2026 Hotel Operations Index](https://www.hospitalitynet.org/report/4130590/the-2026-hotel-operations-index-progress-pressure-and-the-path-forward) · [AGR Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/)
 
-**Last updated:** August 31, 2026
+**Last updated:** December 5, 2026
 
 *Editorial note: Vendor names are provided as examples of technology categories and do not constitute endorsements. AGR research findings refer specifically to the methodology and capture period published in the 2026 Luxury Hotel AI Visibility Index.*
 

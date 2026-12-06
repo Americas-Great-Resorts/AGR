@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility-score/
 title: "What a Hotel’s AI Visibility Score Can Actually Tell You"
+last_modified_at: 2026-12-05
 ---
 
 # What a Hotel’s AI Visibility Score Can Actually Tell You
@@ -188,7 +189,7 @@ AGR publishes hotel rankings and offers AI visibility and KFO services. This ana
 **Version:** 1.0  
 **Canonical article first published:** September 9, 2026  
 **Companion prepared:** September 9, 2026  
-**Last updated:** September 9, 2026
+**Last updated:** December 5, 2026
 
 September 9, 2026: Initial research companion prepared from the finalized article and its verified published version. The companion organizes the evidence questions, analysis populations, revised measures, results, limitations, and sources. It reports the same analysis as the controlling article and adds no new empirical findings.
 

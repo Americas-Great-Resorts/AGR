@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendation-links/
 title: "AI Hotel Recommendations: Who Gets the Link?"
 description: "AGR follow-up analysis of source and link destinations in 1,177 AI hotel recommendation answers across ten destinations on September 27, 2026."
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-05
 ---
 
 # AI Hotel Recommendations: Who Gets the Link?
@@ -11,7 +11,7 @@ last_modified_at: 2026-11-11
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** September 28, 2026  
-**Last Updated:** November 11, 2026  
+**Last Updated:** December 5, 2026  
 **Fieldwork:** September 27, 2026  
 **Source Verified:** November 11, 2026  
 **Canonical Page Modified:** 2026-11-11T20:58:49-04:00  

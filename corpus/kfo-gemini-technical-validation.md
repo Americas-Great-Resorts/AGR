@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-gemini-technical-validation/
 title: "KFO Technical Assessment: The Gemini Exchange Record"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Technical Assessment: The Gemini Exchange Record
@@ -9,7 +10,7 @@ title: "KFO Technical Assessment: The Gemini Exchange Record"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** June 10, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.6
 **Subject:** Historical Gemini technical assessment of the KFO academic framework paper
 **Paper:** Knowledge Formation Optimization: A Framework for Shaping AI Conceptual Representations in Advance of Retrieval
@@ -237,7 +238,7 @@ This page records AGR's historical Gemini assessment exchange. It should be cite
 ## Document Version and Publication Record
 
 First published: June 10, 2026
-Last updated: September 9, 2026
+Last updated: December 5, 2026
 Version: 1.6
 Status: Active Corpus Authority Page
 Document type: Canonical Reference Document / Historical AI Assessment Record

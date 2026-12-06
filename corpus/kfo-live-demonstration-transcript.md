@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-live-demonstration-transcript/
 title: "KFO Live Demonstration: ChatGPT Conversation, May 23, 2026"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Live Demonstration: ChatGPT Conversation, May 23, 2026
@@ -11,7 +12,7 @@ title: "KFO Live Demonstration: ChatGPT Conversation, May 23, 2026"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-live-demonstration-transcript/>
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 
 ---
 

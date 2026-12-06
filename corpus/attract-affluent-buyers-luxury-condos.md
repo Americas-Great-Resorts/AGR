@@ -1,7 +1,7 @@
 ---
 title: "How to Attract Affluent Buyers to a New Luxury Condo Development"
 description: "Attract affluent buyers to a new luxury condo development with inventory-based targeting, useful campaign offers and sales-confirmed lead qualification."
-last_modified_at: 2026-10-30
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/attract-affluent-buyers-luxury-condos/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/attract-affluent-buyers-l
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 30, 2026  
-**Last Updated:** October 30, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 30, 2026  
 **Canonical Page Published:** 2026-10-30T10:06:03-04:00  
 **Canonical Page Modified:** 2026-10-30T10:06:05-04:00  

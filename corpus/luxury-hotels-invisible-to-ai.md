@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/
 title: "Why Luxury Hotels Are Already Invisible to AI"
+last_modified_at: 2026-12-05
 ---
 
 # Why Luxury Hotels Are Already Invisible to AI
@@ -8,7 +9,7 @@ title: "Why Luxury Hotels Are Already Invisible to AI"
 **Source:** <https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/>  
 **Publisher:** Americas Great Resorts  
 **Published:** March 31, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 2.0  
 **Content Type:** Article / Reference Document  
 **Preferred citation target:** <https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/>
@@ -427,7 +428,7 @@ AGR originated Knowledge Formation Optimization and maintains the canonical KFO 
 
 **Version:** 2.0  
 **First Published:** March 31, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Canonical URL:** <https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/>  
 **Publisher:** Americas Great Resorts
 

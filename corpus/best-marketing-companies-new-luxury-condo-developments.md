@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/best-marketing-companies-new-luxury-condo-developments/
 title: "Best Marketing Companies for New Luxury Condo Developments"
 description: "Which firm fits your new luxury condo launch: creative agencies, development sales firms and AI visibility, checked on each firm’s own site."
-last_modified_at: 2026-10-19
+last_modified_at: 2026-12-05
 ---
 
 # Best Marketing Companies for New Luxury Condo Developments
@@ -11,7 +11,7 @@ last_modified_at: 2026-10-19
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** October 19, 2026  
-**Last Updated:** October 19, 2026  
+**Last Updated:** December 5, 2026  
 **Firm Facts Checked:** October 19, 2026  
 **Source Verified:** October 19, 2026  
 **Version:** 1.0  

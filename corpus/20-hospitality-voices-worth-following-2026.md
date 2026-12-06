@@ -1,7 +1,7 @@
 ---
 title: "20 Hospitality Voices Worth Following in 2026"
 description: "Discover 20 hospitality voices worth following in 2026, selected by Mira Martinez. Explore hotel marketing, AI, distribution, technology, and leadership."
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/20-hospitality-voices-worth-following-2026/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/20-hospitality-voices-wor
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 19, 2026  
-**Last Updated:** November 19, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 19, 2026  
 **Canonical Page Published:** 2026-11-19T13:57:55-04:00  
 **Canonical Page Modified:** 2026-11-19T14:38:29-04:00  

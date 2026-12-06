@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/perplexity-hotel-citations-study/
 title: "Perplexity Hotel Recommendations: Do the Sources Support the Facts?"
 description: "AGR review of 80 Perplexity hotel answers across six destinations: whether cited pages supported hotel facts and how sources changed between repeated searches."
-last_modified_at: 2026-10-11
+last_modified_at: 2026-12-05
 ---
 
 # Perplexity Hotel Recommendations: Do the Sources Support the Facts?
@@ -11,7 +11,7 @@ last_modified_at: 2026-10-11
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** October 7, 2026  
-**Last Updated:** October 11, 2026  
+**Last Updated:** December 5, 2026  
 **Fieldwork:** October 6, 2026 (page checks October 6-7, 2026)  
 **Source Verified:** October 11, 2026  
 **Version:** 1.0  

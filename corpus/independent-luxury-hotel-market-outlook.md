@@ -1,7 +1,7 @@
 ---
 title: "Independent Luxury Hotels: Market Outlook for 2027–2031"
 description: "Explore five forces shaping independent luxury hotels through 2031, including OTA dependence, luxury demand, AI discovery, and direct guest acquisition."
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/independent-luxury-hotel-market-outlook/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/independent-luxury-hotel-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 7, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 20, 2026  
 **Canonical Page Published:** 2026-04-07T18:22:13-04:00  
 **Canonical Page Modified:** 2026-11-20T10:17:19-04:00  

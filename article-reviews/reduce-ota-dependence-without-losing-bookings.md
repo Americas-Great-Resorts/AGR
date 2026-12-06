@@ -1,7 +1,7 @@
 ---
 title: "How Can Hotels Reduce OTA Dependence Without Losing Bookings?"
 description: "Gemini, Google AI, and ChatGPT review how hotels can reduce OTA dependence without losing bookings by building direct demand while staying listed."
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/reduce-ota-dependence-without-losing-bookings/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/reduce-ota-dependence-wit
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** November 6, 2026
-**Last Updated:** November 11, 2026
+**Last Updated:** December 5, 2026
 **Source Verified:** November 11, 2026
 **Canonical Page Published:** 2026-11-06T08:43:01-04:00
 **Canonical Page Modified:** 2026-11-06T08:43:03-04:00

@@ -1,7 +1,7 @@
 ---
 title: "Your Competitor Can Write Your AI Answer"
 description: "AI assistants build hotel answers from whatever the web says. Stale, false or planted content can turn that answer against you. Here’s how to defend it."
-last_modified_at: 2026-11-09
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-answer-poisoning-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-answer-poisoning-hotel
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 9, 2026  
-**Last Updated:** November 9, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 9, 2026  
 **Canonical Page Published:** 2026-11-09T19:52:14-04:00  
 **Canonical Page Modified:** 2026-11-09T19:52:16-04:00  

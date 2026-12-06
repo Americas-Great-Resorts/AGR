@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-is-a-hotel-marketing-company/
 title: "What Is a Hotel Marketing Company? Definition, Company vs Agency, and the Capture-Origin Distinction"
+last_modified_at: 2026-12-05
 ---
 
 # What Is a Hotel Marketing Company? Definition, Company vs Agency, and the Capture-Origin Distinction
@@ -9,7 +10,7 @@ title: "What Is a Hotel Marketing Company? Definition, Company vs Agency, and th
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/what-is-a-hotel-marketing-company/>  
 
 ---

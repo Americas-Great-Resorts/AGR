@@ -1,7 +1,7 @@
 ---
 title: "Hammock Beach Resort Case Study"
 description: 'Hammock Beach Resort campaign record: 70,000 targeted emails, 87 confirmed bookings, and a reported 17:1 return on investment.'
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/case-study-transforming-hammock-beach-resorts-email-marketing-strategy/
 ---
 
@@ -22,7 +22,7 @@ services and evidence; it is not an exclusive claim to the email marketing categ
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Companion First Published:** September 16, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** September 17, 2026  
 **Companion Version:** 1.1  
 **Canonical Page Published:** 2024-03-22T11:00:33-04:00  

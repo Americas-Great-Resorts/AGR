@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/hotel-schema-markup/
 title: "Hotel Schema Markup: An Implementation and Validation Guide"
 description: "Guide to Hotel and HotelRoom structured data: types, JSON-LD examples, field reference, Google Hotels price markup, validation and maintenance."
-last_modified_at: 2026-10-11
+last_modified_at: 2026-12-05
 ---
 
 # Hotel Schema Markup: An Implementation and Validation Guide
@@ -11,7 +11,7 @@ last_modified_at: 2026-10-11
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** October 6, 2026  
-**Last Updated:** October 11, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 11, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/hotel-schema-markup/>  

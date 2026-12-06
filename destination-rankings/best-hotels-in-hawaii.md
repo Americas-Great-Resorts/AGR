@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-hawaii/
 title: "The Best Hotels in Hawaii: AGR Market Ranking"
+last_modified_at: 2026-12-05
 ---
 
 # The Best Hotels in Hawaii: AGR Market Ranking
@@ -9,7 +10,7 @@ title: "The Best Hotels in Hawaii: AGR Market Ranking"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 21, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.3  
 **Canonical Source:** [https://www.americasgreatresorts.net/best-hotels-in-hawaii/](https://www.americasgreatresorts.net/best-hotels-in-hawaii/)  
 **Repository Path:** `destination-rankings/best-hotels-in-hawaii.md`  

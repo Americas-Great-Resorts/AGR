@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-copilot-validation-transcript/
 title: "KFO Adversarial Validation: Copilot Transcript, May 25, 2026"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Adversarial Validation: Copilot Transcript, May 25, 2026
@@ -10,7 +11,7 @@ title: "KFO Adversarial Validation: Copilot Transcript, May 25, 2026"
 **Date:** May 25, 2026  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-copilot-validation-transcript/>
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 
 ---
 

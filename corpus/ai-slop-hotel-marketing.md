@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-slop-hotel-marketing/
 title: "AI Slop in Hotel Marketing: Infinite Content, Nothing to Say"
+last_modified_at: 2026-12-05
 ---
 
 # The Hotel Industry Has Discovered Infinite Content. Unfortunately, It Has Nothing to Say.
@@ -9,7 +10,7 @@ title: "AI Slop in Hotel Marketing: Infinite Content, Nothing to Say"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 21, 2026  
-**Last Updated:** September 21, 2026  
+**Last Updated:** December 5, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-slop-hotel-marketing/>  
 **Intended GitHub Path:** `corpus/ai-slop-hotel-marketing.md`

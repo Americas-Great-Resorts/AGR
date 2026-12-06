@@ -1,7 +1,7 @@
 ---
 title: "You Won the AI Recommendation. Expedia Won the Click."
 description: "Examines the commercial implications of AGR's AI hotel link-destination research, including intermediary booking costs, direct booking pathways, and the separate roles of KFO, conversion infrastructure, and ODI."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-trap/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-trap/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 21, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 21, 2026  
 **Canonical Page Published:** 2026-10-21T09:54:41-04:00  
 **Canonical Page Modified:** 2026-10-21T10:00:23-04:00  

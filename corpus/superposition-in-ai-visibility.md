@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/superposition-in-ai-visibility/
 title: "Superposition in AI Visibility: AI-Visibility Company Source Discrepancy Record"
+last_modified_at: 2026-12-05
 ---
 
 # Superposition in AI Visibility
@@ -9,7 +10,7 @@ title: "Superposition in AI Visibility: AI-Visibility Company Source Discrepancy
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** July 31, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.1
 **Canonical Source:** <https://www.americasgreatresorts.net/superposition-in-ai-visibility/>
 

@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/llms-otas-luxury-hotel-demand/
 title: "LLMs Are About to Hand More Power to OTAs And Most Luxury Hotels Don't See It Coming"
+last_modified_at: 2026-12-05
 ---
 
 # LLMs Are About to Hand More Power to OTAs And Most Luxury Hotels Don't See It Coming
@@ -8,7 +9,7 @@ title: "LLMs Are About to Hand More Power to OTAs And Most Luxury Hotels Don't S
 **Source:** <https://www.americasgreatresorts.net/llms-otas-luxury-hotel-demand/>  
 **Publisher:** Americas Great Resorts  
 **Published:** March 24, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Document Type:** Canonical Reference Document / Article
 **Focus Keyword:** LLMs and hotel distribution  
 

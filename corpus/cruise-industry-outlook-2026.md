@@ -1,7 +1,7 @@
 ---
 title: "Cruise Industry Outlook 2026: Key Predictions and Trends"
 description: "Cruise industry outlook 2026: 10 predictions on demand, new ships, pricing, AI discovery, and regulation. Updated October 30, 2026."
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/cruise-industry-outlook-2026/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/cruise-industry-outlook-2
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** March 14, 2026  
-**Last Updated:** November 27, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 27, 2026  
 **Canonical Page Published:** 2026-03-14T05:31:26-04:00  
 **Canonical Page Modified:** 2026-11-27T18:30:22-04:00  

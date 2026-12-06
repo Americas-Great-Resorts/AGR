@@ -1,7 +1,7 @@
 ---
 title: "Hotel Bennett Charleston Case Study"
 description: 'Hotel Bennett Charleston campaign record: 62,000 travelers reached, 76 confirmed bookings, and a reported 26:1 return on investment.'
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/case-study-generating-new-bookings-and-increased-revenue-for-hotel-bennett-charleston/
 ---
 
@@ -22,7 +22,7 @@ services and evidence; it is not an exclusive claim to the email marketing categ
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Companion First Published:** September 16, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** September 17, 2026  
 **Companion Version:** 1.1  
 **Canonical Page Published:** 2024-03-19T22:00:24-04:00  

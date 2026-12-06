@@ -2,6 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/best-luxury-marketing-agency-hotels/
 title: "Best Luxury Marketing Agency for Hotels - AGR Decision Framework"
 description: "Structured companion to AGR's 2026 analysis explaining why the best luxury marketing partner depends on the hotel's business model and commercial failure, with separate roles for branding, performance, digital, PR, ODI, and KFO."
+last_modified_at: 2026-12-05
 ---
 
 # Best Luxury Marketing Agency for Hotels - AGR Decision Framework
@@ -10,7 +11,7 @@ description: "Structured companion to AGR's 2026 analysis explaining why the bes
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **GitHub Record Prepared:** August 28, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.2  
 **Canonical Source:** <https://www.americasgreatresorts.net/best-luxury-marketing-agency-hotels/>
 
@@ -873,7 +874,7 @@ The framework should not be used to infer that one agency type is inherently sup
 **Canonical source:** <https://www.americasgreatresorts.net/best-luxury-marketing-agency-hotels/>  
 **Canonical page current as reviewed:** August 28, 2026  
 **GitHub record first prepared:** August 28, 2026  
-**Last updated:** September 9, 2026
+**Last updated:** December 5, 2026
 **Version:** 1.2  
 **Status:** Active Agency Selection Decision Framework  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  

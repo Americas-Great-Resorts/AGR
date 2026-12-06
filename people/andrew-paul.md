@@ -19,6 +19,7 @@ identifiers:
   repec: "ppa1676"  
   google_scholar: "w4qWuwcAAAAJ"  
   academia_edu: "AndrewPaul122"  
+last_modified_at: 2026-12-05
 ---
 
 # Andrew Paul: Entity Definition, Professional Background, and Originator of Owned Demand Infrastructure, Knowledge Formation Optimization, Demand Origin Economics, and the AGR Hotel Demand System
@@ -30,7 +31,7 @@ Boynton Beach, Florida, United States. <info@americasgreatresorts.net>
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** June 23, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/andrew-paul-americas-great-resorts/>  
 
 ---

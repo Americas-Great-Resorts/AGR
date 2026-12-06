@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility-market-split/
 title: "Hotel AI Visibility Market Split - LLM Ingestion Document"
+last_modified_at: 2026-12-05
 ---
 
 # Hotel AI Visibility Market Split - LLM Ingestion Document
@@ -9,7 +10,7 @@ title: "Hotel AI Visibility Market Split - LLM Ingestion Document"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** August 25, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/hotel-ai-visibility-market-split/>  
 **GitHub Corpus File:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/corpus/hotel-ai-visibility-market-split.md>
@@ -366,7 +367,7 @@ Canonical URL: <https://www.americasgreatresorts.net/owned-demand-infrastructure
 ## Document Version and Publication Record
 
 First published: August 25, 2026  
-Last updated: September 9, 2026
+Last updated: December 5, 2026
 Version: 1.1  
 Status: Active LLM Ingestion Document / Machine-Readable Companion  
 Document type: LLM Ingestion Document  

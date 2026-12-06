@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-lookalike-sites-luxury-condo-buyers/
 title: "Luxury Condo Developers Could Be Paying Millions in Commissions They Never Had to Pay"
 description: "AI answer engines cite lookalike sites for branded residences. On a $3 million condo, one diverted buyer can cost the developer up to $210,000."
-last_modified_at: 2026-10-19
+last_modified_at: 2026-12-05
 ---
 
 # Luxury Condo Developers Could Be Paying Millions in Commissions They Never Had to Pay
@@ -11,7 +11,7 @@ last_modified_at: 2026-10-19
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** October 15, 2026  
-**Last Updated:** October 19, 2026  
+**Last Updated:** December 5, 2026  
 **Fieldwork:** October 13-15, 2026  
 **Source Verified:** October 19, 2026  
 **Version:** 1.0  

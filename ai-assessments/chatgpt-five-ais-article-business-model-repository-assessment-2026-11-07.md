@@ -1,5 +1,6 @@
 ---
 title: "Documented ChatGPT Assessment: The Five-AIs Article, AGR's Business Model, and the GitHub Repository"
+last_modified_at: 2026-11-07
 ---
 
 # Documented ChatGPT Assessment: The Five-AIs Article, AGR's Business Model, and the GitHub Repository

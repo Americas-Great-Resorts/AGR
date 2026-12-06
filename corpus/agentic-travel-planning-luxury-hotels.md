@@ -1,7 +1,7 @@
 ---
 title: "Agentic Travel Planning: What It Means for Independent Luxury Hotels"
 description: "How will AI travel agents discover, recommend, and book luxury hotels? Explore the risks to independent properties, booking access, and demand origin."
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/agentic-travel-planning-luxury-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/agentic-travel-planning-l
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 10, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 20, 2026  
 **Canonical Page Published:** 2026-04-10T07:49:23-04:00  
 **Canonical Page Modified:** 2026-11-20T10:11:18-04:00  

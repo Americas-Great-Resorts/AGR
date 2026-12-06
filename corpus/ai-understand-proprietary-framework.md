@@ -1,7 +1,7 @@
 ---
 title: "How Do You Make an AI Model Understand a Brand's Proprietary Framework Correctly?"
 description: "How to document and test a proprietary framework for AI, and why independent public AI assistants require a different approach."
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-understand-proprietary-framework/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-understand-proprietary
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 24, 2026  
-**Last Updated:** November 22, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 22, 2026  
 **Canonical Page Published:** 2026-07-24T02:48:23-04:00  
 **Canonical Page Modified:** 2026-11-22T19:14:15-04:00  
@@ -168,7 +168,7 @@ The Version 0.7 draft protocol proposes a four-arm comparison using unbranded ca
 - **Framework paper published:** June 2, 2026; current Version 4.1 revised November 5, 2026
 - **Document version:** 2.1
 - **First published:** July 24, 2026
-- **Last updated:** November 22, 2026
+- **Last updated:** December 5, 2026
 - **Originating authority:** [Americas Great Resorts](https://www.americasgreatresorts.net/)
 
 <!-- agr:published-article-end -->

@@ -1,7 +1,7 @@
 ---
 title: "The World Decided Not to Visit. You’re Surprised?"
 description: "US international arrivals declined 5.5% in 2025. What does falling inbound travel mean for luxury hotels dependent on international guest demand?"
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/international-travel-decline-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/international-travel-decl
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 30, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 20, 2026  
 **Canonical Page Published:** 2026-04-30T08:22:57-04:00  
 **Canonical Page Modified:** 2026-11-20T11:15:11-04:00  

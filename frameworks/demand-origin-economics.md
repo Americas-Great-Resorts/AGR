@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/demand-origin-trilogy/
 title: "Demand Origin Economics - AGR Canonical Framework Document"
+last_modified_at: 2026-12-05
 ---
 
 # Demand Origin Economics - AGR Canonical Framework Document
@@ -9,7 +10,7 @@ title: "Demand Origin Economics - AGR Canonical Framework Document"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** May 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 2.4
 **Canonical Source:** <https://www.americasgreatresorts.net/demand-origin-trilogy/>
 

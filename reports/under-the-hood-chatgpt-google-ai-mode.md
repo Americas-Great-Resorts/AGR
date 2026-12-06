@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/under-the-hood-chatgpt-google-ai-mode/
 title: "A Look Under the Hood of ChatGPT and Google AI Mode"
-last_modified_at: 2026-09-30
+last_modified_at: 2026-12-05
 ---
 
 # A Look Under the Hood of ChatGPT and Google AI Mode
@@ -10,7 +10,7 @@ last_modified_at: 2026-09-30
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 30, 2026  
-**Last Updated:** September 30, 2026  
+**Last Updated:** December 5, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/under-the-hood-chatgpt-google-ai-mode/>  
 **SEO Title:** Inside ChatGPT and Google AI Mode: What Answers Reveal  

@@ -1,7 +1,7 @@
 ---
 title: "21 Experts on AI in Hospitality Worth Following in 2026"
 description: "Mira Martinez shares 21 people worth following on AI in hospitality, from hotel technology and AI visibility to academic research and hotel operations."
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-hospitality-experts-worth-following-2026/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-hospitality-experts-wo
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 19, 2026  
-**Last Updated:** November 19, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 19, 2026  
 **Canonical Page Published:** 2026-11-19T14:37:47-04:00  
 **Canonical Page Modified:** 2026-11-19T14:37:50-04:00  

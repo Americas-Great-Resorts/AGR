@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/how-to-get-hotel-recommended-by-ai/
 title: "How to Get Your Hotel Recommended by AI: The 2026 Playbook"
+last_modified_at: 2026-12-05
 ---
 
 # How to Get Your Hotel Recommended by AI: The 2026 Playbook
@@ -10,7 +11,7 @@ title: "How to Get Your Hotel Recommended by AI: The 2026 Playbook"
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** August 2026  
 **Publication Date Status:** Exact WordPress publication date pending crawl reconciliation; current public search indexing dates the page to August 2026.  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/how-to-get-hotel-recommended-by-ai/>
 

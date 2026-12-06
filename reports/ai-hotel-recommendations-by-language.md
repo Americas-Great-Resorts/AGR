@@ -1,7 +1,7 @@
 ---
 title: "AI Hotel Recommendations in English, Spanish and Portuguese: A Miami Study"
 description: "AGR asked ChatGPT, Gemini and Google's AI for Miami's best luxury hotels in English, Spanish and Portuguese. The lists didn't match, and a demolished hotel kept appearing."
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 17, 2026  
-**Last Updated:** November 26, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 26, 2026  
 **Fieldwork:** November 17, 2026  
 **Canonical Page Modified:** 2026-11-26T21:17:33-04:00  

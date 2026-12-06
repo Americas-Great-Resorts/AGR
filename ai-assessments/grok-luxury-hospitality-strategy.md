@@ -1,5 +1,6 @@
 ---
 title: "What Grok Said When We Asked About Luxury Hospitality Marketing Strategy Without Mentioning AGR"
+last_modified_at: 2026-09-09
 ---
 
 # What Grok Said When We Asked About Luxury Hospitality Marketing Strategy Without Mentioning AGR

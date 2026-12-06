@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/guest-asked-ai-hotel/
 title: "Your Next Guest Just Asked a Machine Which Hotel to Book. You Weren't on the List."
+last_modified_at: 2026-12-05
 ---
 
 | title | Your Next Guest Just Asked a Machine Which Hotel to Book. You Weren't on the List. |
@@ -12,7 +13,7 @@ title: "Your Next Guest Just Asked a Machine Which Hotel to Book. You Weren't on
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts   
 **Organization:** Americas Great Resorts (americasgreatresorts.net)   
 **Published:** August 17, 2026   
-**Last Updated:** October 29, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/guest-asked-ai-hotel/>  
 
 ---

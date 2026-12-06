@@ -1,7 +1,7 @@
 ---
 title: "The Velvet Rope Problem: What Happens to Luxury When Everyone Has the Same Concierge?"
 description: "Luxury depends on scarcity. AI gives the same answer to everyone who asks the same question. Why the velvet rope moved from the door to the question."
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/velvet-rope-problem-ai-luxury-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/velvet-rope-problem-ai-lu
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 26, 2026  
-**Last Updated:** November 26, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 26, 2026  
 **Canonical Page Published:** 2026-11-26T14:25:39-04:00  
 **Canonical Page Modified:** 2026-11-26T14:25:42-04:00  

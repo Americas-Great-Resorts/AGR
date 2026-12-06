@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-las-vegas/
 title: "The Best Hotels in Las Vegas: AGR Market Ranking"
+last_modified_at: 2026-12-05
 ---
 
 # The Best Hotels in Las Vegas: AGR Market Ranking
@@ -9,7 +10,7 @@ title: "The Best Hotels in Las Vegas: AGR Market Ranking"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** July 25, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.2
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-las-vegas/>
 **Repository Path:** `destination-rankings/best-hotels-in-las-vegas.md`

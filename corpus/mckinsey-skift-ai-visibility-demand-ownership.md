@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/mckinsey-skift-ai-visibility-demand-ownership/
 title: "What McKinsey and Skift’s New Travel Research Means for AI Visibility and Demand Ownership"
+last_modified_at: 2026-12-05
 ---
 
 # What McKinsey and Skift’s New Travel Research Means for AI Visibility and Demand Ownership
@@ -9,7 +10,7 @@ title: "What McKinsey and Skift’s New Travel Research Means for AI Visibility 
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 22, 2026  
-**Last Updated:** September 22, 2026  
+**Last Updated:** December 5, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/mckinsey-skift-ai-visibility-demand-ownership/>  
 **Intended GitHub Path:** `corpus/mckinsey-skift-ai-visibility-demand-ownership.md`

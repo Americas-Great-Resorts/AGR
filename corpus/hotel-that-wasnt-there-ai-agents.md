@@ -1,7 +1,7 @@
 ---
 title: "The Hotel That Wasn't There"
 description: "A luxury hotel full of staff, flowers and empty rooms. The guests aren’t choosing against it. The machine never believed it was an option."
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/hotel-that-wasnt-there-ai-agents/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/hotel-that-wasnt-there-ai
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 27, 2026  
-**Last Updated:** October 29, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** October 28, 2026  
 **Canonical Page Published:** 2026-10-27T23:50:19-04:00  
 **Canonical Page Modified:** 2026-10-28T07:32:53-04:00  

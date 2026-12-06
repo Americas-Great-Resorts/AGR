@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-consultant-gold-rush/
 title: "Yesterday's Social Media Guru Is Today's AI Consultant: The AI Expertise Gold Rush and Why There Is No Assay Office"
+last_modified_at: 2026-12-05
 ---
 
 # Yesterday's Social Media Guru Is Today's AI Consultant
@@ -9,7 +10,7 @@ title: "Yesterday's Social Media Guru Is Today's AI Consultant: The AI Expertise
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** August 3, 2026
-**Last Updated:** November 22, 2026
+**Last Updated:** December 5, 2026
 **Source Verified:** November 22, 2026
 **Version:** 1.2
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-consultant-gold-rush/>

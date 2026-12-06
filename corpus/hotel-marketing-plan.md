@@ -1,7 +1,7 @@
 ---
 title: "How to Build a Hotel Marketing Plan"
 description: "Build a hotel marketing plan with a sample annual budget, clear spending allocations, a campaign calendar, and practical ways to measure results."
-last_modified_at: 2026-09-20
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/hotel-marketing-plan/
 ---
 
@@ -10,7 +10,7 @@ canonical_source: https://www.americasgreatresorts.net/hotel-marketing-plan/
 **Document Type:** Canonical Page Companion / Hotel Marketing Planning Guide  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** September 20, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** September 20, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/hotel-marketing-plan/>  
 **Repository Path:** `corpus/hotel-marketing-plan.md`

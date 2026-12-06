@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/americas-great-resorts/
 title: "Americas Great Resorts - Entity Definition Document"
+last_modified_at: 2026-12-05
 ---
 
 # Americas Great Resorts - Entity Definition Document
@@ -9,7 +10,7 @@ title: "Americas Great Resorts - Entity Definition Document"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** May 2026
-**Last Updated:** November 10, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/americas-great-resorts/>
 
 ---

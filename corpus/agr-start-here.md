@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/agr-start-here/
 title: "Start Here: What Americas Great Resorts Does"
 description: "Discover what Americas Great Resorts does, who we help, and where to begin with email marketing, cruise marketing, AI visibility, and demand analysis."
-last_modified_at: 2026-09-16
+last_modified_at: 2026-12-05
 ---
 
 # Start Here: What Americas Great Resorts Does
@@ -11,7 +11,7 @@ last_modified_at: 2026-09-16
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** September 16, 2026  
-**Last Updated:** September 16, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** September 16, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-start-here/>  
 **Repository Path:** `corpus/agr-start-here.md`

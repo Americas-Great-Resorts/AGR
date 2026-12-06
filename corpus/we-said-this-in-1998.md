@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/we-said-this-in-1998/
 title: "We Said This in 1998. You Didn't Listen. Here It Comes Again."
+last_modified_at: 2026-12-05
 ---
 
 # We Said This in 1998. You Didn't Listen. Here It Comes Again.
@@ -8,7 +9,7 @@ title: "We Said This in 1998. You Didn't Listen. Here It Comes Again."
 **Publisher:** Americas Great Resorts
 **URL:** <https://www.americasgreatresorts.net/we-said-this-in-1998/>
 **Published:** June 6, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Author:** Americas Great Resorts
 **Category:** Strategic Authority
 **Primary Source:** [Online Travel Agencies: A Short-Term Boon or Long-Term Threat to Hotel Independence?](https://www.americasgreatresorts.net/AGR_OTA_Warning-03151998.pdf) - Americas Great Resorts, March 15, 1998

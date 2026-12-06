@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT Review: The Needle Is Empty"
+last_modified_at: 2026-09-09
 ---
 
 # ChatGPT Review: The Needle Is Empty

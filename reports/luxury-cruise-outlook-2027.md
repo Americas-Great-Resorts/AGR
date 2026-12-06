@@ -1,7 +1,7 @@
 ---
 title: "Luxury Cruise Outlook 2027: Who AI Recommends"
 description: "Research study of 912 AI answers and 12,026 links: which luxury cruise lines ChatGPT, Gemini and Google AI Mode name for 2027, get wrong, and link to."
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/luxury-cruise-outlook-2027/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/luxury-cruise-outlook-202
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 27, 2026  
-**Last Updated:** November 27, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 27, 2026  
 **Fieldwork:** November 27, 2026  
 **Canonical Page Published:** 2026-11-27T18:14:27-04:00  

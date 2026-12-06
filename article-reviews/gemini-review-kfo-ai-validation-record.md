@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: KFO AI Validation Record"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: KFO AI Validation Record

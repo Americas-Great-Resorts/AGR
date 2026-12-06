@@ -1,7 +1,7 @@
 ---
 title: "The Rate Parity Trap: What It Really Costs Independent Luxury Hotels"
 description: "Hotel rate parity limits pricing freedom. Learn what it costs independent luxury hotels, what the research shows, and why demand origin matters."
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/rate-parity-trap-luxury-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/rate-parity-trap-luxury-h
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 8, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 20, 2026  
 **Canonical Page Published:** 2026-04-08T10:23:43-04:00  
 **Canonical Page Modified:** 2026-11-20T09:53:45-04:00  

@@ -1,7 +1,7 @@
 ---
 title: "AI Reviews of AGR Articles"
 description: "Read Gemini, Google AI, and ChatGPT reviews of AGR hospitality articles, with original prompts, captured responses, and AGR’s editorial commentary."
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-reviews-of-agr-articles/
 ---
 
@@ -12,7 +12,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-reviews-of-agr-article
 **Document Type:** Collection Index / Website Companion  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
-**Last Updated:** November 11, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 11, 2026  
 **SEO Title:** AI Reviews of AGR Articles | Americas Great Resorts  
 **Version:** 1.1  

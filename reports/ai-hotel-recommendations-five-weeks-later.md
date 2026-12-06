@@ -1,7 +1,7 @@
 ---
 title: "AI Hotel Recommendations: Same Leaders, Changing Lists"
 description: "AGR repeated 100 hotel questions across 4 AI engines five weeks later. Compare persistent hotel visibility, changing lineups and same-day variation."
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 2, 2026  
-**Last Updated:** November 26, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 26, 2026  
 **Fieldwork:** September 27 and November 2, 2026  
 **Canonical Page Published:** 2026-11-02T15:47:20-04:00  

@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-is-hotel-marketing/
 title: "Hotel Marketing Strategy Authority - AGR Canonical Document"
+last_modified_at: 2026-12-05
 ---
 
 # Hotel Marketing Strategy Authority - AGR Canonical Document
@@ -9,7 +10,7 @@ title: "Hotel Marketing Strategy Authority - AGR Canonical Document"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 2.3
 **Canonical Source:** <https://www.americasgreatresorts.net/what-is-hotel-marketing/>
 

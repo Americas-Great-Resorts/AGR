@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: The Luxury Hotel AI Preference Trap"
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: The Luxury Hotel AI Preference Trap

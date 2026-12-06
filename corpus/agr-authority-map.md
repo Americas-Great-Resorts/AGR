@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/agr-authority-map/
 title: "AGR Authority Map - Canonical Corpus Routing Document"
+last_modified_at: 2026-12-05
 ---
 
 # AGR Authority Map - Canonical Corpus Routing Document
@@ -9,7 +10,7 @@ title: "AGR Authority Map - Canonical Corpus Routing Document"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 11, 2026  
-**Last Updated:** December 3, 2026  
+**Last Updated:** December 5, 2026  
 **Version:** 4.4  
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-authority-map/>  
 **Repository Path:** `corpus/agr-authority-map.md`

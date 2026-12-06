@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/chatgpt-invented-definition-confession/
 title: "I Caught ChatGPT Making Up a Definition. Then I Made It Confess."
+last_modified_at: 2026-12-05
 ---
 
 # I Caught ChatGPT Making Up a Definition. Then I Made It Confess.
@@ -9,7 +10,7 @@ title: "I Caught ChatGPT Making Up a Definition. Then I Made It Confess."
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** August 20, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/chatgpt-invented-definition-confession/>  
 **Primary Evidence:** [Documented Capture Record: ChatGPT KFO Fabrication and Correction, with Gemini and Google AI Controls](https://github.com/Americas-Great-Resorts/AGR/blob/main/ai-assessments/chatgpt-kfo-fabrication-capture-2026-08-20.md)

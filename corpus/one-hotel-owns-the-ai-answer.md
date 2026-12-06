@@ -1,5 +1,6 @@
 ---
 title: "One Hotel in Your Market Already Owns the AI Answer: The Winner-Take-Most Structure of AI Hotel Recommendations"
+last_modified_at: 2026-09-09
 ---
 
 # One Hotel in Your Market Already Owns the AI Answer: The Winner-Take-Most Structure of AI Hotel Recommendations

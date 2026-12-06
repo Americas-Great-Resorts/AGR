@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-academic-framework-llm/
 title: "KFO Framework Paper: Formation Layer Taxonomy, Five Principles, and Discriminating Prediction"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Framework Paper: Formation Layer Taxonomy, Five Principles, and Discriminating Prediction
@@ -9,7 +10,7 @@ title: "KFO Framework Paper: Formation Layer Taxonomy, Five Principles, and Disc
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-academic-framework-llm/>  
 **Paper URL:** <https://www.americasgreatresorts.net/kfo-academic-framework-paper/>  
 **Published:** June 3, 2026  
-**Last Updated:** November 5, 2026  
+**Last Updated:** December 5, 2026  
 **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Companion status:** Repository companion of the canonical WordPress page, synchronized to its November 5, 2026 revision (document version 4.1, paper Version 4.1).
 

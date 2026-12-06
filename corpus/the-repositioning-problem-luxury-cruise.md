@@ -1,7 +1,7 @@
 ---
 title: "The Hidden Demand Problem Behind Luxury Cruise Ship Repositioning"
 description: "Luxury cruise repositioning creates two pricing problems: the voyage itself and the cost of reaching new passengers. AGR examines the hidden demand gap."
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/the-repositioning-problem-luxury-cruise/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/the-repositioning-problem
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 6, 2026  
-**Last Updated:** November 21, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 21, 2026  
 **Canonical Page Published:** 2026-04-06T17:43:05-04:00  
 **Canonical Page Modified:** 2026-11-21T08:21:48-04:00  

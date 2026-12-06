@@ -1,7 +1,7 @@
 ---
 title: "What AI Read Into “The Hotel That Wasn’t There”"
 description: "Compare how Gemini, Google AI, and ChatGPT read AGR’s fictional hotel story and what they inferred about AI shortlists, outdated data, and bookings."
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-readings-hotel-that-wasnt-there/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-readings-hotel-that-wa
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 5, 2026  
-**Last Updated:** November 5, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 5, 2026  
 **Canonical Page Published:** 2026-11-05T00:12:44-04:00  
 **Canonical Page Modified:** 2026-11-05T00:12:47-04:00  

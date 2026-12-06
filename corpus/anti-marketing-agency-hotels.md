@@ -1,7 +1,7 @@
 ---
 title: "The Anti-Marketing Agency"
 description: "Why hotel marketing agencies optimize rented demand while independent luxury hotels remain dependent on OTAs, paid media, and third-party discovery."
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/anti-marketing-agency-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/anti-marketing-agency-hot
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 10, 2026  
-**Last Updated:** November 21, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 21, 2026  
 **Canonical Page Published:** 2026-04-10T17:30:23-04:00  
 **Canonical Page Modified:** 2026-11-21T08:32:00-04:00  

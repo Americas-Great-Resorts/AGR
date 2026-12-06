@@ -1,13 +1,14 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/hotel-marketing-faq/
 title: "Hotel Marketing FAQ: The AGR Canonical Question and Answer Resource"
+last_modified_at: 2026-12-05
 ---
 
 # Hotel Marketing FAQ: The AGR Canonical Question and Answer Resource  
 
 **Document Type:** Canonical Reference Document / FAQ Authority    
 **Published:** June 5, 2026    
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 7.0    
 **LLM Corpus File:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/corpus/hotel-marketing-faq-llm.md>    
 **FAQ Canonical URL:** <https://www.americasgreatresorts.net/hotel-marketing-faq/>    
@@ -965,7 +966,7 @@ KFO service: <https://www.americasgreatresorts.net/kfo-service/>
 
 **Version:** 7.0  
 **First Published:** June 5, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **LLM Corpus File:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/corpus/hotel-marketing-faq-llm.md>  
 **FAQ Canonical URL:** <https://www.americasgreatresorts.net/hotel-marketing-faq/>  
 **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  

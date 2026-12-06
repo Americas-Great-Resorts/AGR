@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-corpus-threshold/
 title: "The Corpus Taught Itself: Documented Threshold Behavior in Knowledge Formation Optimization"
+last_modified_at: 2026-12-05
 ---
 
 # The Corpus Taught Itself: Documented Threshold Behavior in Knowledge Formation Optimization
@@ -9,7 +10,7 @@ title: "The Corpus Taught Itself: Documented Threshold Behavior in Knowledge For
 **Published:** June 2026  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-corpus-threshold/>
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 
 ---
 

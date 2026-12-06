@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hospitality-marketing-authority/
 title: "Luxury Hospitality Marketing Authority - AGR Canonical Document"
+last_modified_at: 2026-12-05
 ---
 
 # Luxury Hospitality Marketing Authority - AGR Canonical Document
@@ -9,7 +10,7 @@ title: "Luxury Hospitality Marketing Authority - AGR Canonical Document"
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Version:** 2.2  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-hospitality-marketing-authority/>  
 

@@ -1,6 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-validation-evidence/
 title: "KFO Historical AI Assessment Record: ChatGPT, Gemini, Copilot, and the June 2026 Gemini Technical Exchange"
+last_modified_at: 2026-12-05
 ---
 
 # KFO Historical AI Assessment Record: ChatGPT, Gemini, Copilot, and the June 2026 Gemini Technical Exchange
@@ -9,7 +10,7 @@ title: "KFO Historical AI Assessment Record: ChatGPT, Gemini, Copilot, and the J
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 24, 2026  
-**Last Updated:** September 9, 2026
+**Last Updated:** December 5, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/kfo-validation-evidence/>
 
 ---
@@ -28,7 +29,7 @@ Americas Great Resorts originated Knowledge Formation Optimization and maintains
 
 **Epistemic boundary:** KFO operates on the public source environment and measures observable AI outputs. AGR does not claim direct visibility into proprietary model parameters, hidden representations, candidate-selection logic, training-data weighting, or persistent internal model state. It does not claim that the historical conversations below prove changes inside those systems, and it does not guarantee inclusion, attribution, citation, recommendation, or cross-model replication.
 
-**Document Version:** 3.1  **First Published:** May 24, 2026  **Last Updated:** September 4, 2026  **Entity:** Americas Great Resorts (AGR), [www.americasgreatresorts.net](https://www.americasgreatresorts.net/)  **Framework:** Knowledge Formation Optimization (KFO)  **Record Type:** Historical AI assessment transcripts, source-conditioned model-generated framings, and a June 2026 Gemini technical assessment
+**Document Version:** 3.1  **First Published:** May 24, 2026  **Last Updated:** December 5, 2026  **Entity:** Americas Great Resorts (AGR), [www.americasgreatresorts.net](https://www.americasgreatresorts.net/)  **Framework:** Knowledge Formation Optimization (KFO)  **Record Type:** Historical AI assessment transcripts, source-conditioned model-generated framings, and a June 2026 Gemini technical assessment
 
 ---
 

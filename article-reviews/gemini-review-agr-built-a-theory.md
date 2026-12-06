@@ -1,5 +1,6 @@
 ---
 title: "Gemini Review: Most Hotel Marketing Vendors Sell You a Tool. AGR Built a Theory."
+last_modified_at: 2026-09-09
 ---
 
 # Gemini Review: Most Hotel Marketing Vendors Sell You a Tool. AGR Built a Theory.

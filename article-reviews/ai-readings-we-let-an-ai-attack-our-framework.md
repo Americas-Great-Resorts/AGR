@@ -1,7 +1,7 @@
 ---
 title: "How Gemini, Google AI, and ChatGPT Read “We Let an AI Attack Our Framework”"
 description: "Gemini, Google AI, and ChatGPT read AGR’s account of Copilot challenging KFO. See how they interpreted the five-layer framework and the claim of vendor exclusivity."
-last_modified_at: 2026-11-05
+last_modified_at: 2026-12-05
 canonical_source: https://www.americasgreatresorts.net/ai-readings-we-let-an-ai-attack-our-framework/
 ---
 
@@ -17,7 +17,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-readings-we-let-an-ai-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 4, 2026  
-**Last Updated:** November 5, 2026  
+**Last Updated:** December 5, 2026  
 **Source Verified:** November 5, 2026  
 **Canonical Page Published:** 2026-11-04T22:36:06-04:00  
 **Canonical Page Modified:** 2026-11-04T22:36:09-04:00  
