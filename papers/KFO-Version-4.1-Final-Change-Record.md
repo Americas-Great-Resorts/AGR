@@ -1837,13 +1837,13 @@ The earlier rebuilt proposal is preserved in the file’s version history. These
 
 ---
 
-# Final release preparation: November 5, 2026
+## Final release preparation: November 5, 2026
 
 This section appends release-preparation changes to the complete rebuild and correction history above. Earlier entries are retained as historical decisions, including their stated reversals and overrides. The controlling manuscript is the corrected rebuild, not the superseded V2/V3 experiment redesign.
 
 The author supplied a Zenodo new-version draft screenshot displaying reserved DOI `10.5281/zenodo.23984834`. The draft publication date is November 5, 2026. DOI reservation is not a statement that the deposit has been published or that the DOI already resolves.
 
-## F01: Front matter, revised date
+### F01: Front matter, revised date
 
 **Before:**
 
@@ -1857,7 +1857,7 @@ The author supplied a Zenodo new-version draft screenshot displaying reserved DO
 **Revised:** June 13, 2026; July 17, 2026; September 2, 2026; November 5, 2026
 ```
 
-## F02: Front matter, release status
+### F02: Front matter, release status
 
 **Before:**
 
@@ -1871,7 +1871,7 @@ The author supplied a Zenodo new-version draft screenshot displaying reserved DO
 **Version:** 4.1
 ```
 
-## F03: Front matter, duplicate draft date
+### F03: Front matter, duplicate draft date
 
 **Before:**
 
@@ -1885,7 +1885,7 @@ The author supplied a Zenodo new-version draft screenshot displaying reserved DO
 [Line removed]
 ```
 
-## F04: Front matter, reserved version DOI
+### F04: Front matter, reserved version DOI
 
 **Before:**
 
@@ -1899,7 +1899,7 @@ The author supplied a Zenodo new-version draft screenshot displaying reserved DO
 **Version DOI:** [10.5281/zenodo.23984834](https://doi.org/10.5281/zenodo.23984834)
 ```
 
-## F05: Archived versions, version entry
+### F05: Archived versions, version entry
 
 **Before:**
 
@@ -1914,7 +1914,7 @@ The author supplied a Zenodo new-version draft screenshot displaying reserved DO
 Version DOI: [10.5281/zenodo.23984834](https://doi.org/10.5281/zenodo.23984834)
 ```
 
-## F06: Revision history, release heading
+### F06: Revision history, release heading
 
 **Before:**
 
@@ -1928,7 +1928,7 @@ Version DOI: [10.5281/zenodo.23984834](https://doi.org/10.5281/zenodo.23984834)
 **Revised November 5, 2026 (Version 4.1):**
 ```
 
-## F07: Revision history, release wording
+### F07: Revision history, release wording
 
 **Before:**
 
@@ -1942,21 +1942,21 @@ A separate change record identifies each proposed textual change and its rationa
 A separate change record identifies each textual change and its rationale.
 ```
 
-## F08: Gutenberg conversion
+### F08: Gutenberg conversion
 
 Converted the finalized Markdown to Gutenberg HTML with paragraph, heading, separator, list and table blocks matching the supplied page format. The WordPress post-title H1 is not duplicated in the body. External web links open in a new tab; AGR links retain same-tab behavior. No UTM parameters, new schema claims or article copy were added.
 
-## F09: PDF typesetting
+### F09: PDF typesetting
 
 Typeset the same finalized manuscript as a searchable, linked PDF. Page numbers, repeated table headers and table-caption placement are presentational changes. They do not change the scholarly text, tables or references.
 
-## F10: Preservation and release checks
+### F10: Preservation and release checks
 
 A reverse-substitution check reconstructs the corrected rebuild exactly from the final Markdown. The scientific body is unchanged. The original formation-layer-failure condition, canonical definition, three modes, five principles, seven historical codes, four-group research-entity experiment and primary mention-rate outcome remain intact. The published June 13, July 17 and September 2 revision entries remain verbatim. The 29-reference sequence is retained.
 
 The DOI and date are release metadata. The hypothesis, case records and protocol status remain as approved; no execution, external registration or empirical validation is added. This preparation did not publish to WordPress, Zenodo, GitHub, Hugging Face, GitLab or Internet Archive.
 
-### Final source checksums
+#### Final source checksums
 
 - `KFO-Framework-Paper-Version-4.1-Final.md`: `353be25c5756fbca2a3fbb8bbae4e0cc120c76610246f5a73affb947c40d5975`
 - `KFO-Framework-Paper-Version-4.1-Gutenberg-Final.md`: `8030b8e2ff6f3904be5a96d0efdd53cebe24c8dc21198627e80093e8f1107f85`
@@ -1968,11 +1968,11 @@ Final verification: 27 rendered pages inspected; all 431 text blocks are present
 
 ---
 
-# Final light editorial pass following the Version 4.1 Deep Review
+## Final light editorial pass following the Version 4.1 Deep Review
 
 Date: November 5, 2026. The paper remains Version 4.1 under reserved DOI 10.5281/zenodo.23984834. Zenodo publication has not been requested by this editing operation. Earlier record entries and checksums are retained as historical checkpoints, not silently overwritten.
 
-## L01: Section 1
+### L01: Section 1
 
 **Before:**
 
@@ -1988,7 +1988,7 @@ In Versions 4.0 and 4.1, formation layer is used explicitly
 
 **Rationale:** Clarify the current paper retains this position; preserve references that describe historical versions, classifications, evidence inventories and revision events.
 
-## L02: Section 2.4
+### L02: Section 2.4
 
 **Before:**
 
@@ -2004,7 +2004,7 @@ and this paper does not make that attribution.
 
 **Rationale:** Clarify the current paper retains this position; preserve references that describe historical versions, classifications, evidence inventories and revision events.
 
-## L03: Section 5.2
+### L03: Section 5.2
 
 **Before:**
 
@@ -2020,7 +2020,7 @@ This paper addresses them through explicit separation
 
 **Rationale:** Clarify the current paper retains this position; preserve references that describe historical versions, classifications, evidence inventories and revision events.
 
-## L04: Section 6.1
+### L04: Section 6.1
 
 **Before:**
 
@@ -2036,7 +2036,7 @@ This paper therefore treats the early baseline
 
 **Rationale:** Clarify the current paper retains this position; preserve references that describe historical versions, classifications, evidence inventories and revision events.
 
-## L05: Section 6.2
+### L05: Section 6.2
 
 **Before:**
 
@@ -2052,7 +2052,7 @@ this paper does **not** treat these records
 
 **Rationale:** Clarify the current paper retains this position; preserve references that describe historical versions, classifications, evidence inventories and revision events.
 
-## L06: Section 6.6
+### L06: Section 6.6
 
 **Before:**
 
@@ -2068,7 +2068,7 @@ This paper treats these as live alternative mechanisms
 
 **Rationale:** Clarify the current paper retains this position; preserve references that describe historical versions, classifications, evidence inventories and revision events.
 
-## L07: Section 7.2
+### L07: Section 7.2
 
 **Before:**
 
@@ -2084,7 +2084,7 @@ This paper does not claim that its restricted evidence set
 
 **Rationale:** Clarify the current paper retains this position; preserve references that describe historical versions, classifications, evidence inventories and revision events.
 
-## L08: Section 7.4
+### L08: Section 7.4
 
 **Before:**
 
@@ -2100,7 +2100,7 @@ This paper makes no claim to have measured them.
 
 **Rationale:** Clarify the current paper retains this position; preserve references that describe historical versions, classifications, evidence inventories and revision events.
 
-## L09: Section 4.3, first CF definition
+### L09: Section 4.3, first CF definition
 
 **Before:**
 
@@ -2116,7 +2116,7 @@ This paper makes no claim to have measured them.
 
 **Rationale:** Expand the existing abbreviation at first use without changing its definition or scoring rule.
 
-## L10: Section 6.4, D2 redaction scope
+### L10: Section 6.4, D2 redaction scope
 
 **Before:**
 
@@ -2132,7 +2132,7 @@ The transcript refers to material from a “previous chat” and includes a reda
 
 **Rationale:** Attribute the scope to the maintained D2 transcript; do not assert independently verified capture integrity or explain edits beyond what the source states.
 
-## L11: Appendix A.3, print-readable repository paths
+### L11: Appendix A.3, print-readable repository paths
 
 **Before:**
 
@@ -2150,7 +2150,7 @@ For print readers, the repository file paths are `ai-assessments/grok-luxury-hos
 
 **Rationale:** Make the file paths visible in a printed copy. Retain the existing functional hyperlinks and commit anchors without inventing destinations.
 
-## L12: Version 4.1 revision entry
+### L12: Version 4.1 revision entry
 
 **Before:**
 
@@ -2166,17 +2166,17 @@ The experimental design and original principles remain unchanged. A final light 
 
 **Rationale:** Record the final editorial pass within the unpublished 4.1 revision entry. Published earlier revision entries are unchanged.
 
-## L13: PDF table wrapping
+### L13: PDF table wrapping
 
 In Table 2 status cells, insert a presentational line break after the existing hyphen in “source-conditioned”. The cell text and classification are unchanged. Regenerate HTML and PDF from the same updated manuscript.
 
-## L14: Author availability confirmation and scope disposition
+### L14: Author availability confirmation and scope disposition
 
 The author confirmed that historical records are retained on his computer and can be located and made available if needed. His instruction is to leave the availability statement unchanged. No search, new inventory, recovered-trial denominator or assertion of newly reviewed evidence is added. The complete Data Availability section is byte-for-byte unchanged.
 
 Recommendations to replace the primary endpoint, alter the four-group experiment, revise the original formation-layer-failure definition, redefine principles, expand the historical codebook or require new research teams were not implemented. Additional literature proposals were not inserted without a separate relevance and source verification decision. The original definitions, three modes, five principles, historical codes and protocol contrast remain intact. No references were added or renumbered.
 
-### Latest artifact checksums after the light pass
+#### Latest artifact checksums after the light pass
 
 - `KFO-Framework-Paper-Version-4.1-Final.md`: `004fdd5a593f606599d26aa92dfff29b2c5af3537a89b0d531e9b1f53c175af6`
 - `KFO-Framework-Paper-Version-4.1-Gutenberg-Final.md`: `e592fd7b37800a2191b05a8c6178d7007a988c2ce6be9396aab4ca4091a7e5d7`
