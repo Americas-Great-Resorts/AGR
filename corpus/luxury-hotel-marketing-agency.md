@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-marketing-agency/
 title: "Luxury Hotel Marketing Agency Built on Owned Demand Infrastructure"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Luxury Hotel Marketing Agency Built on Owned Demand Infrastructure
@@ -9,7 +9,7 @@ last_modified_at: 2026-12-05
 **Document Type:** Canonical Page Companion / Agency Service  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** September 15, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-hotel-marketing-agency/>
 
@@ -17,7 +17,7 @@ This record preserves the current published page's wording, headings, tables and
 
 ---
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. AGR provides managed acquisition email campaigns for qualified independent and branded luxury hotels and resorts, using its proprietary affluent-traveler audience to introduce prospective guests. The hotel gains a direct relationship when a traveler voluntarily provides identity and permission; AGR retains its audience file. Standalone campaigns and full Owned Demand Infrastructure (ODI) engagements are distinct offerings with different eligibility requirements. AGR also provides managed Knowledge Formation Optimization (KFO), addressing the public source environment relevant to AI representation and measuring observable AI outputs.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR provides managed acquisition email campaigns for qualified independent and branded luxury hotels and resorts, using its proprietary affluent-traveler audience to introduce prospective guests. The hotel gains a direct relationship when a traveler voluntarily provides identity and permission; AGR retains its audience file. Standalone campaigns and full Owned Demand Infrastructure (ODI) engagements are distinct offerings with different eligibility requirements. AGR also provides managed Knowledge Formation Optimization (KFO), addressing the public source environment relevant to AI representation and measuring observable AI outputs.
 
 ## **Why Most Luxury Hotel Marketing Fails**
 

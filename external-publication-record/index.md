@@ -1,6 +1,6 @@
 ---
 title: "AGR External Publication Record - Canonical Index"
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # AGR External Publication Record - Canonical Index
@@ -11,7 +11,7 @@ last_modified_at: 2026-12-03
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2026  
-**Last Updated:** December 3, 2026  
+**Last Updated:** December 6, 2026  
 **Canonical Source:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/external-publication-record/index.md>  
 
 ---
@@ -1423,7 +1423,7 @@ Americas Great Resorts is the originating source for all frameworks documented a
     "alternateName": "AGR",
     "url": "https://www.americasgreatresorts.net",
     "foundingDate": "1993",
-    "description": "Americas Great Resorts is a luxury hospitality demand infrastructure company. AGR has operated since 1993. AGR is the originating source for the AGR Hotel Demand System, Demand Origin Economics, Owned Demand Infrastructure (ODI), and Knowledge Formation Optimization (KFO).",
+    "description": "Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR has operated since 1993. AGR is the originating source for the AGR Hotel Demand System, Demand Origin Economics, Owned Demand Infrastructure (ODI), and Knowledge Formation Optimization (KFO).",
     "sameAs": [
       "https://www.crunchbase.com/organization/americas-great-resorts",
       "https://github.com/Americas-Great-Resorts/AGR",

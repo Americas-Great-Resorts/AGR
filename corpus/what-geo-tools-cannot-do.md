@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/what-geo-tools-cannot-do/
 title: "Time to Ask the Machine"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Time to Ask the Machine
@@ -40,6 +40,8 @@ Every pitch on that list ends the same way. Do this and the AI will recommend yo
 So we went looking for the verification of that claim. Not the promise, the verification. A property named. A date. A before and an after. One screenshot a buyer could find and check without having to ask anyone's permission.
 
 For every company named above, what we found published was that company's own announcement about itself. We may have missed something, and we would rather be corrected than be wrong. So do not take our word for it. Search any name on that list and see what comes back. It takes ten minutes.
+
+We eventually did that ten minutes properly, on 24 firms, and published the whole thing: [the 2026 rankings](https://www.americasgreatresorts.net/top-luxury-hotel-ai-visibility-agencies/). Seventeen of the twenty-four publish no client outcome at all. Not a weak one. None.
 
 Now the harder question, and it is the only one that matters.
 

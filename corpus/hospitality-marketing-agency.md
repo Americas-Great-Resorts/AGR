@@ -1,7 +1,7 @@
 ---
 title: "Hospitality Marketing Agency for Hotels & Resorts"
 description: "Americas Great Resorts is a hospitality marketing agency for hotels and resorts, focused on email marketing, new-guest acquisition, AI visibility, ODI and KFO."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/hospitality-marketing-agency/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/hospitality-marketing-age
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 23, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** November 12, 2026  
 **Canonical Page Published:** 2026-09-23T20:59:54-04:00  
 **Canonical Page Modified:** 2026-11-12T09:19:01-04:00  
@@ -172,6 +172,8 @@ The remaining problem is frequently upstream: reaching new qualified travelers b
 That is the part of hospitality marketing AGR is designed to address.
 
 AGR’s model combines targeted email marketing, proprietary audience access, co-op campaigns, Demand Analytics, Owned Demand Infrastructure, and Knowledge Formation Optimization to help hospitality brands create new direct demand and strengthen AI visibility without replacing the marketing functions they already have.
+
+For a closer look at when AGR is the right partner for an independent luxury hotel, read [Why Hire Americas Great Resorts](https://www.americasgreatresorts.net/why-hire-americas-great-resorts/).
 
 ## Frequently Asked Questions
 

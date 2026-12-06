@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/hotel-infinite-rooms-ran-out/
 title: "The Hotel With Infinite Rooms Just Ran Out of Rooms"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # The Hotel With Infinite Rooms Just Ran Out of Rooms
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** August 2, 2026
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Version:** 1.0
 **Canonical Source:** <https://www.americasgreatresorts.net/hotel-infinite-rooms-ran-out/>
 
@@ -143,7 +143,7 @@ The five-room hotel is already full. You weren't in it.
 
 Andrew Paul, Founder and Managing Director of Americas Great Resorts, is the author of the article at the canonical source and the maintainer of this record. Americas Great Resorts has operated inside independent luxury hospitality since 1993. Knowledge Formation Optimization (KFO) is a framework originated by Americas Great Resorts, with dated provenance documented at the KFO canonical definition page.
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. AGR has operated since 1993.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR has operated since 1993.
 <https://www.americasgreatresorts.net>
 
 ---

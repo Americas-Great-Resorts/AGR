@@ -1,7 +1,7 @@
 ---
 title: "Ventana Big Sur Hotel Case Study"
 description: 'Ventana Big Sur campaign record: 44,000 prospects reached and 58 bookings at an average daily rate above $1,000.'
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/case-study-accelerating-booking-and-revenue-performance-for-ventana-big-sur/
 ---
 
@@ -22,7 +22,7 @@ services and evidence; it is not an exclusive claim to the email marketing categ
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Companion First Published:** September 16, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** September 17, 2026  
 **Companion Version:** 1.1  
 **Canonical Page Published:** 2024-03-08T08:00:30-04:00  
@@ -59,7 +59,7 @@ AGR combined property-specific audience selection, email creative, and deploymen
 
 ## Executive Summary:
 
-Ventana Big Sur is one of California’s most recognized luxury coastal resorts, but even established properties need effective ways to reach new direct-booking guests. Americas Great Resorts executed a targeted luxury hotel email marketing campaign that reached 44,000 qualified travel prospects and generated 58 new bookings at an average daily rate above $1,000. The campaign produced measurable booking and revenue results while introducing the resort to affluent travelers interested in luxury California getaways.
+Ventana Big Sur is one of California’s most recognized luxury coastal resorts, but even established properties need effective ways to reach new direct-booking guests. Americas Great Resorts executed a targeted luxury hotel email marketing campaign that reached 44,000 qualified travel prospects and generated 58 bookings from first-time guests at Ventana Big Sur. Those bookings had an average daily rate above $1,000. The campaign produced measurable booking and revenue results while introducing the resort to affluent travelers interested in luxury California getaways.
 
 ![Ventana Big Sur Resort, a luxury coastal property in California](https://www.americasgreatresorts.net/wp-content/uploads/2024/03/Ventana-Big-Sur-1.jpg)
 
@@ -74,9 +74,7 @@ Ventana Big Sur is a luxury resort located along California’s central coast, o
 ## Client’s Challenges:
 
 1. **Standing out in a competitive luxury market:** Multiple upscale resorts and boutique properties compete for affluent travelers in Big Sur and along the California coast, making clear differentiation important.
-
 2. **Generating bookings at a premium ADR:** With rates exceeding $1,000 per night, Ventana Big Sur needed to generate qualified demand while protecting its average daily rate and luxury positioning.
-
 3. **Expanding the direct-booking audience:** The resort wanted to reach new travelers beyond its existing guest base and generate bookings without relying exclusively on third-party channels.
 
 ## Solution:
@@ -86,26 +84,24 @@ Americas Great Resorts developed a tailored luxury hotel email marketing campaig
 ## Implementation:
 
 1. **Strategic Audience Segmentation:** Americas Great Resorts identified and segmented travelers whose interests aligned with the property, including affluent leisure travelers, luxury travelers, wellness enthusiasts, and travelers interested in the Big Sur region. Geographic and demographic indicators were used to create a property-specific targeting model.
-
 2. **Luxury-Grade Email Creative and Messaging:** AGR created visually rich email creative showcasing Ventana Big Sur’s all-inclusive experience, elevated dining, wellness offerings, and coastal setting. The messaging emphasized the distinctive experience and value of a stay at the resort.
-
 3. **Curated Audience and Campaign Deployment:** The campaign was deployed to a curated audience of **44,000 qualified travel prospects** selected for their alignment with luxury California travel and the Ventana Big Sur guest profile.
-
 4. **Performance Measurement:** AGR measured campaign engagement, attributable bookings, and resulting booking performance to evaluate the effectiveness of the deployment.
 
 ## Results:
 
-1. **44,000 Qualified Travel Prospects Reached** AGR deployed the campaign to 44,000 travel prospects whose interests and characteristics aligned with Ventana Big Sur’s target guest profile.
-
-2. **58 New Bookings Generated** The targeted hotel email marketing campaign produced 58 new bookings attributable to the deployment.
-
-3. **Average Daily Rate Above $1,000** The generated bookings carried an average daily rate exceeding $1,000 per night, supporting the resort’s premium rate positioning.
-
-4. **Measurable Booking and Revenue Impact** The campaign converted a targeted email audience into high-value stays and measurable direct-booking revenue.
+1. **44,000 Qualified Travel Prospects Reached**  
+AGR deployed the campaign to 44,000 travel prospects whose interests and characteristics aligned with Ventana Big Sur’s target guest profile.
+2. **58 Bookings from First-Time Guests**  
+All 58 bookings attributed to the campaign came from guests who had never stayed at Ventana Big Sur.
+3. **Average Daily Rate Above $1,000**  
+The generated bookings carried an average daily rate exceeding $1,000 per night, supporting the resort’s premium rate positioning.
+4. **Measurable Booking and Revenue Impact**  
+The campaign converted a targeted email audience into high-value stays and measurable direct-booking revenue.
 
 ## Conclusion:
 
-Americas Great Resorts deployed a targeted luxury hotel email marketing campaign to 44,000 qualified travel prospects for Ventana Big Sur. The campaign generated 58 new bookings at an average daily rate above $1,000, producing measurable booking and revenue impact while maintaining the property’s premium positioning.
+Americas Great Resorts deployed a targeted luxury hotel email marketing campaign to 44,000 qualified travel prospects for Ventana Big Sur. The campaign generated 58 bookings from first-time guests at the resort, with an average daily rate above $1,000, producing measurable booking and revenue impact while maintaining the property’s premium positioning.
 
 The results demonstrate how property-specific audience targeting, luxury-grade creative, and focused campaign deployment can generate high-value bookings for an established luxury resort.
 

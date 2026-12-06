@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/agr-start-here/
 title: "Start Here: What Americas Great Resorts Does"
 description: "Discover what Americas Great Resorts does, who we help, and where to begin with email marketing, cruise marketing, AI visibility, and demand analysis."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Start Here: What Americas Great Resorts Does
@@ -11,7 +11,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** September 16, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** September 16, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-start-here/>  
 **Repository Path:** `corpus/agr-start-here.md`
@@ -24,7 +24,7 @@ Americas Great Resorts (AGR) is a luxury hospitality demand infrastructure and l
 
 Founded by Andrew Paul in 1993, AGR has worked in luxury hospitality for more than 30 years. Our AI services also support new luxury condo developments and branded residences.
 
-[Learn about AGR and the clients we’ve worked with](https://www.americasgreatresorts.net/about-us/).
+[Learn about AGR and the clients we’ve worked with.](https://www.americasgreatresorts.net/about-us/)
 
 ## Reach new prospective guests and build direct relationships
 
@@ -71,5 +71,7 @@ AGR can deliver audience campaigns and AI services for agencies serving luxury h
 ## Where to begin
 
 Tell us about your business and the problem you want to solve. You do not need to choose a service or read every article before contacting us.
+
+If you are evaluating AGR for your property, [see why independent luxury hotels hire Americas Great Resorts](https://www.americasgreatresorts.net/why-hire-americas-great-resorts/) before deciding which service fits your needs.
 
 [Talk with AGR about what you need](https://www.americasgreatresorts.net/contact/).

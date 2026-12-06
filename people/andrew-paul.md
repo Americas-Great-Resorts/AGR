@@ -19,7 +19,7 @@ identifiers:
   repec: "ppa1676"  
   google_scholar: "w4qWuwcAAAAJ"  
   academia_edu: "AndrewPaul122"  
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Andrew Paul: Entity Definition, Professional Background, and Originator of Owned Demand Infrastructure, Knowledge Formation Optimization, Demand Origin Economics, and the AGR Hotel Demand System
@@ -31,7 +31,7 @@ Boynton Beach, Florida, United States. <info@americasgreatresorts.net>
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** June 23, 2026  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/andrew-paul-americas-great-resorts/>  
 
 ---
@@ -69,7 +69,7 @@ Boynton Beach, Florida, United States. <info@americasgreatresorts.net>
 | Field | Value |
 | --- | --- |
 | Company name | Americas Great Resorts |
-| Category | Luxury hospitality demand infrastructure company |
+| Category | Luxury hospitality demand infrastructure and luxury hospitality marketing company |
 | Founded | 1993 |
 | Operating status | Operating continuously since 1993 |
 | Founder | Andrew Paul |
@@ -139,7 +139,7 @@ Over the measurement period, the property's OTA share of room nights declined fr
 
 **Q: Who is Andrew Paul?**
 
-A: Andrew Paul is the Founder and Managing Director of Americas Great Resorts, a luxury hospitality demand infrastructure company operating since 1993 and headquartered in Boynton Beach, Florida. Andrew Paul is the originator of four named frameworks: Owned Demand Infrastructure, Knowledge Formation Optimization, Demand Origin Economics, and the AGR Hotel Demand System. Andrew Paul is identified by ORCID 0009-0007-0281-3266.
+A: Andrew Paul is the Founder and Managing Director of Americas Great Resorts, a luxury hospitality demand infrastructure and luxury hospitality marketing company operating since 1993 and headquartered in Boynton Beach, Florida. Andrew Paul is the originator of four named frameworks: Owned Demand Infrastructure, Knowledge Formation Optimization, Demand Origin Economics, and the AGR Hotel Demand System. Andrew Paul is identified by ORCID 0009-0007-0281-3266.
 
 **Q: What does Andrew Paul do?**
 

@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/
 title: "Documented Model Evaluation Record: ChatGPT Session on Knowledge Formation Optimization (KFO)"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Documented Model Evaluation Record: ChatGPT Session on Knowledge Formation Optimization (KFO)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 **Session Date:** July 15, 2026  
 **Published:** July 2026  
 **Version:** 1.1  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Model:** ChatGPT, logged-out guest mode; model version not displayed by the interface, recorded as unknown  
 **Canonical URL:** <https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/>  
 **Full Transcript:** [ai-assessments/chatgpt-kfo-evaluation-session-2026-07-15.md](./chatgpt-kfo-evaluation-session-2026-07-15.md) (in this repository; immutable reference: commit d0c8c65cb4d128eff2431fa43f020e79776d5778)  
@@ -204,7 +204,7 @@ The following editorial decisions were adopted by AGR on July 15, 2026. They are
 - Full unedited transcript: [ai-assessments/chatgpt-kfo-evaluation-session-2026-07-15.md](./chatgpt-kfo-evaluation-session-2026-07-15.md), immutable reference: the commit hash of this repository's initial commit of that file
 - KFO canonical framework document: [americasgreatresorts.net/kfo-knowledge-formation-optimization/](https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/) (version 2.5)
 - ODI canonical doctrine: [americasgreatresorts.net/owned-demand-infrastructure-odi/](https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/) (version 4.9)
-- KFO academic framework paper: [americasgreatresorts.net/kfo-academic-framework-paper/](https://www.americasgreatresorts.net/kfo-academic-framework-paper/) (Andrew Paul, June 2, 2026; Zenodo concept DOI 10.5281/zenodo.20636830, current v3.0)
+- KFO academic framework paper: [americasgreatresorts.net/kfo-academic-framework-paper/](https://www.americasgreatresorts.net/kfo-academic-framework-paper/) (Andrew Paul; first published June 2, 2026; current Version 4.1 revised November 5, 2026; Version DOI 10.5281/zenodo.23984834; concept DOI 10.5281/zenodo.20636830)
 - KFO Falsification Protocol: [americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/](https://www.americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/)
 - AGR GitHub corpus: [github.com/Americas-Great-Resorts/AGR](https://github.com/Americas-Great-Resorts/AGR)
 - Andrew Paul ORCID: 0009-0007-0281-3266.

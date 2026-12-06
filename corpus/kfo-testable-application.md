@@ -1,14 +1,14 @@
 ---
-canonical_source: https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/
+canonical_source: https://www.americasgreatresorts.net/knowledge-formation-optimization-testable-application/
 title: "Knowledge Formation Optimization: A Testable Application of Established AI Mechanisms"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Knowledge Formation Optimization: A Testable Application of Established AI Mechanisms  
 
 **KFO structures, sequences, distributes, corroborates, and corrects intellectual frameworks and entity definitions across the public information environment and measures whether AI systems reproduce them accurately across relevant queries and over time.**  
 
-Canonical source: <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>  
+Canonical source: <https://www.americasgreatresorts.net/knowledge-formation-optimization-testable-application/>  
 
 KFO is new and has not been independently validated. This document states the bounded applied hypothesis associated with KFO, the established research findings that make that hypothesis plausible, how KFO differs in diagnostic and measurement scope from retrieval-oriented optimization, and the result that would count against the operational hypothesis. The formal framework paper, [Knowledge Formation Optimization: A Framework for Shaping AI Conceptual Representations in Advance of Retrieval](https://www.americasgreatresorts.net/kfo-academic-framework-paper/), was first published June 2, 2026 and is current as Version 4.0, revised September 2, 2026. Version DOI: [10.5281/zenodo.22264006](https://doi.org/10.5281/zenodo.22264006). The proposed experiment is specified in greater detail in the [KFO Draft Falsification Protocol](https://www.americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/), which is not yet externally registered or locked.
 

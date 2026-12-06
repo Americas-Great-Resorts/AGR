@@ -1,83 +1,105 @@
 ---
-canonical_source: https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/
 title: "AI Visibility for New Luxury Condo Developments and Branded Residences"
 description: "A 120-day KFO program for luxury condo developments and branded residences, with an initial AI visibility audit and progress reports every 30 days."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
+canonical_source: https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/
 ---
 
 # AI Visibility for New Luxury Condo Developments and Branded Residences
 
-**Document Type:** Canonical Page Companion / Residential KFO Service Reference  
+**Document Type:** Canonical Page Companion  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
-**Canonical Page Published:** September 10, 2026  
-**Source Verified:** September 14, 2026  
-**Last Updated:** December 5, 2026  
-**Canonical URL:** <https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/>  
-**Canonical KFO Definition:** <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>  
-**Related Guide:** [Luxury Condo Marketing Guide for Developers](luxury-condo-marketing-guide.md)
+**Published:** September 10, 2026  
+**Last Updated:** December 6, 2026  
+**Source Verified:** December 6, 2026  
+**Canonical Page Modified:** 2026-10-19T15:40:39-04:00  
+**Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/>  
+**Repository Path:** `corpus/ai-visibility-condo-developments-branded-residences.md`
 
-The canonical AGR service page controls if this companion and the live page differ. This document applies the existing KFO framework to luxury residential developments; it does not introduce another AGR framework.
+## Companion Status
 
-Americas Great Resorts offers a 120-day Knowledge Formation Optimization (KFO) program for new luxury condo developments and branded residences, designed to strengthen visibility in AI buyer searches, improve project representation, and help buyers identify and reach the official sales team.
+This is the Markdown companion to the canonical AI Visibility for New Luxury Condo Developments and Branded Residences page. It reproduces the published page's headings, wording, tables, images and links as currently published, replacing an earlier version of this file that no longer matched the page. The canonical website page controls if the two differ. Website navigation, forms and footer elements are omitted.
 
-## The problem: appearing by name does not establish category visibility
+---
 
-When a buyer asks ChatGPT, Gemini, Claude, or Perplexity about a development by name, it may appear. That does not establish whether it appears for questions such as "What are the best new condo developments in [your city]?" or "Which luxury branded residences should I consider in [your area]?"
+## Published Page
 
-Three distinct problems matter commercially:
+**Americas Great Resorts offers a 120-day Knowledge Formation Optimization (KFO) program for new luxury condo developments and branded residences, designed to strengthen visibility in AI buyer searches, improve project representation, and help buyers identify and reach the official sales team.**
 
-1. **Not being included.** If AI recommends competing developments and leaves the project out, buyers may never learn it exists.
-2. **Being represented incorrectly.** An answer can confuse residences with a similarly named hotel, tower, or development, or misstate the developer, brand, operator, sales relationships, or project distinctions.
-3. **Losing the official sales route.** An outside broker or mirror site can receive the inquiry before the official project website and authorized sales team.
+When a buyer asks ChatGPT, Gemini, Claude, or Perplexity about your development by name, it may appear. But when that buyer asks, "What are the best new condo developments in [your city]?" or "Which luxury branded residences should I consider in [your area]?" does your project make the list?
 
-AGR investigates where the development appears, where it is absent, what AI recommends instead, and which sources and sales routes appear in the answers. The review includes websites, citations, links, and contact details displayed in AI answers, where available. Analysis, implementation, publication, corroboration, testing, and refinement continue throughout one complete 120-day program.
+If AI recommends competing developments and leaves yours out, buyers may never learn your project exists. If it appears but is incorrectly described, they may dismiss it for the wrong reasons. And if the answer directs them to an outside broker or mirror site, your official sales team may never receive the inquiry.
 
-## Who the program serves
+Americas Great Resorts applies Knowledge Formation Optimization (KFO) to the public information behind those answers. We investigate where your development appears, where it is absent, and what AI recommends instead. Throughout the complete 120-day program, we establish and corroborate your development's identity, address conflicting sources, and measure its inclusion, representation, and official sales routes across relevant buyer searches.
 
-The program serves developers and teams marketing new luxury condominium developments and branded residences, including independent luxury condo projects. It covers launch preparation and preconstruction sales through construction and remaining new inventory.
+Want a first look before you talk to us? [Run a real-time AI visibility report](https://www.americasgreatresorts.net/ai-visibility-test/) for your development or your new luxury condo project. It takes only a few minutes, appears on your screen, and comes with a PDF copy to download.
 
-The scope is development-level identity, buyer discovery, and the official sales route. It is not a general service for real estate agents, resale listings, or ordinary housing.
+**[Discuss your development's AI visibility](#discuss-your-development)**
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. This offering applies AGR's KFO framework to the public identity and discovery challenges of luxury residential developments.
+## Does your development appear when buyers search your market?
+
+The initial AI visibility audit tests your development by name and through relevant buyer searches, such as "best new condo developments in Miami," "new luxury condos in South Beach," and "branded residences for sale in [city]." It records where you are absent, which alternatives appear, and which sources the answers display.
+
+The initial audit examines whether AI answers:
+
+- Include your development in relevant city, neighborhood, luxury-condo, and branded-residence recommendations, without naming your project in the question.
+- Distinguish the residences from similarly named hotels, towers, or projects.
+- Explain the developer, brand, operator where applicable, and sales relationships correctly.
+- Reflect the property's supported distinctions and current project information.
+- Identify the official project website and authorized sales contact.
+
+These questions matter for branded residences and independent luxury condominium developments alike. A website can present the project clearly while brand pages, partner sites, directories, broker pages, and editorial coverage give conflicting accounts.
 
 ## Why the official sales route matters
 
-Cooperating brokers can bring valuable buyers. The commercial question is what happens when a buyer researching the development independently reaches an outside broker before the project's own sales team.
+Buyers should be able to identify and reach your authorized sales team when researching your development. AGR examines the sources and contact routes appearing in AI answers and strengthens the public identification of the official project and sales gallery. The review includes websites, citations, links, and contact details displayed in AI answers, where available.
 
-A qualifying direct closed sale can avoid an additional outside co-broke where the applicable sales agreements allow it. There is also a first-conversation advantage: an outside broker may present competing developments, while the dedicated sales team presents this project's residences. Buyers remain free to compare, but the official team has the opportunity to make its own case first.
+Cooperating brokers can bring valuable buyers. The commercial question here is what happens when a buyer researching your project independently reaches an outside broker before reaching your own sales team. A qualifying direct sale can avoid an outside co-broke where the applicable sales agreements allow it.
+
+AGR's [analysis of AI lookalike sites](https://www.americasgreatresorts.net/ai-lookalike-sites-luxury-condo-buyers/) found AI answer engines citing project-name websites, including sites whose footers name outside brokerages, in place of the developer's official website. [Does AI Identify Your Luxury Condo Development's Official Sales Team?](https://www.americasgreatresorts.net/luxury-condo-ai-official-sales-channel/) documents four more sales-channel mismatches.
 
 ### Model potential co-broke savings
 
-The live page's calculator models potential gross savings from the additional outside commission avoided on qualifying redirected closed sales. It excludes the sales office's existing fee.
+Model the share of sales that could reach your official sales office directly instead of an outside broker or mirror site. The savings are the additional outside co-broke avoided on those sales, beyond your sales office's existing fee.
 
-**Formula:**
+For 100 residences averaging $3,000,000 with a 3% outside co-broke, redirecting 10% of sales, equivalent to 10 residences, represents **$900,000 in potential gross savings**. Illustrative only, not a forecast or a measured KFO result. Applies to qualifying closed sales that avoid the additional outside co-broke under the applicable sales agreements. Your sales office's own fee is excluded.
 
-```text
-Potential gross co-broke savings =
-average sale price per residence
-x additional outside commission / 100
-x total residences
-x percentage of sales redirected to the official sales office / 100
-```
+### Keep the first conversation focused on your project
 
-**Illustrative example only:** Assuming 100 residences averaging $3,000,000, a 3% additional outside commission, and 10% of sales redirected to the official sales office, the model represents 10 residences and $900,000 in potential gross co-broke savings. This is not a forecast or a measured KFO result. It applies only to qualifying closed sales that avoid the additional outside co-broke under the applicable sales agreements. The sales office's own fee is excluded.
+A buyer searching for the best new condo in your city may land on a broker or mirror site that presents your development alongside three alternatives. On your official website, the conversation starts with your project. Your dedicated sales team presents your residences rather than introducing competing developments. Buyers can still compare elsewhere, but you have the opportunity to make your own case first.
 
-```text
-$3,000,000 x 0.03 x 100 x 0.10 = $900,000
-```
+Average price per residence
 
-These are the calculator defaults. Its slider is labeled "Assumed share of sales redirected to your sales office" and ranges from 0% to 25%. The range is for exploring scenarios, not an estimated outcome range. Only redirected closed sales that avoid the additional outside commission under the sales agreements count. This is a scenario, not an AGR forecast or a claim that every direct sale avoids commission.
+$
 
-## What KFO does for a development
+Additional outside commission
 
-KFO establishes and corroborates a supported public account of what the development is, who is behind it, how its brand relationships work, what distinguishes it, and which sources speak officially for it. AGR addresses conflicting sources and tests whether AI answers reproduce that account accurately.
+%
+
+Total residences
+
+Assumed share of sales redirected to your sales office
+
+10%
+
+0%
+
+25%
+
+The interactive calculator requires JavaScript. The example above illustrates the calculation.
+
+Potential co-broke savings
+
+Applies to redirected closed sales that avoid the additional outside co-broke under the sales agreements. Your sales office's fee is excluded. Illustrative, not a forecast. The slider range is for exploring scenarios, not an estimated outcome range.
+
+## What KFO does for your development
+
+KFO establishes a clear, supported account of the development: what it is, who is behind it, how its brand relationships work, what distinguishes it, and which sources speak officially for it. AGR works across the relevant public record and tests whether AI answers reproduce that account accurately.
 
 AGR's formal definition is:
 
 > KFO structures, sequences, distributes, corroborates, and corrects intellectual frameworks and entity definitions across the public information environment and measures whether AI systems reproduce them accurately across relevant queries and over time.
-
----
 
 AGR uses the following practical shorthand for the different priorities of SEO, AEO, GEO, and KFO. These areas can overlap:
 
@@ -86,80 +108,109 @@ AGR uses the following practical shorthand for the different priorities of SEO, 
 3. **GEO:** improve visibility and citation in generative answers
 4. **KFO:** establish and corroborate the development's public identity, then compare observable AI responses with the approved project record
 
-Getting your development cited does little good if the answer describes it incorrectly. KFO addresses the public information behind that answer: establishing and corroborating your development’s identity, correcting conflicting sources, and testing whether AI represents what you are actually selling accurately.
+Getting your development cited does little good if the answer describes it incorrectly. KFO addresses the public information behind that answer: establishing and corroborating your development's identity, correcting conflicting sources, and testing whether AI represents what you are actually selling accurately.
 
-These short comparisons explain priorities. The work addresses the public source environment and observable answers; it does not confer access to or control of hidden model parameters or persistent model memory. Correcting a phone number or amenity description supports the process but does not constitute the whole method.
+A corrected phone number or amenity description supports accurate information. KFO addresses the wider project identity and its corroboration across sources. Technical and data corrections support that process; they do not constitute the whole method. [Read the KFO framework](https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/).
 
-[Read the canonical KFO framework](https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/).
+### AI recommended a hotel 108 days after it was demolished
 
-## Initial audit and the complete 120-day program
+In AGR's July 29, 2026 AI visibility fieldwork, ChatGPT recommended Mandarin Oriental, Miami three times and Google AI Mode recommended it twice. The building had been demolished by controlled implosion on April 12, 2026, **108 days before those recommendations**. Google AI Mode even included it in a top-five luxury hotel answer for Miami. [Read the published AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/).
 
-The program begins with an initial AI visibility audit and analysis of the existing infrastructure and competitive playing field. The project scope establishes the query set, platforms, priority pages and public sources, content deliverables, access, approvals, and implementation responsibilities.
+The hotel example shows why an AI visibility audit must examine what is actually being recommended. For your development, the questions are immediate: does it appear when buyers search your market, what appears instead, and do the answers reflect what is being sold today? The audit records those answers and investigates the public sources for outdated or conflicting information.
 
-The initial audit tests named-project questions and relevant category searches without naming the development. It examines inclusion, identity, developer and brand relationships, supported distinctions, current project facts, the official website, and authorized sales contact.
+### What AI recommended across ten luxury condo markets
 
-The program includes:
+AGR collected 900 responses from ChatGPT, Gemini, and Microsoft Copilot across ten U.S. markets, asking 100 market-specific questions three times per platform. The study assessed 896 substantive answers against a separately researched reference set of 136 luxury condo developments and branded residences.
 
-1. **Initial audit and baseline.** A dated record of answers, errors, displayed citations, and official contact routes on agreed platforms, selected from services such as ChatGPT, Gemini, Google AI Mode, Perplexity, and Copilot.
-2. **Infrastructure and competitive assessment.** Review of the official website's search accessibility, structure, project content, and relevant structured data, alongside comparable developments and sources appearing in the selected results.
-3. **Approved project record.** Official name, relationships, positioning, substantiated differentiators, supporting facts, and authorized sales contacts.
-4. **Prioritized implementation and source plan.** Official pages to improve, supporting material to develop, external corrections to pursue, and responsibilities for each action. AGR implements agreed work and coordinates changes requiring the agency, brand, or other partners.
-5. **Publication and correction record.** Completed changes, corroborating sources, outstanding requests, and dependencies. Third-party owners decide whether to accept corrections or publish material.
-6. **Comparative progress reports.** Findings at days 30, 60, 90, and 120, measured against the initial audit and used to guide further work during the engagement.
+The [Luxury Condo AI Visibility Study across 10 U.S. Markets](https://www.americasgreatresorts.net/luxury-condo-ai-visibility-study/) shows which developments appeared, how recommendations changed across repeated searches, which eligible properties received no recorded mention, and whether associated sources were official project websites, authorized sales sites, brokers, or other sources. It also documents selected factual discrepancies. These findings describe the captured answers; they do not establish permanent invisibility, lost sales, or KFO effectiveness.
 
-AGR works with the existing agency, brand partners, and sales team. The full process takes 120 days, with implementation and refinement continuing through the engagement.
+### What AGR observed in South Florida condo searches
 
-## Included consulting and technical guidance
+AGR's [South Florida New Luxury Condo AI Visibility Report](https://www.americasgreatresorts.net/south-florida-luxury-condo-ai-visibility-report/) records residential findings from September 10, 2026. Three of nine selected developments were absent from both ChatGPT's and Google AI Mode's relevant county discovery answers, although all nine appeared when named. Google AI Mode also presented an independently operated Bahia Mar website as a developer portal. These are AGR-reported observations from single runs, not evidence of persistent invisibility, lost inquiries, redirected sales, or KFO effectiveness. Results varied in a separate round of market-name questions.
 
-The [luxury condo marketing engagement overview](https://www.americasgreatresorts.net/luxury-condo-marketing/) confirms that general marketing and advertising consulting, technical guidance on the existing website and information structure, and project support for AI visibility are included during the 120-day KFO program. The consulting can address the broader marketing plan alongside the KFO work. AGR performs the implementation responsibilities assigned within the agreed scope and coordinates changes involving the existing teams.
+## What the 120-day KFO program includes
 
-Email campaigns and other additional AGR services are separately scoped and are not included in the 120-day engagement. This clarification comes from the published commercial overview and the owner-confirmed scope; the specialist delivery page does not yet list every advisory inclusion. The post-program fees described below concern additional work after day 120.
+The program begins with an initial AI visibility audit and analysis of the current infrastructure and competitive playing field. Analysis, implementation, publication, corroboration, testing, and refinement continue through the full 120 days.
+
+The project scope establishes the query set, platforms, priority pages and public sources, content deliverables, access, approvals, and implementation responsibilities. You receive:
+
+- **An initial audit and baseline.** A dated record of answers, identified errors, displayed citations, and official contact routes on agreed platforms, selected from services such as ChatGPT, Gemini, Google AI Mode, Perplexity, and Copilot.
+- **An infrastructure and competitive assessment.** Review of the official website's search accessibility, structure, project content, and relevant structured data, alongside comparable developments and the sources appearing in the selected results.
+- **An approved project record.** The development's official name, relationships, positioning, substantiated differentiators, supporting facts, and authorized sales contacts.
+- **A prioritized implementation and source plan.** The official pages to improve, supporting material to develop, external corrections to pursue, and responsibilities for each action. AGR implements agreed work and coordinates changes requiring your agency, brand, or other partners.
+- **A record of publication and correction.** Completed changes, corroborating sources, outstanding requests, and dependencies. Third-party owners decide whether to accept corrections or publish material.
+- **Comparative progress reports.** Findings at days 30, 60, 90, and 120, measured against the initial audit and used to guide further work during the engagement.
 
 ## Progress reports every 30 days
 
 Each KFO progress report compares the latest observations with the initial AI visibility audit:
 
-| Reporting area | What the development team sees |
+| Reporting area | What your team sees |
 | --- | --- |
 | Visibility | Appearance across the agreed named-project and category queries |
 | Representation | Accuracy of identity, relationships, distinctions, and supporting project information |
 | Sources and sales routes | Displayed citations, links, and identification of the official sales contact |
 | Work and next actions | Changes completed, unresolved issues, dependencies, and priorities |
 
-Reports retain the queries, dates, platforms, and relevant test conditions. Repeated observations help distinguish recurring patterns from one favorable answer. Days 30, 60, 90, and 120 are reporting checkpoints within the complete program.
+Reports retain the queries, dates, platforms, and relevant test conditions. Repeated observations help distinguish recurring patterns from one favorable answer. These are reporting checkpoints within the complete program.
 
-## Dated hotel evidence: recommendations 108 days after demolition
+## Who the program is for
 
-In AGR's July 29, 2026 AI visibility fieldwork, ChatGPT recommended Mandarin Oriental, Miami three times and Google AI Mode recommended it twice, including in a top-five luxury hotel answer for Miami. AGR's published audit records that the building was demolished on April 12, 2026, 108 days before those recommendations.
+The program serves developers and teams marketing new luxury condominiums and branded residences, from launch preparation and preconstruction sales through construction and remaining new inventory.
 
-Source: [The AGR Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/), July 29, 2026 fieldwork, with the September 5 editorial revision checked September 10, 2026.
+It works alongside the creative agency and development sales firm a launch already has. [Best Marketing Companies for New Luxury Condo Developments](https://www.americasgreatresorts.net/best-marketing-companies-new-luxury-condo-developments/) explains how the three roles divide.
 
-This is AGR's dated hotel audit evidence. It illustrates why an audit examines what is actually being recommended. It is not a residential client outcome, independent third-party validation, or evidence of residential revenue effects.
+It is most relevant when several organizations publish information about the project, a brand or operator relationship needs careful explanation, other websites appear for the development's name, or distinctions that matter to buyers are missing from AI answers.
 
-## What AGR observed in South Florida condo searches
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. This offering applies AGR's KFO framework to the public identity and discovery challenges of luxury residential developments.
 
-AGR's [South Florida New Luxury Condo AI Visibility Report](https://www.americasgreatresorts.net/south-florida-luxury-condo-ai-visibility-report/) records residential findings from September 10, 2026. Three of nine selected developments were absent from both ChatGPT's and Google AI Mode's relevant county discovery answers, although all nine appeared when named. Google AI Mode also presented an independently operated Bahia Mar website as a developer portal. These are AGR-reported observations from single runs, not evidence of persistent invisibility, lost inquiries, redirected sales, or KFO effectiveness. Results varied in a separate round of market-name questions.
+## Questions about the program
 
-## Completion and additional work
+Is KFO the same as SEO or GEO?
 
-The day-120 final report records progress against the baseline, completed work, and recommendations. Additional maintenance, material project updates, implementation, or consulting can be scoped separately for an additional fee when needed. A new sales team, revised project information, or another release of residences may prompt further work. There is no required ongoing retainer.
+No. You may encounter services under terms such as AI search optimization or generative engine optimization (GEO). AGR uses KFO to establish and corroborate the broader public account of your development and test how AI systems reproduce it. Website optimization can support the work. The engagement also addresses relevant sources beyond the official website.
 
-AGR does not guarantee recommendations, first-place results, or permanent inclusion. Platforms determine their own results, and answers vary. AGR documents the work completed and measures observable visibility, representation, and official contact identification across the agreed queries.
+How long does the program take?
+
+The entire KFO program takes 120 days. The process includes establishing the foundation, implementing changes, extending and corroborating the public record, and repeatedly testing and refining the results.
+
+Does AGR replace our agency or sales team?
+
+AGR works with your existing teams. Responsibilities for access, approved information, publication, and implementation are established in the project scope.
+
+Can AGR guarantee recommendations or first-place results?
+
+No. AI answers vary, and platforms determine their own results. AGR documents the work completed and measures observable accuracy, visibility, and contact identification across the agreed queries.
+
+What happens after 120 days?
+
+The final report records progress against the baseline, completed work, and recommendations. Additional maintenance, updates, implementation, or consulting can be scoped separately for an additional fee when needed. A new sales team, revised project information, or another release of residences may prompt further work. There is no required ongoing retainer.
 
 ## Discuss your development
 
-Use the inquiry form on the [canonical residential KFO service page](https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/). Include company and role, development name, website, location, and sales stage. An example AI answer or search result is optional.
+Tell us about the project, its sales stage, and any search results or AI answers that concern you. We will discuss its current position and the scope of a complete 120-day KFO program.
 
-## Related AGR references
-
-- [Luxury Condo Marketing Guide for Developers](luxury-condo-marketing-guide.md)
-- [Luxury Condo Marketing for New Developments](luxury-condo-marketing.md)
-- [South Florida New Luxury Condo AI Visibility Report](../reports/south-florida-luxury-condo-ai-visibility-report.md)
-- [Canonical KFO definition](https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/)
-- [KFO corpus reference](kfo-knowledge-formation-optimization.md)
-- [AGR hotel audit evidence](https://www.americasgreatresorts.net/ai-visibility-index/)
+Include your company and role, development name, website, location, and sales stage in the project details. An example AI answer or search result is optional.
 
 
-## Related AGR research and resources
 
-**Repository navigation — September 29, 2026.** The [Luxury Condo AI Visibility Resource Index](../corpus/luxury-condo-ai-visibility-resources.md) organizes the related research, guide, framework and service pages. The [ten-market luxury condo AI visibility study](../reports/luxury-condo-ai-visibility-study.md) preserves 100 questions, repeated-search charts, source classifications, the eligible-property roster and the no-recorded-mention list. Its September 28, 2026 captures are a separate study, not a directly comparable extension of the earlier South Florida protocol. These links are repository navigation additions; the canonical pages continue to control each publication.
+AGR will use the information you provide to respond to your inquiry.
+
+---
+
+## Structured Data (JSON-LD)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "AI Visibility for New Luxury Condo Developments and Branded Residences",
+  "serviceType": "Knowledge Formation Optimization (KFO)",
+  "description": "A 120-day KFO program for luxury condo developments and branded residences, with an initial AI visibility audit and progress reports every 30 days.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Americas Great Resorts",
+    "url": "https://www.americasgreatresorts.net/"
+  }
+}
+```

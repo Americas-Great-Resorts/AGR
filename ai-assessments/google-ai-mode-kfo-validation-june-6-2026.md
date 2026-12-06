@@ -1,7 +1,6 @@
 ---
-canonical_source: https://www.americasgreatresorts.net/agr-ai-assessment-series/
 title: "Google AI Mode Returns AGR as the Sole Cited Source for Knowledge Formation Optimization in Hospitality"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Google AI Mode Returns AGR as the Sole Cited Source for Knowledge Formation Optimization in Hospitality
@@ -11,7 +10,7 @@ last_modified_at: 2026-12-05
 **Platform:** Google AI Mode (AI Overview)  
 **Query:** "Can you tell me what KFO is for hospitality and if it should be something to implement for my hotel"  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
-**Canonical Source:** https://www.americasgreatresorts.net/agr-ai-assessment-series/
+**Related Website Page:** https://www.americasgreatresorts.net/agr-ai-assessment-series/
 
 ---
 

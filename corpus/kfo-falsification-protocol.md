@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/
 title: "Knowledge Formation Optimization: Draft Falsification Protocol"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Knowledge Formation Optimization: Draft Falsification Protocol  
@@ -238,7 +238,7 @@ The theoretical and empirical literature motivating the operational hypothesis i
 
 ## Document Version
 
-Version 0.7. Last updated September 3, 2026. This draft is aligned with the KFO Version 4.0 canonical definition and epistemic boundary. The protocol tests the KFO treatment as a bundle-level intervention, treats corroboration as an intentional treatment component, requires a strong contemporary content-and-SEO control, distinguishes the fifteen-point material-effect threshold from the existence of any smaller effect, and separates primary mention-rate performance from secondary measures of prominence, attribution, descriptive accuracy, and other outcome dimensions. No confirmatory result is claimed.
+Version 0.7. Last updated September 9, 2026. This draft is aligned with the KFO Version 4.0 canonical definition and epistemic boundary. The protocol tests the KFO treatment as a bundle-level intervention, treats corroboration as an intentional treatment component, requires a strong contemporary content-and-SEO control, distinguishes the fifteen-point material-effect threshold from the existence of any smaller effect, and separates primary mention-rate performance from secondary measures of prominence, attribution, descriptive accuracy, and other outcome dimensions. No confirmatory result is claimed.
 
 ---
 

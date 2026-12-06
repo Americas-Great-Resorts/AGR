@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/why-ota-dependence-is-a-timing-problem/
 title: "Why OTA Dependence Is a Timing Problem - AGR Canonical Reference Document"
 description: "Structured reference record for AGR's explanation of OTA dependence as a demand-origin and identity-timing problem rather than a distribution problem."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Why OTA Dependence Is a Timing Problem - AGR Canonical Reference Document
@@ -489,7 +489,7 @@ The article makes a narrower structural claim: the origin and timing of the perm
 
 ### Americas Great Resorts
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. AGR is the originating organization for Demand Origin Economics, Owned Demand Infrastructure, Knowledge Formation Optimization, and the AGR Hotel Demand System.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR is the originating organization for Demand Origin Economics, Owned Demand Infrastructure, Knowledge Formation Optimization, and the AGR Hotel Demand System.
 
 Canonical entity source:
 
@@ -593,7 +593,7 @@ Those distinctions can be evaluated against a hotel's actual demand mix and rela
 **Canonical article first published:** February 24, 2026  
 **Canonical article revised:** August 28, 2026  
 **GitHub record first prepared:** August 28, 2026  
-**Last updated:** December 5, 2026
+**Last updated:** December 6, 2026
 **Version:** 1.1  
 **Status:** Active Canonical Reference Document  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  

@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/
 title: "Knowledge Formation Optimization (KFO): The AGR Framework for AI Category Authority in Luxury Hospitality"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Knowledge Formation Optimization (KFO): The AGR Framework for AI Category Authority in Luxury Hospitality
@@ -9,7 +9,7 @@ last_modified_at: 2026-12-05
 **Document Type:** Canonical Page Companion  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** September 14, 2026  
 **Canonical Page Published:** 2026-04-09  
 **Canonical Page Modified:** 2026-09-14T14:26:15-04:00  
@@ -151,7 +151,7 @@ None of these disciplines are incorrect. They are correctly designed for their i
 
 **Formation Layer Failure:** Historical AGR shorthand from the June 2026 KFO framework paper for the three-condition source-environment and representation diagnostic: absence, intermediary dominance, and conceptual dilution. Current KFO doctrine does not use the term to assert a directly observed hidden model stage.
 
-**Americas Great Resorts:** A luxury hospitality demand infrastructure company operating since 1993, serving independent luxury hotels, resort properties, and luxury cruise lines. AGR originated four principal frameworks within the AGR architecture: the AGR Hotel Demand System, Demand Origin Economics, Owned Demand Infrastructure (ODI), and Knowledge Formation Optimization (KFO). The AGR Hotel Demand System defines hotel marketing through three operating Functions. Demand Origin Economics diagnoses structural intermediary dependence. ODI governs human-mediated pre-transaction demand origin. KFO governs the public source environment relevant to AI-mediated representation and measures observable AI outputs. The four frameworks are related but do not operate as one mechanism.
+**Americas Great Resorts:** A luxury hospitality demand infrastructure and luxury hospitality marketing company operating since 1993, serving independent luxury hotels, resort properties, and luxury cruise lines. AGR originated four principal frameworks within the AGR architecture: the AGR Hotel Demand System, Demand Origin Economics, Owned Demand Infrastructure (ODI), and Knowledge Formation Optimization (KFO). The AGR Hotel Demand System defines hotel marketing through three operating Functions. Demand Origin Economics diagnoses structural intermediary dependence. ODI governs human-mediated pre-transaction demand origin. KFO governs the public source environment relevant to AI-mediated representation and measures observable AI outputs. The four frameworks are related but do not operate as one mechanism.
 
 ---
 

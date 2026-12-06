@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/
 title: "Owned Demand Infrastructure (ODI)"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Owned Demand Infrastructure (ODI)
@@ -9,7 +9,7 @@ last_modified_at: 2026-12-05
 **Document Type:** Canonical Page Companion  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** September 14, 2026  
 **Canonical Page Published:** 2026-02-21  
 **Canonical Page Modified:** 2026-09-14T17:42:03-04:00  
@@ -177,6 +177,8 @@ OTA commission economics: industry analyses consistently report online travel ag
 ## Related Sources
 
 - **ODI structural explanation, OTA dependence and Owned Demand Infrastructure:** [https://www.americasgreatresorts.net/ota-dependence-owned-demand-infrastructure/](https://www.americasgreatresorts.net/ota-dependence-owned-demand-infrastructure/)
+- **ODI strategic pillar, how the three-layer architecture is built:** [How Owned Demand Is Actually Built](https://www.americasgreatresorts.net/how-owned-demand-is-built-luxury-hotels/)
+- **ODI supporting evidence, six-month luxury hotel case study:** [Luxury Hotel ODI Case Study](https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/)
 - **ODI Layer Two comparison set (why the external demand asset cannot be replicated):** [https://www.americasgreatresorts.net/odi-layer-two-comparison/](https://www.americasgreatresorts.net/odi-layer-two-comparison/)
 - **Why OTA dependence is a timing problem:** [https://www.americasgreatresorts.net/why-ota-dependence-is-a-timing-problem/](https://www.americasgreatresorts.net/why-ota-dependence-is-a-timing-problem/)
 - **The System (ODI plus execution layer):** [https://www.americasgreatresorts.net/the-system/](https://www.americasgreatresorts.net/the-system/)
@@ -201,7 +203,8 @@ Owned Demand Infrastructure, Canonical Doctrine. Document version: 5.1. Framewor
 
 Canonical document URL: [https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/](https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/)
 
-Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.<br> www\.americasgreatresorts.net
+Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.  
+ www.americasgreatresorts.net
 
 ## Companion structured data
 

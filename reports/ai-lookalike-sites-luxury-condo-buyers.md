@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-lookalike-sites-luxury-condo-buyers/
 title: "Luxury Condo Developers Could Be Paying Millions in Commissions They Never Had to Pay"
 description: "AI answer engines cite lookalike sites for branded residences. On a $3 million condo, one diverted buyer can cost the developer up to $210,000."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Luxury Condo Developers Could Be Paying Millions in Commissions They Never Had to Pay
@@ -11,7 +11,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** October 15, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Fieldwork:** October 13-15, 2026  
 **Source Verified:** October 19, 2026  
 **Version:** 1.0  
@@ -33,6 +33,8 @@ Ask Microsoft Copilot about a $3 million branded residence in Fort Lauderdale. Y
 None of the five is the developer’s official website.
 
 All five sit on domains built from the project’s name. Four of the five citations land on sites whose own footers say, in writing, that they are not the developer’s official website. The fifth borrows the developer’s domain name and bolts “condos” onto it.
+
+The disclosure is buried in fine print at the bottom of the page, mixed with copyright notices and other legal text. A buyer can read about the building and complete an inquiry form without ever noticing that the website belongs to someone else. That form can give the brokerage the opportunity to register the buyer with the developer and earn a commission if the purchase closes under the applicable broker terms.
 
 Another lookalike footer goes further: “This website cannot be relied upon as correctly stating the representation of the developer.” Asked about a branded tower in Brickell, Copilot cited that site first.
 

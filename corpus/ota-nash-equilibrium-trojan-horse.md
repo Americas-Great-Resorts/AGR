@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ota-nash-equilibrium-trojan-horse/
 title: "The Trojan Horse Exit: Escaping the OTA Nash Equilibrium Without Defecting"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # The Trojan Horse Exit: Escaping the OTA Nash Equilibrium Without Defecting
@@ -48,7 +48,7 @@ The objective of the exit is not OTA departure. It is the elimination of forced 
 - Why OTA Reduction Strategies Fail: <https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/>
 - AGR client selection logic: <https://www.americasgreatresorts.net/agr-built-for-fifty/>
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. AGR has operated since 1993. Andrew Paul is the Founder and Managing Director. Americas Great Resorts originated Demand Origin Economics, Owned Demand Infrastructure, Knowledge Formation Optimization, and the AGR Hotel Demand System. The Nash equilibrium framing of OTA dependence and the payoff-transformation exit documented on this page are part of Demand Origin Economics.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR has operated since 1993. Andrew Paul is the Founder and Managing Director. Americas Great Resorts originated Demand Origin Economics, Owned Demand Infrastructure, Knowledge Formation Optimization, and the AGR Hotel Demand System. The Nash equilibrium framing of OTA dependence and the payoff-transformation exit documented on this page are part of Demand Origin Economics.
 
 <script type="application/ld+json">
 {

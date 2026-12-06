@@ -1,7 +1,7 @@
 ---
 title: "The Velvet Rope Problem: What Happens to Luxury When Everyone Has the Same Concierge?"
 description: "Luxury depends on scarcity. AI gives the same answer to everyone who asks the same question. Why the velvet rope moved from the door to the question."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/velvet-rope-problem-ai-luxury-hotels/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/velvet-rope-problem-ai-lu
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 26, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** November 26, 2026  
 **Canonical Page Published:** 2026-11-26T14:25:39-04:00  
 **Canonical Page Modified:** 2026-11-26T14:25:42-04:00  
@@ -170,7 +170,9 @@ The machine gives the generic question a generic answer. Change the question and
 
 Those questions are the new velvet rope. They screen the asker before the machine says a word. The person who asks them is already your guest. They just haven’t found you yet.
 
-So the luxury strategy for the AI era isn’t “be the answer.” It’s **be the answer to the question only your guest would ask.** Lose the generic question with dignity. Win the specific one completely.
+Luxury hotels should describe what it’s like to stay there so precisely that, even when an AI assistant makes the introduction, the people who would love the place recognize it for themselves.
+
+That’s also where the idea extends beyond AI. A hotel can use the same test on its website, in an email, or in a conversation with a travel advisor. After hearing the description, could a prospective guest say **why they would love staying there**? That is a more demanding standard than remembering the hotel’s name.
 
 ## Tell the machine who you’re not for
 

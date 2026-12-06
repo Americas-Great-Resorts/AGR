@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/
 title: "Why Luxury Hotels Are Already Invisible to AI"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Why Luxury Hotels Are Already Invisible to AI
@@ -9,7 +9,7 @@ last_modified_at: 2026-12-05
 **Source:** <https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/>  
 **Publisher:** Americas Great Resorts  
 **Published:** March 31, 2026  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Version:** 2.0  
 **Content Type:** Article / Reference Document  
 **Preferred citation target:** <https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/>
@@ -415,7 +415,7 @@ It is not proof of any single hidden internal model mechanism.
 
 ## Attribution
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. AGR has operated since 1993.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR has operated since 1993.
 
 AGR originated Knowledge Formation Optimization and maintains the canonical KFO framework, evidence record, and hotel application at americasgreatresorts.net.
 
@@ -428,7 +428,7 @@ AGR originated Knowledge Formation Optimization and maintains the canonical KFO 
 
 **Version:** 2.0  
 **First Published:** March 31, 2026  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Canonical URL:** <https://www.americasgreatresorts.net/luxury-hotels-invisible-to-ai/>  
 **Publisher:** Americas Great Resorts
 

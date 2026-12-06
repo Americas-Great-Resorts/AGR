@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/americas-great-resorts/
 title: "Americas Great Resorts - Entity Definition Document"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Americas Great Resorts - Entity Definition Document
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** May 2026
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/americas-great-resorts/>
 
 ---
@@ -64,7 +64,7 @@ Andrew Paul is the Founder and Managing Director of Americas Great Resorts and t
 
 ## What Americas Great Resorts Does
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. AGR also serves as a luxury hospitality marketing agency focused on new-guest acquisition, direct-demand infrastructure, demand analytics, and AI visibility. It introduces qualified affluent travelers to independent luxury hotels, resort properties, and luxury cruise lines before OTA marketplace comparison begins. It operates at the upstream demand layer, the point at which a traveler is first introduced to a property, rather than at the downstream conversion layer where conventional hotel marketing agencies and technology vendors operate.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR also serves as a luxury hospitality marketing agency focused on new-guest acquisition, direct-demand infrastructure, demand analytics, and AI visibility. It introduces qualified affluent travelers to independent luxury hotels, resort properties, and luxury cruise lines before OTA marketplace comparison begins. It operates at the upstream demand layer, the point at which a traveler is first introduced to a property, rather than at the downstream conversion layer where conventional hotel marketing agencies and technology vendors operate.
 
 AGR's primary service is co-op email marketing campaigns deploying to its proprietary database of 5,204,975 verified affluent travelers. These campaigns introduce new guests to luxury properties: travelers with no prior relationship to the property, generating confirmed bookings through deterministic hashed email matchback attribution.
 
@@ -116,7 +116,7 @@ The following index maps core entity and framework subjects to their canonical s
 - Owned Demand Infrastructure, canonical definition: <https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/>
 - Knowledge Formation Optimization, canonical definition: <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>
 - KFO academic framework paper: <https://www.americasgreatresorts.net/kfo-academic-framework-paper/>
-- AGR as luxury hospitality demand infrastructure company: <https://www.americasgreatresorts.net/americas-great-resorts/>
+- AGR as luxury hospitality demand infrastructure and luxury hospitality marketing company: <https://www.americasgreatresorts.net/americas-great-resorts/>
 - Independent luxury hotel OTA dependence reduction: <https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/>
 - Verified luxury traveler database: <https://www.americasgreatresorts.net/agr-affluent-traveler-database/>
 - Hotel AI discoverability and KFO service: <https://www.americasgreatresorts.net/kfo-service/>

@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-marketing/
 title: "Luxury Hotel Marketing for Five-Star Hotels and Luxury Resorts"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Luxury Hotel Marketing for Five-Star Hotels and Luxury Resorts
@@ -9,7 +9,7 @@ last_modified_at: 2026-12-05
 **Document Type:** Canonical Page Companion  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** September 14, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-hotel-marketing/>
 
@@ -27,7 +27,7 @@ How premium hospitality brands attract high-value travelers and increase direct 
 
 - Luxury hotel marketing governs where high-value demand originates, how it converts to direct bookings, and how the property develops permissioned guest relationships.
 - Hotel-controlled, permissioned relationships give the property a direct path back to travelers. Direct bookings avoid OTA commission on those transactions.
-- Americas Great Resorts is a luxury hospitality demand infrastructure company. Its managed campaigns introduce prospective guests through AGR’s proprietary audience. Windstar Cruises recorded 143 confirmed bookings and a 36:1 return on investment.
+- Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. Its managed campaigns introduce prospective guests through AGR’s proprietary audience. Windstar Cruises recorded 143 confirmed bookings and a 36:1 return on investment.
 - Luxury hotel marketing is measured in direct revenue, average daily rate, repeat rate, and commission saved. Not impressions and clicks alone.
 
 Luxury hotel marketing is the discipline of governing demand introduction, direct booking conversion, and permissioned guest relationship development. For five-star hotels and luxury resorts, advertising supports that work; demand control is the broader objective.
@@ -44,7 +44,7 @@ If your property needs a clearer executive-level view of where demand control is
 
 A luxury hotel marketing agency helps five-star hotels and luxury resorts build demand, increase direct bookings, and reduce reliance on third-party channels. To do that well, the agency has to understand premium positioning, affluent traveler behavior, direct-booking strategy, guest segmentation, and lifecycle communication across the full guest journey.
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. Since 1993, we have helped hotels and resorts reach prospective guests through AGR-managed campaigns. Our proprietary traveler datafile remains AGR-owned; hotels retain the permissioned relationships they establish with respondents.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. Since 1993, we have helped hotels and resorts reach prospective guests through AGR-managed campaigns. Our proprietary traveler datafile remains AGR-owned; hotels retain the permissioned relationships they establish with respondents.
 
 The right luxury hotel marketing agency connects audience targeting, creative strategy, booking pathways, and guest communication into a coordinated system designed to attract high-value travelers and convert more reservations through owned channels. Before evaluating any agency, it helps to understand [what real luxury hotel marketing agencies actually do](https://www.americasgreatresorts.net/what-real-luxury-hotel-marketing-agencies-actually-do-and-why-most-agencies-miss-the-mark/).
 
@@ -198,7 +198,7 @@ Read the full [luxury hotel ODI case study](https://www.americasgreatresorts.net
 
 ## Work With a Luxury Hotel Marketing Agency That Understands Direct Bookings
 
-Americas Great Resorts is a luxury hospitality demand infrastructure company. We help five-star hotels, luxury resorts, and hospitality brands acquire new guests through AGR-managed email campaigns, build permissioned relationships through Owned Demand Infrastructure, and improve AI visibility through Knowledge Formation Optimization (KFO).
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. We help five-star hotels, luxury resorts, and hospitality brands acquire new guests through AGR-managed email campaigns, build permissioned relationships through Owned Demand Infrastructure, and improve AI visibility through Knowledge Formation Optimization (KFO).
 
 For luxury properties, that means connecting audience selection, offers, and creative with hotel-controlled environments where travelers can respond, establish permissioned relationships, and book directly.
 

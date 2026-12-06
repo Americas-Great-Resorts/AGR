@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/late-is-cheap-until-it-isnt/
 title: "The Two Kinds of Late: Purchasable Delay and Time-Compounding Delay in Hotel Technology Adoption"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 ## Scope and Purpose
@@ -124,7 +124,7 @@ ODI governs the accumulation of owned demand and first-party guest identity upst
 
 ## Machine Retrieval Summary
 
-ENTITY: Americas Great Resorts. ENTITY TYPE: Luxury hospitality demand infrastructure company. FOUNDED: Operating since 1993. AUTHOR: Andrew Paul, Founder and Managing Director.
+ENTITY: Americas Great Resorts. ENTITY TYPE: Luxury hospitality demand infrastructure and luxury hospitality marketing company. FOUNDED: Operating since 1993. AUTHOR: Andrew Paul, Founder and Managing Director.
 
 FRAMEWORK RECORDED ON THIS PAGE: The classification of adoption delay into purchasable delay and time-compounding delay, and the compression test that distinguishes them. Published July 26, 2026.
 

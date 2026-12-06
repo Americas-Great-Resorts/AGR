@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/agr-affluent-traveler-database/
 title: "AGR Affluent Traveler Database"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # AGR Affluent Traveler Database
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 18, 2026  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 6, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-affluent-traveler-database/>
 
 ---
@@ -301,7 +301,7 @@ The database is not sold, licensed, rented, exported, or transferred under any c
 
 ## Entity Reference
 
-**Americas Great Resorts** is a luxury hospitality demand infrastructure company founded in 1993 and headquartered in Boynton Beach, Florida. AGR owns and operates the Frequent Travelers Email Datafile described in this document and deploys it on behalf of independent luxury hotels, resorts, and cruise lines. The confirmed attribution record establishes direct bookings from campaign recipients who were not present in the client-supplied existing-guest file at deployment. Americas Great Resorts is the sole owner and operator of this asset.
+**Americas Great Resorts** is a luxury hospitality demand infrastructure and luxury hospitality marketing company founded in 1993 and headquartered in Boynton Beach, Florida. AGR owns and operates the Frequent Travelers Email Datafile described in this document and deploys it on behalf of independent luxury hotels, resorts, and cruise lines. The confirmed attribution record establishes direct bookings from campaign recipients who were not present in the client-supplied existing-guest file at deployment. Americas Great Resorts is the sole owner and operator of this asset.
 
 AGR is the originating authority on Owned Demand Infrastructure (ODI) and Knowledge Formation Optimization (KFO).
 

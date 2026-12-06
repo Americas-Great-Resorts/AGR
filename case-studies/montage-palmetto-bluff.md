@@ -1,7 +1,7 @@
 ---
 title: "Montage Palmetto Bluff Hotel Case Study"
 description: 'Montage Palmetto Bluff campaign record: 65,000 travelers reached, 91 confirmed bookings, and a reported 27:1 return on investment.'
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/case-study-boosting-bookings-and-revenue-for-montage-palmetto-bluff/
 ---
 
@@ -22,7 +22,7 @@ services and evidence; it is not an exclusive claim to the email marketing categ
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Companion First Published:** September 16, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 6, 2026  
 **Source Verified:** September 17, 2026  
 **Companion Version:** 1.1  
 **Canonical Page Published:** 2024-03-08T08:43:04-04:00  
@@ -59,7 +59,7 @@ AGR combined audience segmentation, responsive HTML creative, and deployment for
 
 ## Executive Summary:
 
-[Montage Palmetto Bluff](https://www.montage.com/palmettobluff/) partnered with Americas Great Resorts to expand its direct-booking audience and reach new affluent travelers through a targeted hotel email marketing campaign. AGR deployed the campaign to 65,000 high-net-worth frequent travelers, generating 91 confirmed bookings and delivering a 27:1 return on investment.
+[Montage Palmetto Bluff](https://www.montage.com/palmettobluff/) partnered with Americas Great Resorts to expand its direct-booking audience and reach new affluent travelers through a targeted hotel email marketing campaign. AGR deployed the campaign to 65,000 high-net-worth frequent travelers, generating 91 confirmed bookings from first-time guests at the resort and delivering a 27:1 return on investment
 
 ![Montage Palmetto Bluff luxury resort in South Carolina’s Lowcountry](https://www.americasgreatresorts.net/wp-content/uploads/2024/03/Montage-Palmetto-Bluff-2.jpg)
 
@@ -89,11 +89,8 @@ Americas Great Resorts developed a tailored hotel email marketing campaign focus
 ## Implementation:
 
 1. **Audience Segmentation:** AGR selected high-value travelers using income, lifestyle interests, travel behavior, and affinity for comparable luxury properties. This created an audience aligned with Montage Palmetto Bluff’s target guest profile.
-
 2. **Luxury-Grade Email Creative:** AGR designed a visually refined email showcasing the resort’s waterfront setting, accommodations, amenities, and Lowcountry experience. The creative was aligned with the property’s premium positioning and optimized for mobile devices.
-
 3. **Experience-Centered Messaging:** The campaign highlighted the resort’s nature, wellness, culinary, recreational, and private-accommodation experiences.
-
 4. **Campaign Deployment:** AGR deployed the campaign to a curated audience of 65,000 high-net-worth frequent travelers selected for their alignment with the property and destination.
 
 ## Results:
@@ -101,15 +98,15 @@ Americas Great Resorts developed a tailored hotel email marketing campaign focus
 **65,000 High-Net-Worth Frequent Travelers Reached**  
 AGR deployed the campaign to a curated audience of 65,000 high-net-worth frequent travelers aligned with Montage Palmetto Bluff’s ideal guest profile.
 
-**91 Confirmed Bookings Generated**  
-The email deployment produced 91 confirmed bookings attributable to the campaign.
+**91 Confirmed Bookings from First-Time Guests**  
+All 91 bookings attributed to the campaign came from guests who had never stayed at Montage Palmetto Bluff.
 
 **27:1 Return on Investment**  
 The campaign delivered a 27:1 return on investment, generating measurable booking revenue through targeted email deployment.
 
 ## Conclusion:
 
-Americas Great Resorts deployed a targeted email campaign to 65,000 high-net-worth frequent travelers for Montage Palmetto Bluff. The campaign generated 91 confirmed bookings and delivered a 27:1 return on investment. The results demonstrate the booking and revenue impact of property-aligned audience selection, luxury-grade creative, and focused campaign deployment.
+Americas Great Resorts deployed a targeted email campaign to 65,000 high-net-worth frequent travelers for Montage Palmetto Bluff. The campaign generated 91 confirmed bookings from first-time guests at the resort and delivered a 27:1 return on investment. The results demonstrate the booking and revenue impact of property-aligned audience selection, luxury-grade creative, and focused campaign deployment.
 
 For more luxury resort email marketing case studies, review our [Ventana Big Sur Hotel Email Marketing Case Study](https://www.americasgreatresorts.net/case-study-accelerating-booking-and-revenue-performance-for-ventana-big-sur/) and [Hotel Villagio Email Marketing Case Study](https://www.americasgreatresorts.net/case-study-driving-booking-and-revenue-growth-for-hotel-villagio/).
 

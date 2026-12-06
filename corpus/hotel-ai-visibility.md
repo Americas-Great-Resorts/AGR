@@ -1,250 +1,113 @@
 ---
+title: "AI Visibility for Hotels: How to Check Yours and What to Fix"
+last_modified_at: 2026-12-06
 canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility/
-title: "AI Visibility for Hotels: Who AI Recommends, Who It Skips and How to Check Yours"
-last_modified_at: 2026-12-05
 ---
 
-# AI Visibility for Hotels: Who AI Recommends, Who It Skips and How to Check Yours
+# AI Visibility for Hotels: How to Check Yours and What to Fix
 
 **Document Type:** Canonical Page Companion  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
-**Organization:** Americas Great Resorts  
-**Version:** 7.0  
-**Last Updated:** December 5, 2026  
-**Source Verified:** November 7, 2026  
-**Canonical Page Published:** 2026-05-28  
-**Canonical Page Modified:** 2026-11-07T12:48:49-04:00  
-**SEO Title:** AI Visibility for Hotels: Why Yours Is Missing | AGR  
-**Canonical Source:** <https://www.americasgreatresorts.net/hotel-ai-visibility/>
+**Organization:** Americas Great Resorts (americasgreatresorts.net)  
+**Published:** 2026-05-28  
+**Last Updated:** December 6, 2026  
+**Source Verified:** December 6, 2026  
+**Canonical Page Modified:** 2026-11-23T20:59:56-04:00  
+**Canonical Source:** <https://www.americasgreatresorts.net/hotel-ai-visibility/>  
+**Repository Path:** `corpus/hotel-ai-visibility.md`
 
-This companion preserves the current published page's wording, headings, tables and links. WordPress layout code is omitted. The canonical AGR page controls if the two differ. This is another representation of the same AGR publication, not independent corroboration.
+## Companion Status
 
-Version 7.0 of the page replaces Version 6.1 (September 14, 2026). The earlier H1 was "What Is Hotel AI Visibility?" The framework definitions, failure-mode taxonomy and entity definitions carried in Version 6.1 now live on the KFO pages the article links.
-
----
-
-AI visibility for hotels is whether ChatGPT, Gemini, Google AI Mode, Claude, Perplexity, Copilot or any other AI assistant names your hotel when a traveler asks where to stay, describes it correctly and sends the traveler somewhere useful. The answers are concentrated. Across 824 hotel recommendation slots captured from ChatGPT, Google AI Mode and Gemini in six US luxury markets, 152 hotels were named at least once and 23 of them received half of all 824 slots.
-
-That is a short list doing most of the talking. The other 129 named hotels split the remaining half. Hotels never named got nothing. And the standard fix most hotels are being sold, schema markup and an llms.txt file, showed no detectable association with how often a hotel was recommended in AGR’s data.
-
-This page covers what AGR has measured across more than 1,700 AI hotel answers in three separate studies: what AI visibility is, how to check your own hotel, who gets recommended, why hotels go missing and what moves the result.
-
-**Check your hotel now:** run the [real-time AI Visibility Report](https://www.americasgreatresorts.net/ai-visibility-test/) for ChatGPT, Gemini and Google AI Mode, or [request a free AI Visibility Audit](https://www.americasgreatresorts.net/luxury-hotel-ai-visibility-audit/) with findings in five business days.
-
-### Key Findings
-
-- **23 hotels received half of all 824 recommendation slots** across six US luxury markets on ChatGPT, Google AI Mode and Gemini.
-- **Publishers and editorial guides appeared in 74.6% of ChatGPT hotel answers.** Hotel or brand websites appeared in 31.6%.
-- **Forbes ratings and Michelin Keys were the strongest measured correlates** of how often an already-recommended hotel was named.
-- **Neither schema markup nor llms.txt** showed a detectable association with recommendation frequency among 148 already-recommended luxury hotels.
-- **Leaders held, lists churned.** 7 of 10 destinations kept the same leading hotel after five weeks, yet only 16 of 379 question-and-engine groups returned the same hotel set three times on the same day.
-
-| Study | Answers | Engines | Headline finding |
-|---|---|---|---|
-| [AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/), July 29, 2026 | 180 | ChatGPT, Google AI Mode, Gemini | 23 hotels received half of all 824 slots |
-| [Ten-destination study](https://www.americasgreatresorts.net/ai-hotel-recommendations-research/), September 27, 2026 | 1,177 | ChatGPT, Google AI Mode, Gemini, Copilot | 16 of 379 groups repeated the same hotel set three times |
-| [Five-week follow-up](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/), November 2, 2026 | 400 | ChatGPT, Google AI Mode, Gemini, Copilot | 7 of 10 destinations kept their leading hotel |
-
-*Three answer collections. The July Index used its own protocol. November repeated September’s 100 questions with one pass per engine. Counts are not pooled.*
+This is the Markdown companion to the canonical AI Visibility for Hotels page. It reproduces the published page's headings, wording, tables, images and links as currently published, replacing an earlier version of this file that no longer matched the page. The canonical website page controls if the two differ. Website navigation, forms and footer elements are omitted.
 
 ---
 
-## What AI Visibility for Hotels Actually Measures
+## Published Page
 
-Being “visible” in AI is three separate things. A hotel can win one and lose the other two.
+AI visibility for hotels is whether AI assistants recognize your property, recommend it for relevant stays, and give travelers a useful link. Test each outcome separately. An assistant can accurately describe your hotel by name and leave it out when a traveler asks where to stay. It can also recommend your property and display a link to an online travel agency.
 
-1. **Recognition.** Ask about the hotel by name. Does the AI describe it accurately?
-2. **Recommendation.** Ask the question a traveler asks before they know the name: best honeymoon resort in Maui, best boutique hotel in Chicago. Is the hotel in the answer?
-3. **Routing.** When the hotel is named, where does the link go? The hotel’s own website, a publisher’s review, an online travel agency, or the AI platform’s own travel interface?
+## The three components of hotel AI visibility
 
-A hotel can pass the first test and fail the second. In a June 2026 audit, AGR tested a recently opened adults-only luxury resort on six AI platforms. Asked to describe the resort by name, every platform got it right. Asked for the best adults-only resort in its destination, every platform left it out and named the same few long-established competitors. On a major review site’s best-value ranking for that exact category, the resort ranked first, above those competitors. The ranking existed. The platforms named the others anyway.
+| Component | What to check |
+| --- | --- |
+| Recognition | Does the answer identify the right property and get its facts right? |
+| Recommendation | Does the answer suggest your property for a relevant stay? |
+| Routing | Which links appear, and where do they lead? |
 
-Recognition proves the AI knows you exist. Recommendation decides whether a traveler ever hears your name.
+In AGR’s voluntary November 2–19, 2026 email survey of its selected frequent luxury-traveler audience, **1,530 of 2,768 respondents to the booking question (55.3%)** reported booking a hotel they first heard about through AI in the previous 12 months. In a separate optional question that allowed multiple selections, **2,130 of 3,562 survey submissions (59.8%)** selected the hotel’s own website as a place to check an AI-recommended hotel. These are self-reported answers to separate questions. [AGR Luxury Traveler AI Survey](https://www.americasgreatresorts.net/luxury-traveler-ai-survey/)
 
----
+## How to check your hotel’s AI visibility
 
-## How to Check Your Hotel’s AI Visibility in Ten Minutes
+Start with ChatGPT, Gemini, and Google AI Mode. Extend the check to Claude, Perplexity, or Microsoft Copilot if those surfaces are relevant to your guests. Record the search mode, search origin, hotel destination, language, and date. Use a fresh conversation for each run and keep account settings consistent. If you can turn off memory or personalization for the test, record that setting and use it on the retest.
 
-You can run a first check yourself. Use a logged-out or private browser window so past chats don’t shape the answer.
+1. **Recognition.** Ask “What should I know before staying at [hotel name]?” Check the facts a guest might act on, such as location, room types, opening status, restaurants, and pet policy.
+2. **Recommendation.** Ask “Which luxury hotels would you recommend in [destination]?” Then ask about a specific stay your property serves, such as “Where should I stay for a honeymoon in [destination]?” Leave your hotel name out. Record whether it was mentioned, whether the answer explicitly recommends it, and which other hotels it recommends.
+3. **Routing.** Open the link associated with your hotel and record where it lands. Record official-site citations separately from the link attached to the property. In Google AI Mode, check any visible link on the hotel card and any separate website button. Record each destination. If you see a website address with no link, record that too.
 
-1. **Test recognition.** Ask ChatGPT, Gemini and Google AI Mode to describe your hotel by name. Note anything wrong: amenities, room count, restaurants, status.
-2. **Test recommendation.** Ask three questions a first-time guest would ask: the best luxury hotel in your destination, the best hotel for your strongest occasion (honeymoon, family, wellness), and the best hotel in your neighborhood. Note whether you appear and who appears instead.
-3. **Ask each question twice.** Answers vary even on the same day. One answer is a sample, not a verdict.
-4. **Check the links.** When you are named, where does the link go: your site, a publisher, an online travel agency or a Google travel page?
-5. **Click your own link.** If the AI links your website, read that page as a guest would. Is it current?
+Save the exact prompt and answer or screenshot. Repeat your most important prompts in fresh conversations. In AGR’s November 11 study, at least one hotel was added or dropped across three same-day runs in **292 of 299** complete question-and-engine groups. That makes one answer a snapshot. Report findings as counts, such as two recommendations in three runs, alongside the settings used. [AGR AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/)
 
-If you are recognized but not recommended, look at the sources the AI shows next to the hotels it named instead. If you are recommended but described wrong, compare the wrong description with the sources the AI displays. Either way, the answer is rarely on your homepage alone.
+**Example tracking record.** This fictional entry shows how to log one capture.
 
-For the full version across three engines, with competitor counts, link destinations, factual checks and a technical website review, run the [real-time AI Visibility Report](https://www.americasgreatresorts.net/ai-visibility-test/).
+| Test record | Mentioned / recommended | Accuracy | Official-site citation / property link |
+| --- | --- | --- | --- |
+| Example Hotel. “Which boutique hotels in Miami have family suites?” November 23, 2026. Google AI Mode, English, U.S. search origin, Miami destination, signed out, run 1 of 3. | Yes / Yes | Incorrect. The answer lists two-bedroom suites. The official room page lists one-bedroom suites only. | No official-site citation shown. The visible card link opened a Google property page. |
 
----
+For a baseline across ChatGPT, Gemini, and Google AI Mode, run the [AGR real-time AI Visibility Report](https://www.americasgreatresorts.net/ai-visibility-test/).
 
-## Which Hotels AI Recommends Most Often
+## What to fix based on your results
 
-**A few hotels take most of the answers.** In AGR’s [Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/), captured July 29, 2026 across 180 answers, five properties held half of all recommendations in the average market. In Chicago, Maui and Napa Valley, four did.
+| What you see | What to do first |
+| --- | --- |
+| **The hotel is missing from relevant recommendations.** | Compare the hotels that recur for the same prompt. Review the sources shown for those properties and check what they document about the stay. If the question is about family suites, start with whether your official room pages and corroborating listings clearly show suite layout, occupancy, and connecting-room availability. |
+| **The hotel appears with wrong or outdated facts.** | Find where the error appears in the public record. Correct the official page or listing you control and request corrections where the same error appears elsewhere. Retest the same prompt. See the [Hotel AI Visibility Guide](https://www.americasgreatresorts.net/hotel-ai-visibility-guide/) for help tracing conflicting records. |
+| **The hotel appears, but the displayed links lead elsewhere or there is no property link.** | Check whether a current official page answers the traveler’s question, such as a spa page, a pet policy, or a page for family suites. Track the hotel’s recommendation, official-site citations, and the destination of the property link separately on the next run. |
 
-**The same hotels keep showing up.** In the [ten-destination study](https://www.americasgreatresorts.net/ai-hotel-recommendations-research/) on September 27, 2026, AGR asked 100 travel questions three times each on ChatGPT, Google AI Mode, Gemini and Copilot, producing 1,177 assessed answers. The Peninsula Chicago appeared in 96 of 118 Chicago answers. Halekulani appeared in 91 of 118 Honolulu answers and led on all four engines.
+Displayed citations show which sources the answer presents. They don’t establish why the assistant recommended one hotel over another. In AGR’s link analysis of answers captured on September 27, 2026, paragraph-linked citations included publishers or editorial guides in **217 of 291 assessed ChatGPT answers (74.6%)** and hotel or brand sites in **92 of 291 (31.6%)**. Both categories could appear in the same answer. [AI Hotel Recommendations: Who Gets the Link?](https://www.americasgreatresorts.net/ai-hotel-recommendation-links/)
 
-**The leaders mostly held five weeks later.** On November 2, AGR asked the same 100 questions again. In the [five-week follow-up](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/), 7 of 10 destinations kept the same leading hotel.
+## What AGR’s hotel AI visibility research found
 
-**The engine matters.** In 9 of 10 destinations, the four engines did not share the same leading hotel. Winning in ChatGPT does not mean winning in Gemini.
+### A small group of hotels received half the recommendations
 
-**The question matters.** In Orlando, the most-featured hotels for family vacations, boutique stays and Walt Disney World trips were different hotels. A hotel can lead for one traveler need and be absent for the next.
+In AGR’s July 29, 2026 capture, **23 hotels received half of 824 recommendation slots** across 180 answers in six U.S. luxury markets. In a separate analysis of 148 already-recommended luxury hotels, a model using Forbes Travel Guide rating, Michelin Key count, and market accounted for 54.7% of the variation in log recommendation slot counts. The model measured recommendation frequency among hotels that already appeared. It could not establish why a hotel was selected in the first place. [AGR Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/) · [Luxury Hotel AI Recommendation Study](https://www.americasgreatresorts.net/luxury-hotel-ai-recommendation-study/)
 
-Leading hotels often kept their visibility. Complete recommendation lists changed constantly, even between answers collected the same day.
+### Many answers named hotels without linking to an official hotel site
 
----
+In AGR’s November 11, 2026 study, ChatGPT, Google AI Mode, and Gemini produced 900 answers. Of the 899 answers that named a hotel, **536 (59.6%) had no hotel or hotel-brand website link anywhere in the answer**. Counting formal citations alone, **705 of 899 (78.4%) had no hotel or hotel-brand website citation**. AGR counted at the answer level. An answer with an official-site link could still omit official links for other hotels it named. The study did not measure clicks or bookings. [AGR AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/)
 
-## Why Hotels Go Missing from AI Answers
+In the saved Google AI Mode data, **1,303 of 1,309 hotel cards** had a hotel website in the website field. In the separate link field, 794 pointed to Google and 515 were blank. None pointed to a hotel website. Hotel-site links also appeared in answer text. The study did not verify how each saved link rendered on screen. Record the destinations you can open in your own test. [AGR AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/)
 
-### Third-party publishers dominate the sources AI shows
+### AI recommended a demolished hotel in 23 answers
 
-When AI systems show their sources for a hotel recommendation, most of those sources are not hotel websites. In the ten-destination study, publishers and editorial guides appeared in 74.6% of ChatGPT answers. Hotel or brand websites appeared in 31.6%. An answer could include both. In the July Index, the same few list pages recurred market after market: Michelin Guide lists in ChatGPT’s Los Angeles answers, Tripadvisor lists in its Chicago answers, one lifestyle-publisher listicle across Gemini’s New York, Los Angeles and Miami answers.
+Mandarin Oriental, Miami was demolished on April 12, 2026. It was still recommended in **23 answers** in AGR’s November 17 Miami study. In the Spanish-language Brickell test from the U.S., ChatGPT reported the closure on the first run and recommended the hotel on the next two. Save and verify each answer, even when another run got the facts right. [AI Hotel Recommendations by Language](https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/)
 
-A displayed source does not prove what caused a recommendation. It does show where the answer points. When the sources shown for your category are lists built around other hotels, a technically perfect website does not guarantee a place in the answer.
+### What AGR measured about schema and `llms.txt`
 
-### Credentials carry weight a website cannot fake
+AGR found no statistically detectable association between the presence of lodging schema or `llms.txt` and recommendation frequency among the 148 luxury hotels in its already-recommended sample. AGR captured the recommendations on July 29, 2026 and checked the websites on September 6. The later crawl provides a snapshot of website configuration. The study did not test effects on initial inclusion, crawl access, or factual accuracy. [AGR study of schema, llms.txt, and crawler access](https://www.americasgreatresorts.net/ai-recommended-luxury-hotel-schema-llms-txt/)
 
-AGR’s [recommendation study](https://www.americasgreatresorts.net/luxury-hotel-ai-recommendation-study/) examined 148 luxury hotels already named at least once in the Index, accounting for 816 of its 824 slots. A model containing Forbes Travel Guide rating, Michelin Key count and market accounted for 54.7% of the variation in log recommendation slot count. Adding editorial coverage raised that to 59.4%. Tripadvisor review volume, Wikipedia presence and AAA Five Diamond status added no detectable independent signal once those credentials were in the model.
+## When to request a hotel AI visibility audit
 
-Separately, in three ChatGPT sessions on September 8, Forbes and Michelin pages made up 80 to 100% of the visible retrieval record.
+Run the self-check first. If the same omission, factual error, or link-routing problem keeps appearing, an audit can document the affected queries, the properties named, and the visible sources. Independent luxury hotels can [request a free AGR AI Visibility Audit](https://www.americasgreatresorts.net/luxury-hotel-ai-visibility-audit/).
 
-Credentials are strongly associated with recommendation frequency. They are neither required nor enough. Fairmont Kea Lani in Maui had no Forbes rating and no Michelin Key and received 14 slots. Crosby Street Hotel in New York held three Michelin Keys, a Forbes Four-Star rating and 48 measured editorial pages and received none.
+AGR’s [Knowledge Formation Optimization service for hotels](https://www.americasgreatresorts.net/kfo-service/) checks, corrects, and corroborates the public information about a property, then retests what the engines show.
 
-### Wrong facts travel as easily as right ones
-
-AI answers can carry outdated, wrong or unsupported hotel facts.
-
-- **A demolished hotel kept getting recommended.** On July 29, 2026, ChatGPT and Google AI Mode recommended Mandarin Oriental, Miami five times. It closed on May 31, 2025. The building was demolished on April 12, 2026, 108 days before the capture.
-- **A competitor got credit for your award.** In one audit, two AI platforms told travelers a competitor held the only Forbes Five-Star restaurant in the state. The audited hotel’s restaurant held the same rating, awarded the same cycle. The sources shown with those answers were the competitor’s own dining pages and culinary roundups.
-- **The citation did not support the claim.** In AGR’s [review of 80 Perplexity hotel answers](https://www.americasgreatresorts.net/perplexity-hotel-citations-study/), 272 claim-and-citation pairs attached a fact to a page that did not establish it.
-
-Guest scores did not settle it either. One audited property held a 9.8 guest score, the top in its state on a major platform. On the broad luxury question, the AI showed editorial roundups that left it out, and the property was absent on every platform.
-
----
-
-## Does Schema or llms.txt Get Your Hotel Recommended?
-
-AGR found no statistically detectable association between recommendation frequency and either lodging-type schema markup (p = 0.23) or an llms.txt file (p = 0.40) among 148 luxury hotels already recommended by AI.
-
-That matters because adding structured data, publishing llms.txt and opening your site to AI crawlers is the advice on almost every other page about AI visibility for hotels. It is reasonable hygiene. AGR tested whether it predicts recommendations. AGR crawled the websites of those 148 hotels on September 6, 2026, using recommendations captured in the July 29 Index:
-
-| Technical signal | Hotels with it | Association with recommendation frequency |
-|---|---|---|
-| Lodging-type schema markup | 109 of 148 (73.6%) | None detected (+0.7 slots, p = 0.23) |
-| llms.txt file | 39 of 148 (26.4%) | None detected (-0.5 slots, p = 0.40) |
-| Blocked any AI crawler in robots.txt | 2 of 148 (1.4%) | Too few to test |
-
-Hotels with llms.txt were recommended slightly less often than hotels without one. Neither difference was statistically detectable. The full analysis is in [Do AI-Recommended Luxury Hotels Use Schema and llms.txt?](https://www.americasgreatresorts.net/ai-recommended-luxury-hotel-schema-llms-txt/)
-
-The study measured hotels already in the recommendation set. It did not test whether schema helps a hotel get into the set in the first place, and it does not make these signals useless for crawling or factual accuracy. Keep them. Fix them if they are broken. Just don’t expect them to do the work of the third-party record.
-
----
-
-## Where AI Hotel Recommendations Actually Link
-
-Getting named is half the win. The other half is where the traveler goes next. In the ten-destination study:
-
-- **Gemini** linked to Google Travel in 91.2% of answers. The card carried the hotel’s name. The link stayed on Google.
-- **Google AI Mode** used Google viewer links in 81.0% of answers. Inline links tied to hotel or brand websites appeared in at least 10.7%.
-- **ChatGPT** cited publishers far more often than hotel websites, 74.6% against 31.6%.
-
-These figures describe where the links pointed, not clicks or bookings. The commercial consequence is laid out in [You Won the AI Recommendation. Expedia Won the Click.](https://www.americasgreatresorts.net/ai-hotel-link-trap/)
-
-And when the AI does send a guest to your own website, the guest lands on the pages the AI linked. If those pages list a closed restaurant or a pet policy that contradicts itself, the AI just walked a traveler into it. AGR documented exactly that at named properties in [AI Parted the Red Sea for Your Hotel. Then Your Website Drowned the Guest.](https://www.americasgreatresorts.net/ai-referral-hotel-website-defects/)
-
----
-
-## How to Improve AI Visibility for Hotels
-
-The research points to the public record around the hotel, not the hotel website alone. In practice:
-
-1. **Find and fix the sources.** Identify the sources AI shows for the questions where competitors win and how they describe those competitors. Correct what is wrong in the records the hotel controls and request corrections in the ones it doesn’t.
-2. **Make real distinctions clear and consistent** across the hotel’s website, collection listings, destination resources and editorial coverage. Credentials must be earned under the publishers’ rules. Clear facts make earned credentials count.
-3. **Keep the hotel’s own pages current,** because when AI does link the website, those pages carry the AI’s endorsement to the guest.
-4. **Re-ask the same questions** across the same engines and track inclusion, accuracy and links over time. Lists vary from one answer to the next, so one check proves nothing either way.
-
-SEO, structured data, PR and listing management all contribute. None of them alone covers the third-party record. AGR calls this discipline [Knowledge Formation Optimization (KFO)](https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/): correcting and strengthening the public record AI systems draw from, then measuring whether the answers change. The [KFO Service](https://www.americasgreatresorts.net/kfo-service/) page explains how AGR runs that work for hotels and resorts.
-
----
-
-## Frequently Asked Questions
-
-### What is AI visibility for hotels?
-
-AI visibility for hotels is whether AI assistants name a hotel when travelers ask for recommendations, describe it accurately and link to a useful destination. It has three parts: recognition by name, inclusion in recommendations and where the links lead.
+## Frequently asked questions
 
 ### Why isn’t my hotel showing up in ChatGPT?
 
-Test it by name first. If ChatGPT describes your hotel correctly but leaves it out of recommendations, examine the third-party sources it shows for the hotels it named instead. In AGR’s research, publishers and editorial guides appeared in 74.6% of ChatGPT hotel answers and hotel websites in 31.6%.
+Ask ChatGPT about your hotel by name, then ask a destination or trip-specific question without naming it. If ChatGPT describes the property accurately in the first answer and consistently leaves it out of the second, review what the recurring competitors and the sources shown say about the specific stay. If the description itself is wrong, start by checking the official pages and third-party records where that fact appears.
 
-### Does schema markup or llms.txt get a hotel recommended by AI?
+### Can my hotel rank on Google and still be missing from AI recommendations?
 
-Not detectably, in AGR’s data. Among 148 luxury hotels already recommended by AI, neither lodging schema nor llms.txt was associated with how often the hotel was recommended. The study did not test whether either affects initial inclusion, crawling or factual accuracy. Neither substitutes for the third-party record.
+Yes. Google organic rank is the position of a URL in a search result. An AI recommendation is an observed endorsement of a property in an answer. Track the outcomes separately. Within an AI answer, record whether the hotel is mentioned, recommended, linked, or represented by an official-site citation.
 
-### Do AI tools recommend the same hotels every time?
+### Why do my AI results change across languages or markets?
 
-The leaders mostly hold: 7 of 10 destinations kept the same leading hotel over five weeks. The rest of the list changes constantly. Only 16 of 379 question-and-engine groups returned the same hotel set three times on the same day.
+In AGR’s Miami tests, lists differed between language-and-market settings and between runs within the same setting. To compare results, repeat the prompt under the same conditions before changing the language or market. Keep the capture settings with each answer. [AI Hotel Recommendations by Language](https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/)
 
-### How do I check my hotel’s AI visibility?
+### How do I tell whether my hotel’s AI visibility improved?
 
-Ask ChatGPT, Gemini and Google AI Mode to describe your hotel, then ask the questions a first-time guest asks, twice each, and note who appears and where the links go. AGR’s [real-time AI Visibility Report](https://www.americasgreatresorts.net/ai-visibility-test/) runs that check across all three engines.
+Repeat the same prompts on the same surfaces under comparable conditions. Count recommendations and official-site citations, verify any property facts that were wrong before, and compare the actual property-link destinations. If you also track visits or bookings, report those separately using your site and booking data.
 
-### Is AI visibility the same as hotel SEO?
+### Can anyone guarantee that AI will recommend a hotel?
 
-No. A hotel can rank on page one of Google and be absent from AI recommendations. SEO helps a hotel’s own pages get found and cited. AI recommendations lean heavily on third-party lists, guides and credentials that a hotel’s SEO does not control.
-
-### Can anyone guarantee a hotel will be recommended by AI?
-
-No. AI platforms and independent publishers make their own decisions. What can be done is to correct and strengthen the public record behind the answers and measure whether inclusion, accuracy and links improve.
-
----
-
-## Sources
-
-- Americas Great Resorts, [The AGR Luxury Hotel AI Visibility Index 2026](https://www.americasgreatresorts.net/ai-visibility-index/). 180 answers, 824 recommendation slots, six US luxury markets, ChatGPT, Google AI Mode and Gemini, captured July 29, 2026. Single-day observational benchmark.
-- Americas Great Resorts, [The Luxury Hotel AI Recommendation Study](https://www.americasgreatresorts.net/luxury-hotel-ai-recommendation-study/), September 8, 2026. 148 already-recommended luxury hotels and 816 slots; a separate 67-hotel credentialed control group identifies credentialed hotels never recommended. Associations, not causes; does not test initial inclusion.
-- Americas Great Resorts, [Do AI-Recommended Luxury Hotels Use Schema and llms.txt, and Do They Block AI Crawlers?](https://www.americasgreatresorts.net/ai-recommended-luxury-hotel-schema-llms-txt/), September 26, 2026. Same 148-hotel population; websites crawled September 6, 2026.
-- Americas Great Resorts, [Which Hotels Do AI Engines Recommend? A Study of 10 Destinations](https://www.americasgreatresorts.net/ai-hotel-recommendations-research/), September 27, 2026. 1,177 assessed answers, 100 questions, ChatGPT, Google AI Mode, Gemini and Copilot.
-- Americas Great Resorts, [AI Hotel Recommendations: Who Gets the Link?](https://www.americasgreatresorts.net/ai-hotel-recommendation-links/), September 28, 2026. Link and source destinations in the same 1,177 answers; not clicks or bookings.
-- Americas Great Resorts, [Does AI Recommend the Same Hotels Five Weeks Later?](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/), November 2, 2026. 400 answers to the same 100 questions.
-- Americas Great Resorts, [Perplexity Hotel Recommendations: Do the Sources Support the Facts?](https://www.americasgreatresorts.net/perplexity-hotel-citations-study/) 80 Perplexity answers across six destinations.
-- AI Visibility Audits conducted by Americas Great Resorts in June 2026 across ChatGPT, Gemini, Perplexity, Grok, Copilot and Google AI Overview. Dated, single-run captures held by AGR; properties unnamed at client request.
-
-## Related AGR Research
-
-- [The AI Consideration Set Problem](https://www.americasgreatresorts.net/ai-consideration-set-luxury-hotels/)
-- [How Claude Finds and Describes Hotels: What 80 Answers Revealed](https://www.americasgreatresorts.net/how-claude-finds-describes-hotels/)
-- [AI Visibility Report vs. AI Visibility Audit](https://www.americasgreatresorts.net/ai-visibility-report-vs-audit/)
-- [AI Discoverability for Luxury Hotels](https://www.americasgreatresorts.net/ai-discoverability-luxury-hotels/)
-- [KFO Academic Framework Paper](https://www.americasgreatresorts.net/kfo-academic-framework-paper/)
-
----
-
-**Document Version and Publication Record**
-
-Version 7.0. First published May 28, 2026. Last updated November 7, 2026. Version 7.0 rebuilds the page around the question of AI visibility for hotels: an answer-first opening with key findings, a self-check, the September 27 ten-destination study, the November 2 five-week follow-up, the link-destination and schema and llms.txt analyses, and a question-format FAQ. Framework definitions and the failure-mode taxonomy now live on the KFO pages linked above.
-
----
-
-## Companion structured data
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": "https://americas-great-resorts.github.io/AGR/corpus/hotel-ai-visibility.html#companion",
-  "name": "AI Visibility for Hotels: Who AI Recommends, Who It Skips and How to Check Yours",
-  "url": "https://americas-great-resorts.github.io/AGR/corpus/hotel-ai-visibility.html",
-  "dateModified": "2026-11-07",
-  "version": "7.0",
-  "inLanguage": "en",
-  "isBasedOn": "https://www.americasgreatresorts.net/hotel-ai-visibility/",
-  "author": {
-    "@id": "https://www.americasgreatresorts.net/#andrewpaul"
-  },
-  "publisher": {
-    "@id": "https://www.americasgreatresorts.net/#organization"
-  }
-}
-</script>
+No. AI surfaces generate different answers across prompts and repeat runs. A hotel can improve the quality and consistency of its public information, then measure whether its inclusion, accuracy, or links improve.
