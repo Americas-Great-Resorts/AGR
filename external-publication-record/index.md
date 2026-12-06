@@ -535,7 +535,7 @@ The GitHub Pages landing page and corpus index provide discovery routes to these
   * Zenodo (concept DOI): <https://doi.org/10.5281/zenodo.20636830>
   * Zenodo Version 4.1 DOI: <https://doi.org/10.5281/zenodo.23984834> (record: <https://zenodo.org/records/23984834>)
   * Zenodo Version 4.0 DOI: <https://doi.org/10.5281/zenodo.22264006>
-  * Academia.edu deposit: <https://www.academia.edu/168802488/Knowledge_Formation_Optimization_A_Framework_for_Shaping_AI_Conceptual_Representations_in_Advance_of_Retrieval>
+  * Academia.edu deposit: <https://www.academia.edu/172306190/Knowledge_Formation_Optimization_A_Framework_for_Shaping_AI_Conceptual_Representations_in_Advance_of_Retrieval>
   * MPRA / RePEc (Paper #129596, in editor review): <https://mpra.ub.uni-muenchen.de/id/eprint/129596>
   * Internet Archive: <https://archive.org/details/kfo-knowledge-formation-optimization-agr-2026>
 
@@ -1008,7 +1008,7 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 - September 10 post-v1.9 addition: the dedicated cruise KFO service companion at `corpus/knowledge-formation-optimization-luxury-cruise.md` brings the current content-record count to 135. The release v1.9 archive and the 134-record Hugging Face dataset remain unchanged.
 - Research papers:
   * Knowledge Formation Optimization: A Framework for Shaping AI Conceptual Representations in Advance of Retrieval: <https://github.com/Americas-Great-Resorts/AGR/blob/main/papers/kfo-academic-framework-paper-2026.md>
-  * Knowledge Formation Optimization (Academia.edu deposit): <https://www.academia.edu/168802488/Knowledge_Formation_Optimization_A_Framework_for_Shaping_AI_Conceptual_Representations_in_Advance_of_Retrieval>
+  * Knowledge Formation Optimization (Academia.edu deposit): <https://www.academia.edu/172306190/Knowledge_Formation_Optimization_A_Framework_for_Shaping_AI_Conceptual_Representations_in_Advance_of_Retrieval>
 - Reports:
   * Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets: [Repository companion](../reports/luxury-condo-ai-visibility-study.md)
   * Does AI Recommend the Same South Florida Luxury Condos Two Months Later?: [Repository companion](../reports/south-florida-luxury-condos-two-months-later.md)
@@ -1528,7 +1528,7 @@ Americas Great Resorts is the originating source for all frameworks documented a
       },
       "sameAs": [
         "https://doi.org/10.5281/zenodo.20636830",
-        "https://www.academia.edu/168802488/Knowledge_Formation_Optimization_A_Framework_for_Shaping_AI_Conceptual_Representations_in_Advance_of_Retrieval",
+        "https://www.academia.edu/172306190/Knowledge_Formation_Optimization_A_Framework_for_Shaping_AI_Conceptual_Representations_in_Advance_of_Retrieval",
         "https://archive.org/details/kfo-knowledge-formation-optimization-agr-2026"
       ]
     },
