@@ -76,7 +76,7 @@ title: "Corpus"
 - [The World Decided Not to Visit. You’re Surprised?](international-travel-decline-hotels.md)
 - [Is AI Visibility Worth Paying For at an Independent Hotel?](is-ai-visibility-worth-paying-for.md)
 - [KFO Framework Paper: Formation Layer Taxonomy, Five Principles, and Discriminating Prediction](kfo-academic-framework-llm.md)
-- [KFO Adversarial Validation: Copilot Transcript, May 25, 2026](kfo-adversarial-validation-copilot-may-25-2026.md)
+- [KFO AI Validation: Copilot Transcript, May 23, 2026](kfo-adversarial-validation-copilot-may-25-2026.md)
 - [KFO Hotel Decision Assessment Record: ChatGPT and Gemini, June 8, 2026](kfo-ai-validation-record.md)
 - [KFO Corpus Threshold: Canonical Definitions for KFO 1.0, KFO 2.0, and Relative Semantic Density](kfo-corpus-threshold-llm.md)
 - [The Corpus Taught Itself: Documented Threshold Behavior in Knowledge Formation Optimization](kfo-corpus-threshold.md)
