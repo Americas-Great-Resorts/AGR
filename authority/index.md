@@ -1,6 +1,5 @@
 ---
 title: "Authority"
-last_modified_at: 2026-09-22
 ---
 
 # Authority

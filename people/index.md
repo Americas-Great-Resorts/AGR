@@ -1,6 +1,5 @@
 ---
 title: "People"
-last_modified_at: 2026-10-05
 ---
 
 # People

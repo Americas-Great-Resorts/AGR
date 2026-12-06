@@ -1,6 +1,5 @@
 ---
 title: "Papers"
-last_modified_at: 2026-11-05
 ---
 
 # Papers
