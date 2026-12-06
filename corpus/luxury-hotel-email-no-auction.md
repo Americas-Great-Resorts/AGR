@@ -158,7 +158,7 @@ The Windstar account describes existing-customer suppression and booking matchba
 ## Source and Relationship Record
 
 - Published article: <https://www.americasgreatresorts.net/luxury-hotel-email-no-auction/>
-- KFO service, linked in the published body's AI-answer discussion: <https://www.americasgreatresorts.net/kfo-service/>
+- Knowledge Formation Optimization (KFO) service, linked in the published body's AI-answer discussion: <https://www.americasgreatresorts.net/kfo-service/>
 - Acquisition-versus-retention article, linked in the published body: <https://www.americasgreatresorts.net/luxury-hotel-email-acquisition/>
 - Audience structure and targeting, linked in the published body: <https://www.americasgreatresorts.net/integrated-data-strategy/>
 - Methodology and data provenance, linked in the published body: <https://www.americasgreatresorts.net/methodology-and-data-provenance/>

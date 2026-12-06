@@ -205,7 +205,7 @@ Paul, Andrew. "Does AI Recommend the Same South Florida Luxury Condos Two Months
 - [Does AI Identify Your Luxury Condo Development's Official Sales Team?](luxury-condo-ai-official-sales-channel.md): sales-channel and website mismatch cases.
 - [Luxury Condo Developers Could Be Paying Millions in Commissions They Never Had to Pay](ai-lookalike-sites-luxury-condo-buyers.md): lookalike project-name websites cited in place of the developer.
 - [Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets](luxury-condo-ai-visibility-study.md): separate September 28, 2026 study with a different design.
-- [AI Visibility for New Luxury Condo Developments and Branded Residences](../corpus/ai-visibility-condo-developments-branded-residences.md): AGR's KFO program for developments.
+- [AI Visibility for New Luxury Condo Developments and Branded Residences](../corpus/ai-visibility-condo-developments-branded-residences.md): AGR's Knowledge Formation Optimization (KFO) program for developments.
 - [Luxury Condo Marketing Articles, Guides and Research](../corpus/luxury-condo-ai-visibility-resources.md)
 - [AI Visibility, KFO & Hospitality AI Resource Index](../corpus/ai-visibility-resources.md)
 - [Americas Great Resorts](../corpus/americas-great-resorts.md): publisher and entity record.

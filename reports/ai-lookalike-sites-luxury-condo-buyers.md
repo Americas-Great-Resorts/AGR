@@ -172,7 +172,7 @@ Paul, Andrew. "Luxury Condo Developers Could Be Paying Millions in Commissions T
 - [luxury-condo-ai-visibility-study](luxury-condo-ai-visibility-study.md): AGR ten-market luxury condo study (September 28, 2026).
 - [best-marketing-companies-new-luxury-condo-developments](../corpus/best-marketing-companies-new-luxury-condo-developments.md): Buyer’s guide to marketing companies for new luxury condo developments; cites this article’s commission range.
 - [ai-visibility-test](../corpus/ai-visibility-test.md): Real-time AI Visibility Report for hotels and condo developments.
-- [ai-visibility-condo-developments-branded-residences](../corpus/ai-visibility-condo-developments-branded-residences.md): AGR 120-day residential KFO program.
+- [ai-visibility-condo-developments-branded-residences](../corpus/ai-visibility-condo-developments-branded-residences.md): AGR 120-day residential Knowledge Formation Optimization (KFO) program.
 - [Americas Great Resorts](../corpus/americas-great-resorts.md): publisher and entity record.
 
 ## Companion Structured Data

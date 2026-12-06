@@ -267,7 +267,7 @@ Paul, Andrew. "Hotel Email Marketing Services for Luxury Hotels: New Guest Acqui
 
 ## Entity Context
 
-Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. Andrew Paul is its Founder and Managing Director and the author named in the published article's metadata. The page is AGR's service reference for managed email acquisition; it does not alter the ODI, KFO or Demand Origin definitions.
+Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. Andrew Paul is its Founder and Managing Director and the author named in the published article's metadata. The page is AGR's service reference for managed email acquisition; it does not alter the ODI, Knowledge Formation Optimization (KFO) or Demand Origin definitions.
 
 ## Companion Structured Data
 

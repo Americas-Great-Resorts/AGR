@@ -54,7 +54,7 @@ We published the warning in 1998 because the pattern was visible then.
 
 We are publishing this in 2026 for the same reason.
 
-KFO is the structural response: build the hotel's machine-readable identity before someone else defines it.
+Knowledge Formation Optimization (KFO) is the structural response: build the hotel's machine-readable identity before someone else defines it.
 
 In 2034, the ones who didn't will call it unavoidable, and will be submitting applications to a new AI platform that won't be built until 2032, asking to be considered.
 

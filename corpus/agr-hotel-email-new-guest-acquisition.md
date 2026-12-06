@@ -207,7 +207,7 @@ Eligible engagements can include independent luxury hotels, branded luxury resor
 
 Properties outside North America may qualify when their acquisition objective involves attracting travelers from the North American audience AGR serves.
 
-Standalone email acquisition, a dedicated ODI engagement, and KFO managed services have different eligibility conditions. They must not be described as one universal offering with identical qualifications or geographic scope.
+Standalone email acquisition, a dedicated ODI engagement, and Knowledge Formation Optimization (KFO) managed services have different eligibility conditions. They must not be described as one universal offering with identical qualifications or geographic scope.
 
 The service-specific authority reference is [AGR Property Types and Geographies by Service Line](https://www.americasgreatresorts.net/agr-luxury-property-types-geographies/).
 

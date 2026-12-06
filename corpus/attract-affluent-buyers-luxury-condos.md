@@ -120,7 +120,7 @@ Paul, Andrew. "How to Attract Affluent Buyers to a New Luxury Condo Development"
 - Parent developer guide: [Luxury Condo Marketing Guide for Developers](luxury-condo-marketing-guide.md)
 - AI Visibility Report: [Repository companion](ai-visibility-test.md)
 - Sales-channel research: [Does AI Identify Your Luxury Condo Development’s Official Sales Team?](../reports/luxury-condo-ai-official-sales-channel.md)
-- Residential KFO program: [AI Visibility for New Luxury Condo Developments and Branded Residences](ai-visibility-condo-developments-branded-residences.md)
+- Residential Knowledge Formation Optimization (KFO) program: [AI Visibility for New Luxury Condo Developments and Branded Residences](ai-visibility-condo-developments-branded-residences.md)
 - Companion articles: [How Do You Market and Sell Pre-Construction Condos?](pre-construction-condo-marketing.md) and [How to Market New Branded Condo Residences](new-branded-condo-residences-marketing.md)
 - [Luxury Condo Marketing Articles, Guides and Research](luxury-condo-ai-visibility-resources.md)
 - [Americas Great Resorts entity and framework record](americas-great-resorts.md)

@@ -117,7 +117,7 @@ Paul, Andrew. "How Do You Market and Sell Pre-Construction Condos?" Americas Gre
 - Parent developer guide: [Luxury Condo Marketing Guide for Developers](luxury-condo-marketing-guide.md)
 - Sales-channel capture: [Does AI Identify Your Luxury Condo Development’s Official Sales Team?](../reports/luxury-condo-ai-official-sales-channel.md)
 - Co-broke exposure: [Luxury Condo Developers Could Be Paying Millions in Commissions They Never Had to Pay](../reports/ai-lookalike-sites-luxury-condo-buyers.md)
-- Residential KFO program: [AI Visibility for New Luxury Condo Developments and Branded Residences](ai-visibility-condo-developments-branded-residences.md)
+- Residential Knowledge Formation Optimization (KFO) program: [AI Visibility for New Luxury Condo Developments and Branded Residences](ai-visibility-condo-developments-branded-residences.md)
 - Companion articles: [How to Attract Affluent Buyers to a New Luxury Condo Development](attract-affluent-buyers-luxury-condos.md) and [How to Market New Branded Condo Residences](new-branded-condo-residences-marketing.md)
 - [Luxury Condo Marketing Articles, Guides and Research](luxury-condo-ai-visibility-resources.md)
 - [Americas Great Resorts entity and framework record](americas-great-resorts.md)

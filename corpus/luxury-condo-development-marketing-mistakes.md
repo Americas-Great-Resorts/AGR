@@ -195,7 +195,7 @@ Paul, Andrew. "Why Luxury Condo Developments Attract Attention but Struggle to S
 
 - [luxury-condo-marketing-guide](luxury-condo-marketing-guide.md): Developer guide to positioning, competitive inventory, launch readiness, channels, budgets and measurement.
 - [luxury-condo-marketing](luxury-condo-marketing.md): Commercial overview of AGR luxury condo marketing services.
-- [ai-visibility-condo-developments-branded-residences](ai-visibility-condo-developments-branded-residences.md): AGR 120-day residential KFO program.
+- [ai-visibility-condo-developments-branded-residences](ai-visibility-condo-developments-branded-residences.md): AGR 120-day residential Knowledge Formation Optimization (KFO) program.
 - [luxury-condo-ai-visibility-study](../reports/luxury-condo-ai-visibility-study.md): AGR ten-market luxury condo study (September 28, 2026).
 - [luxury-condo-ai-visibility-resources](luxury-condo-ai-visibility-resources.md): Routing to AGR luxury condo research, guides and service records.
 - [Americas Great Resorts](americas-great-resorts.md): publisher and entity record.

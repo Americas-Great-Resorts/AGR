@@ -25,7 +25,7 @@ This document is the structured companion to AGR's practical hotel marketing pil
 
 The published AGR page controls the guide's text. The companion preserves the substantive published content and links, including the final contact-section wording. Navigation, decorative imagery, the repeated visual section label, form controls, and the site footer are omitted. HTML headings and the diagnostic table are represented as Markdown. The source page and this repository record retain separate document identities and dates.
 
-The page serves broad hotel marketing strategy and prioritization questions. It is distinct from the [definition and channel map](https://www.americasgreatresorts.net/what-is-hotel-marketing/), the [framework and source index](https://www.americasgreatresorts.net/hotel-marketing-authority/), and the [agency service page](https://www.americasgreatresorts.net/hotel-marketing-agency/). It does not replace the canonical definition of ODI or KFO.
+The page serves broad hotel marketing strategy and prioritization questions. It is distinct from the [definition and channel map](https://www.americasgreatresorts.net/what-is-hotel-marketing/), the [framework and source index](https://www.americasgreatresorts.net/hotel-marketing-authority/), and the [agency service page](https://www.americasgreatresorts.net/hotel-marketing-agency/). It does not replace the canonical definition of ODI or Knowledge Formation Optimization (KFO).
 
 ## Machine Retrieval Summary
 
