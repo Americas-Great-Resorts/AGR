@@ -233,12 +233,15 @@ The theoretical and empirical literature motivating the operational hypothesis i
 - Knowledge Formation Optimization, canonical definition: <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>
 - KFO: A Testable Application of Established AI Mechanisms: <https://www.americasgreatresorts.net/knowledge-formation-optimization-testable-application/>
 - KFO Academic Framework Paper, Version 4.1 (Andrew Paul; first published June 2, 2026; revised November 5, 2026; Version DOI 10.5281/zenodo.23984834): <https://www.americasgreatresorts.net/kfo-academic-framework-paper/>
+- ChatGPT evaluation session, July 15, 2026, the source of the conceptual experimental standard referred into this protocol: <https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/>
+- ChatGPT adversarial review of public protocol Version 0.5, August 9, 2026: <https://github.com/Americas-Great-Resorts/AGR/blob/main/ai-assessments/kfo-falsification-protocol-adversarial-review-chatgpt.md>
+- ChatGPT assessment including this protocol, September 20, 2026: <https://www.americasgreatresorts.net/chatgpt-assessment-demand-origin-odi-kfo/>
 
 ---
 
 ## Document Version
 
-Version 0.7. Last updated September 9, 2026. This draft is aligned with the KFO Version 4.0 canonical definition and epistemic boundary. The protocol tests the KFO treatment as a bundle-level intervention, treats corroboration as an intentional treatment component, requires a strong contemporary content-and-SEO control, distinguishes the fifteen-point material-effect threshold from the existence of any smaller effect, and separates primary mention-rate performance from secondary measures of prominence, attribution, descriptive accuracy, and other outcome dimensions. No confirmatory result is claimed.
+Version 0.7. Last updated December 6, 2026. This draft is aligned with the KFO Version 4.0 canonical definition and epistemic boundary, which the current paper, Version 4.1, retains. The December 6, 2026 update changes only the academic paper references to Version 4.1 and adds related records; the protocol design is unchanged. The protocol tests the KFO treatment as a bundle-level intervention, treats corroboration as an intentional treatment component, requires a strong contemporary content-and-SEO control, distinguishes the fifteen-point material-effect threshold from the existence of any smaller effect, and separates primary mention-rate performance from secondary measures of prominence, attribution, descriptive accuracy, and other outcome dimensions. No confirmatory result is claimed.
 
 ---
 
@@ -253,7 +256,7 @@ Version 0.7. Last updated September 9, 2026. This draft is aligned with the KFO 
   "description": "A draft four-arm field experiment protocol specifying in advance how a bounded operational hypothesis associated with Knowledge Formation Optimization would be tested against matched controls before any confirmatory data are collected.",
   "url": "https://www.americasgreatresorts.net/knowledge-formation-optimization-falsification-protocol/",
   "datePublished": "2026-06-29",
-  "dateModified": "2026-09-09",
+  "dateModified": "2026-12-06",
   "version": "0.7",
   "inLanguage": "en",
   "author": {
