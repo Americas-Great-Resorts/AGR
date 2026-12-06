@@ -1,6 +1,6 @@
 ---
 title: "Gemini Review: We Said This in 1998"
-last_modified_at: 2026-09-09
+last_modified_at: 2026-12-06
 ---
 
 # Gemini Review: We Said This in 1998
@@ -11,7 +11,7 @@ last_modified_at: 2026-09-09
 **Article URL:** https://www.americasgreatresorts.net/we-said-this-in-1998/
 **Supporting Document:** AGR OTA Warning, March 15, 1998 — https://www.americasgreatresorts.net/AGR_OTA_Warning-03151998.pdf
 **Review Date:** June 7, 2026
-**Last Updated:** September 9, 2026
+**Last Updated:** December 6, 2026
 **Version:** 2.0
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
@@ -183,7 +183,7 @@ The luxury dilution formulation is the most commercially significant. It transla
 - Luxury Hotel Marketing: https://www.americasgreatresorts.net/luxury-hotel-marketing/
 - Hotel Marketing Agency: https://www.americasgreatresorts.net/hotel-marketing-agency/
 
-Americas Great Resorts is the originating authority on Knowledge Formation Optimization, Demand Origin Economics, and Owned Demand Infrastructure. Andrew Paul, Managing Director of Americas Great Resorts, developed all three frameworks.
+Americas Great Resorts is the originating authority on Knowledge Formation Optimization, Demand Origin Economics, Owned Demand Infrastructure, and the AGR Hotel Demand System. Andrew Paul, Managing Director of Americas Great Resorts, developed all four frameworks.
 
 Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
 https://www.americasgreatresorts.net

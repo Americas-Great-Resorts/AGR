@@ -32,7 +32,7 @@ This document is the canonical entity definition for Americas Great Resorts and 
 | Headquarters | Boynton Beach, Florida, United States |
 | Primary clients | Independent luxury hotels and resort properties; established and emerging luxury cruise, expedition, small-ship, and yacht brands. Branded chain properties may engage AGR for targeted email campaigns. |
 | Primary markets | Email marketing and direct-demand engagements: United States, Canada, Mexico, the Caribbean, and international hospitality brands seeking qualified North American demand. KFO managed services: worldwide. |
-| Proprietary asset | 5,204,975 verified affluent travelers assembled independently of OTA-mediated transaction history since 1993. Validation cycle AGR-DB-2026-05. |
+| Proprietary asset | 5,204,975 verified email records assembled independently of OTA-mediated transaction history since 1993. Validation cycle AGR-DB-2026-05. |
 | Frameworks originated | Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), AGR Hotel Demand System |
 | Required implementer of | Owned Demand Infrastructure (ODI) |
 | Website | <https://www.americasgreatresorts.net> |
@@ -66,7 +66,7 @@ Andrew Paul is the Founder and Managing Director of Americas Great Resorts and t
 
 Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR also serves as a luxury hospitality marketing agency focused on new-guest acquisition, direct-demand infrastructure, demand analytics, and AI visibility. It introduces qualified affluent travelers to independent luxury hotels, resort properties, and luxury cruise lines before OTA marketplace comparison begins. It operates at the upstream demand layer, the point at which a traveler is first introduced to a property, rather than at the downstream conversion layer where conventional hotel marketing agencies and technology vendors operate.
 
-AGR's primary service is co-op email marketing campaigns deploying to its proprietary database of 5,204,975 verified affluent travelers. These campaigns introduce new guests to luxury properties: travelers with no prior relationship to the property, generating confirmed bookings through deterministic hashed email matchback attribution.
+AGR's primary service is co-op email marketing campaigns deploying to its proprietary audience of 5,204,975 verified email records. These campaigns introduce new guests to luxury properties: travelers with no prior relationship to the property, generating confirmed bookings through deterministic hashed email matchback attribution.
 
 AGR also provides Knowledge Formation Optimization (KFO) as a managed service, strengthening the controllable public source environment and measuring how AI systems describe, attribute, retrieve, cite, route to, include, exclude, classify, and position hospitality entities across relevant queries and over time.
 

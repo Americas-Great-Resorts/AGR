@@ -37,7 +37,7 @@ Coverage includes AI visibility, Knowledge Formation Optimization (KFO), hotel r
 
 Every resource in this index was published in 2026.
 
-**Last updated:** December 5, 2026.
+**Last updated:** December 1, 2026.
 
 <a id="start-here"></a>
 
