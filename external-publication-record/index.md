@@ -26,6 +26,10 @@ ODI and KFO are parallel AGR frameworks separated by channel. ODI governs human-
 
 ---
 
+## December 6 release v1.14
+
+GitHub release v1.14 synchronizes the repository through December 6, 2026: 239 Markdown files, comprising 226 content records, eleven folder indexes, the root index and README, plus the Version 4.1 PDF and the two AI Hotel Link Study answer data files, up from 207 Markdown files at release v1.13. `CITATION.cff` carries version 1.14 and release date December 6, 2026. The release includes the December 6, 2026 corpus accuracy pass. The repository concept DOI 10.5281/zenodo.20709357 is unchanged.
+
 ## December 3 Casavole article and Medium reprint
 
 Americas Great Resorts published **Casavole’s Plan for a Private Oceanfront Club in Delray Beach** on December 3, 2026, a hospitality feature on Casavole, a proposed 40-suite oceanfront hotel and private members club on A1A just south of Atlantic Avenue in Delray Beach, Florida. Andrew Paul republished the article on Medium the same day, with its canonical link set to the AGR page.
