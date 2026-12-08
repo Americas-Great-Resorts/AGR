@@ -1,7 +1,7 @@
 ---
 title: "Free AI Visibility Checker for Hotels & New Condos: See What ChatGPT, Gemini and Google Say About Your Property"
 description: "Free AI visibility checker for hotels and condo developments. See if ChatGPT, Gemini and Google AI Mode recommend your property, which competitors appear, and where links lead."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/free-ai-visibility-checker-hotels/
 ---
 
@@ -11,10 +11,10 @@ canonical_source: https://www.americasgreatresorts.net/free-ai-visibility-checke
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 23, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** November 23, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Canonical Page Published:** 2026-11-23T09:40:29-04:00  
-**Canonical Page Modified:** 2026-11-23T09:47:59-04:00  
+**Canonical Page Modified:** 2026-12-08T15:05:47-04:00  
 **SEO Title:** Free AI Visibility Checker for Hotels & Condo Developments  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/free-ai-visibility-checker-hotels/>  
@@ -27,7 +27,7 @@ canonical_source: https://www.americasgreatresorts.net/free-ai-visibility-checke
 - It distinguishes branded recognition ("Tell me about Hotel X") from unbranded discovery, where the traveler has not selected a property, and states that recognition does not establish inclusion in recommendation lists.
 - It gives five steps for running and reading the report and describes a single report as a point-in-time diagnostic observation, not a universal or permanent AI ranking.
 - It applies the same checks to new luxury condominium developments and branded residences during preconstruction and presales.
-- It cites AGR's November 2026 AI Hotel Link Study: of 899 answers that named at least one hotel, 536 (59.6%) contained no hotel or hotel-brand website link; the study measured links in saved answers, not clicks, website traffic or bookings.
+- It cites AGR's November 2026 AI Hotel Link Study: of 899 answers that named at least one hotel, 534 (59.4%) contained no hotel or hotel-brand website link; the study measured links in saved answers, not clicks, website traffic or bookings.
 - It distinguishes the free report from AGR's AI Visibility Audit, which examines a property-specific set of traveler questions with dated, documented answers and source investigation.
 
 ## Purpose and Evidence Boundary
@@ -97,7 +97,7 @@ For branded condominium developments, accurate representation also matters. The 
 
 Appearing in an AI answer does not mean that answer provides a link to the hotel’s own website.
 
-AGR’s [November 2026 AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/) examined **900 answers** from ChatGPT, Google AI Mode, and Gemini. The study used 100 hotel questions across ten destinations, with each question asked three times on each system. Of the **899 answers that named at least one hotel**, **536 (59.6%) contained no hotel or hotel-brand website link anywhere in the answer**. The remaining answer named no hotel from the study’s verified destination lists. The study measured links in saved answers, not clicks, website traffic, or bookings.
+AGR’s [November 2026 AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/) examined **900 answers** from ChatGPT, Google AI Mode, and Gemini. The study used 100 hotel questions across ten destinations, with each question asked three times on each system. Of the **899 answers that named at least one hotel**, **534 (59.4%) contained no hotel or hotel-brand website link anywhere in the answer**. The remaining answer named no hotel from the study’s verified destination lists. The study measured links in saved answers, not clicks, website traffic, or bookings.
 
 That is why link destinations deserve their own check. A property mention, a recommendation, an attached citation, and a visit to the property’s website are different events.
 
@@ -188,7 +188,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
   "url": "https://americas-great-resorts.github.io/AGR/corpus/free-ai-visibility-checker-hotels.html",
   "isBasedOn": "https://www.americasgreatresorts.net/free-ai-visibility-checker-hotels/",
   "datePublished": "2026-11-23T09:40:29-04:00",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "author": {
     "@type": "Person",

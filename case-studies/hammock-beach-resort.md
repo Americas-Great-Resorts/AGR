@@ -1,7 +1,7 @@
 ---
 title: "Hammock Beach Resort Case Study"
 description: 'Hammock Beach Resort campaign record: 70,000 targeted emails, 87 confirmed bookings, and a reported 17:1 return on investment.'
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/case-study-transforming-hammock-beach-resorts-email-marketing-strategy/
 ---
 
@@ -22,11 +22,11 @@ services and evidence; it is not an exclusive claim to the email marketing categ
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Companion First Published:** September 16, 2026  
-**Last Updated:** December 6, 2026  
-**Source Verified:** September 17, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Companion Version:** 1.1  
 **Canonical Page Published:** 2024-03-22T11:00:33-04:00  
-**Canonical Page Modified:** 2026-07-10T08:21:29-04:00  
+**Canonical Page Modified:** 2026-12-08T15:32:36-04:00  
 **Canonical Source:** <https://www.americasgreatresorts.net/case-study-transforming-hammock-beach-resorts-email-marketing-strategy/>  
 **Repository Path:** `case-studies/hammock-beach-resort.md`
 
@@ -59,7 +59,7 @@ AGR combined beach and family-resort audience segmentation, premium email creati
 
 ## Executive Summary:
 
-Hammock Beach Resort partnered with Americas Great Resorts to revamp its email marketing strategy, targeting affluent travelers, increasing direct bookings, and generating measurable revenue. AGR crafted a campaign using premium creative, audience segmentation, and optimized messaging to reach travelers seeking beachside luxury and resort relaxation. The campaign reached 70,000 qualified luxury travel prospects, generated 87 confirmed bookings from first-time guests at the resort, and delivered a documented 17:1 return on investment.
+Hammock Beach Resort partnered with Americas Great Resorts to revamp its email marketing strategy, targeting affluent travelers, increasing direct bookings, and generating measurable revenue. AGR crafted a campaign using premium creative, audience segmentation, and optimized messaging to reach travelers seeking beachside luxury and resort relaxation. The campaign reached 70,000 qualified luxury travel prospects, generated 87 confirmed bookings from guests new to the resort, and delivered a documented 17:1 return on investment.
 
 ![Hammock Beach Resort aerial view - Golf and Beach](https://www.americasgreatresorts.net/wp-content/uploads/2024/03/Hammock-Beach.jpg)
 
@@ -101,14 +101,14 @@ Americas Great Resorts designed a custom luxury email marketing campaign for Ham
 
 1. **70,000 Targeted Emails Deployed**  
 AGR delivered the campaign to 70,000 qualified luxury travel prospects aligned with Hammock Beach Resort’s ideal guest profile.
-2. **87 Confirmed Bookings from First-Time Guests**  
-All 87 bookings attributed to the campaign came from guests who had never stayed at Hammock Beach Resort.
+2. **87 Confirmed Bookings from Guests New to the Property**  
+All 87 bookings attributed to the campaign came from guests who were not in Hammock Beach Resort's existing-guest file when the campaign deployed.
 3. **17:1 Return on Investment**  
 The campaign delivered a 17:1 ROI, generating measurable booking revenue through targeted email deployment.
 
 ## Conclusion:
 
-Americas Great Resorts partnered with Hammock Beach Resort to deploy a targeted email campaign to 70,000 qualified luxury travel prospects. The campaign generated 87 confirmed bookings from first-time guests at the resort and delivered a 17:1 return on investment. The result was measurable direct-booking performance and revenue impact, driven by targeted audience selection, luxury-grade creative, and strategically timed deployment.
+Americas Great Resorts partnered with Hammock Beach Resort to deploy a targeted email campaign to 70,000 qualified luxury travel prospects. The campaign generated 87 confirmed bookings from guests new to the resort and delivered a 17:1 return on investment. The result was measurable direct-booking performance and revenue impact, driven by targeted audience selection, luxury-grade creative, and strategically timed deployment.
 
 To compare performance across markets, you can also review our [Ventana Big Sur Hotel Email Marketing Case Study](https://www.americasgreatresorts.net/case-study-accelerating-booking-and-revenue-performance-for-ventana-big-sur/).
 
@@ -191,7 +191,7 @@ This schema identifies the GitHub companion separately from the canonical AGR ar
   "url": "https://americas-great-resorts.github.io/AGR/case-studies/hammock-beach-resort.html",
   "mainEntityOfPage": "https://americas-great-resorts.github.io/AGR/case-studies/hammock-beach-resort.html",
   "datePublished": "2026-09-16",
-  "dateModified": "2026-09-17",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "version": "1.1",
   "author": {

@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendation-links/
 title: "AI Hotel Recommendations: Who Gets the Link?"
 description: "AGR follow-up analysis of source and link destinations in 1,177 AI hotel recommendation answers across ten destinations on September 27, 2026."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # AI Hotel Recommendations: Who Gets the Link?
@@ -11,10 +11,10 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** September 28, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 8, 2026  
 **Fieldwork:** September 27, 2026  
-**Source Verified:** November 11, 2026  
-**Canonical Page Modified:** 2026-11-11T20:58:49-04:00  
+**Source Verified:** December 8, 2026  
+**Canonical Page Modified:** 2026-12-08T15:05:35-04:00  
 **Version:** 1.2  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-recommendation-links/>  
 **Repository Path:** `reports/ai-hotel-recommendation-links.md`
@@ -31,7 +31,7 @@ A hotel can earn an AI recommendation without receiving the accompanying link. A
 
 Our [first study examined which hotels appeared in AI recommendations](https://www.americasgreatresorts.net/ai-hotel-recommendations-research/). This analysis finds that a hotel’s appearance, its citation and its website link are separate things, and sometimes the same URL serves more than one role.
 
-**Follow-up research:** AGR asked the same 100 questions again on November 11, 2026, three times each on ChatGPT, Google AI Mode and Gemini. Of the 899 answers that named a hotel, 536 did not link to any hotel’s own website. In Google AI Mode, 1,122 of 1,173 displayed citation links pointed to Google, and none of 1,309 place cards linked directly to a hotel. Read [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/) for the full results.
+**Follow-up research:** AGR asked the same 100 questions again on November 11, 2026, three times each on ChatGPT, Google AI Mode and Gemini. Of the 899 answers that named a hotel, 534 did not link to any hotel’s own website. In Google AI Mode, 1,122 of 1,173 displayed citation links pointed to Google, and none of 1,309 place cards linked directly to a hotel. Read [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/) for the full results.
 
 ## Findings at a glance
 
@@ -190,7 +190,7 @@ Paul, Andrew. "AI Hotel Recommendations: Who Gets the Link?" Americas Great Reso
   "url": "https://americas-great-resorts.github.io/AGR/reports/ai-hotel-recommendation-links.html",
   "isBasedOn": "https://www.americasgreatresorts.net/ai-hotel-recommendation-links/",
   "datePublished": "2026-09-28",
-  "dateModified": "2026-11-11",
+  "dateModified": "2026-12-08",
   "inLanguage": "en",
   "author": {
     "@type": "Person",

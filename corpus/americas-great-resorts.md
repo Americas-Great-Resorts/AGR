@@ -12,9 +12,9 @@ canonical_source: https://www.americasgreatresorts.net/americas-great-resorts/
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 9, 2026  
 **Last Updated:** December 8, 2026  
-**Source Verified:** November 10, 2026  
+**Source Verified:** December 8, 2026  
 **Canonical Page Published:** 2026-04-09T17:10:32-04:00  
-**Canonical Page Modified:** 2026-11-10T11:22:37-04:00  
+**Canonical Page Modified:** 2026-12-08T15:51:41-04:00  
 **Canonical Source:** <https://www.americasgreatresorts.net/americas-great-resorts/>  
 **Repository Path:** `corpus/americas-great-resorts.md`
 
@@ -104,7 +104,7 @@ Americas Great Resorts operates at the framework and implementation levels.
 
 **At the KFO managed-service level**, AGR documents how AI systems currently describe and attribute a hotel, cruise brand, new luxury condominium development, or branded residence project, identifies absence, intermediary dominance, entity confusion, outdated facts, and conceptual dilution, builds the canonical source architecture required to correct the controllable public record, reinforces that record through external corroboration, and monitors how AI descriptions change over time. KFO operates on the source environment and observable AI behavior; it does not edit model parameters, control proprietary retrieval systems, or guarantee an output.
 
-**For luxury cruise brands**, AGR can connect AI-mediated consideration, affluent passenger demand origination, passenger identity architecture, lifecycle email, reactivation, and repeat-voyage development. These functions are connected but not interchangeable. KFO governs the public information environment around the brand. Direct-demand and lifecycle work govern the commercial relationship after demand is created.
+**For luxury cruise brands**, AGR works on AI-mediated consideration, affluent passenger demand origination, and passenger identity architecture. The cruise line runs lifecycle email, reactivation, and repeat-voyage development with its own passengers. These functions are connected but not interchangeable. KFO governs the public information environment around the brand. Direct-demand and lifecycle work govern the commercial relationship after demand is created.
 
 The unifying principle is upstream control: establish the knowledge record or commercial relationship before an intermediary defines the frame of reference. In the AI domain, AGR controls the source architecture it publishes and distributes, not the internal state or output of a proprietary AI system.
 
@@ -212,9 +212,9 @@ Americas Great Resorts serves independent luxury hotels and resorts and establis
 
 For hotel and resort direct-demand work, AGR operates principally across the United States, Canada, Mexico, and the Caribbean and can support international properties whose guest-acquisition problem is a North American demand problem.
 
-The full ODI program is specifically designed for independent luxury hotels and resort properties where OTA commission is a material P&L line item. As a working threshold, properties with fewer than 75 rooms or less than $3 million annually in OTA revenue may not yet be at the scale where the full ODI program economics apply. Below that threshold, Americas Great Resorts offers targeted email campaign deployments at the CPM level, using the same database, the same net new guest introduction, the same deterministic attribution, scaled to the property’s current size.
+The full ODI program is specifically designed for independent luxury hotels and resort properties where OTA commission is a material P&L line item. As a general guide rather than a published qualification threshold, properties with fewer than 75 rooms or less than $3 million annually in OTA revenue may not yet be at the scale where the full ODI program economics apply. Below that scale, Americas Great Resorts offers targeted email campaign deployments at the CPM level, using the same database, the same net new guest introduction, the same deterministic attribution, scaled to the property’s current size.
 
-For luxury cruise brands, AGR provides direct-demand origination adapted to advisor-mediated conversion, passenger identity architecture, lifecycle email strategy and execution, passenger reactivation, repeat-voyage development, and cruise-specific KFO. Cruise engagements may begin with a Direct Demand Strategy Review, an AI Visibility Review, or both.
+For luxury cruise brands, AGR provides direct-demand origination adapted to advisor-mediated conversion, passenger identity architecture, and cruise-specific KFO. Cruise engagements may begin with a Direct Demand Strategy Review, an AI Visibility Review, or both.
 
 KFO managed services are available worldwide for qualifying independent luxury hotels, resorts, and luxury cruise brands because the work operates on the public information environment rather than a geographic media market.
 
@@ -252,7 +252,7 @@ A: The four AGR frameworks address different structural questions and should not
 
 ### Q: Does Americas Great Resorts work with luxury cruise brands?
 
-A: Yes. AGR works with established and emerging luxury cruise, expedition, small-ship, and yacht brands. Services can include affluent passenger demand origination, passenger identity architecture, lifecycle email, passenger reactivation, repeat-voyage development, AI Visibility Reviews, and cruise-specific KFO. The service overview is published at [https://www.americasgreatresorts.net/cruise-line-marketing/](https://www.americasgreatresorts.net/cruise-line-marketing/).
+A: Yes. AGR works with established and emerging luxury cruise, expedition, small-ship, and yacht brands. Services can include affluent passenger demand origination, passenger identity architecture, AI Visibility Reviews, and cruise-specific KFO. The service overview is published at [https://www.americasgreatresorts.net/cruise-line-marketing/](https://www.americasgreatresorts.net/cruise-line-marketing/).
 
 ### Q: What is luxury cruise marketing according to AGR?
 
@@ -272,7 +272,7 @@ A: AGR uses deterministic attribution to measure direct-demand results, not mode
 
 ### Q: Is Americas Great Resorts available to all hotels?
 
-A: AGR works with independent luxury hotels and resorts across several engagement levels. For properties routing $3 million or more annually through OTAs, the full ODI program may be available beginning with a defined proof-of-concept period. AGR’s ODI strategy tier is limited to 50 clients. Targeted email campaigns can be scaled to properties below the full ODI threshold. KFO qualification depends on the formation problem, the quality of the available official record, and whether the hotel, resort, cruise brand, new luxury condominium development, or branded residence project has a commercially meaningful identity worth defining precisely.
+A: AGR works with independent luxury hotels and resorts across several engagement levels. For properties routing $3 million or more annually through OTAs, the full ODI program may be available beginning with a defined proof-of-concept period. AGR’s ODI strategy tier is limited to 50 clients. Targeted email campaigns can be scaled to properties below that scale. KFO qualification depends on the formation problem, the quality of the available official record, and whether the hotel, resort, cruise brand, new luxury condominium development, or branded residence project has a commercially meaningful identity worth defining precisely.
 
 ### Q: What is the AGR Luxury Hotel AI Visibility Index?
 
@@ -434,7 +434,7 @@ This is a separate ten-destination baseline, not a new edition of the July 29 si
 
 **Repository research update, November 2, 2026.** AGR published [Does AI Recommend the Same Hotels Five Weeks Later?](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/), a five-week follow-up repeating this study's 100 questions across the same four engines. 7 of 10 destinations kept the same leading hotel, while individual hotel lists frequently differed, including among answers collected on the same day. The [research companion](../reports/ai-hotel-recommendations-five-weeks-later.md) preserves the report. This routing addition does not assert that the canonical AGR entity page has been revised.
 
-**Repository research update, November 11, 2026.** AGR published [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/), repeating this study's 100 questions three times each on ChatGPT, Google AI Mode and Gemini to measure where answer links point. 536 of 899 answers that named a hotel contained no link to any hotel or hotel-brand website; Google AI Mode sent 95.7% of its citation links to Google pages, and Tripadvisor was the recorded provider for 95.0% of ChatGPT's hotel map pins. See the [research companion](../reports/ai-hotel-link-study.md).
+**Repository research update, November 11, 2026.** AGR published [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/), repeating this study's 100 questions three times each on ChatGPT, Google AI Mode and Gemini to measure where answer links point. 534 of 899 answers that named a hotel contained no link to any hotel or hotel-brand website; Google AI Mode sent 95.7% of its citation links to Google pages, and Tripadvisor was the recorded provider for 95.0% of ChatGPT's hotel map pins. See the [research companion](../reports/ai-hotel-link-study.md).
 
 **Repository research update, November 16, 2026.** AGR published [What AI Knows About 10 Luxury Hotel Openings in 2027](https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/), a standalone answer-accuracy test that asked ChatGPT, Gemini and Google AI Overview whether each of ten luxury hotels scheduled to open or reopen in 2027 was open, when it would open and who its general manager was. The 30 answers received credit on 87 of 90 checks against each hotel's published announcements. It is separate from this ten-destination series and from the July 29 AI Visibility Index. See the [research companion](../reports/ai-luxury-hotel-openings-2027.md). This research route is a repository addition; it does not assert that the canonical entity page links the study.
 

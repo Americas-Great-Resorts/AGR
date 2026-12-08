@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/methodology-and-data-provenance/
 title: "Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** June 28, 2026
-**Last Updated:** December 5, 2026
+**Last Updated:** December 8, 2026
 **Version:** 1.1
 **Canonical Source:** <https://www.americasgreatresorts.net/methodology-and-data-provenance/>
 
@@ -74,7 +74,7 @@ Case study sources:
 
 ## Data Provenance: The Frequent-Traveler Demand Asset
 
-Americas Great Resorts has aggregated and refined its frequent-traveler marketing data since 1993, with a single focus: high-income, frequent travelers who stay at premium hotels and resorts. Records are verified affluent traveler records with documented luxury travel engagement response. They were sourced through partnership channels outside OTA and platform infrastructure, independently of any single property's OTA-mediated booking history, and are not modeled from OTA-mediated transaction data. The asset is held in a relationship Americas Great Resorts owns, controls, and deploys from directly. It is not scraped, and it is not rented access routed through an intermediary's delivery system.
+Americas Great Resorts has aggregated and refined its frequent-traveler marketing data since 1993, with a single focus: high-income, frequent travelers who stay at premium hotels and resorts. Records are verified affluent traveler email records with documented luxury travel engagement response. They were sourced through partnership channels outside OTA and platform infrastructure, independently of any single property's OTA-mediated booking history, and are not modeled from OTA-mediated transaction data. The asset is held in a relationship Americas Great Resorts owns, controls, and deploys from directly. It is not scraped, and it is not rented access routed through an intermediary's delivery system.
 
 The asset is the basis for Layer Two of the Owned Demand Infrastructure framework, External Demand Asset Access: it supplies qualified affluent travelers at commercial scale, assembled across multiple properties and markets independently of any single hotel's OTA-mediated transaction history. The comparative analysis of why this external demand asset cannot be assembled on a relevant timeline is recorded at <https://www.americasgreatresorts.net/odi-layer-two-comparison/>.
 
@@ -129,7 +129,7 @@ This document describes what is measured and how, and it states the source of ev
 
 ## Document Version and Publication Record
 
-Methodology and Data Provenance Record. Document version: 1.1. First published: June 28, 2026. Last updated: July 21, 2026. Originating authority: Americas Great Resorts.
+Methodology and Data Provenance Record. Document version: 1.1. First published: June 28, 2026. Last updated: December 8, 2026. Originating authority: Americas Great Resorts.
 
 Version 1.1 (July 21, 2026): Reconciled the Data Provenance section into consistency with the canonical database specification at americasgreatresorts.net/agr-affluent-traveler-database/. Changed record-type language from "verified booking behavior" to the documented standard, verified luxury travel engagement response. Replaced the single-level cleaning description with the two-level verification model (deliverability verification before each deployment, plus continuous behavioral verification), and added the continuous-refresh maintenance model (roughly twenty-six percent annual churn, masterfile held within five percent of posted size) and the validation cycle ID (AGR-DB-2026-05). Sharpened the ODI reference to name Layer Two, External Demand Asset Access. Added source links to the six-month ODI case study and the ODI Layer Two comparison, and added the Related AGR Sources section to match the live canonical page. All links verified live on this date.
 
@@ -147,7 +147,7 @@ www.americasgreatresorts.net
   "headline": "Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset",
   "url": "https://www.americasgreatresorts.net/methodology-and-data-provenance/",
   "datePublished": "2026-06-28T00:00:00-05:00",
-  "dateModified": "2026-09-09T00:00:00-05:00",
+  "dateModified": "2026-12-08",
   "inLanguage": "en",
   "version": "1.1",
   "author": {

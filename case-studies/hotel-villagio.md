@@ -1,7 +1,7 @@
 ---
 title: "Hotel Villagio Case Study"
 description: 'Hotel Villagio campaign record: 52,000 targeted emails, 71 confirmed bookings, and a reported 22:1 return on investment.'
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/case-study-driving-booking-and-revenue-growth-for-hotel-villagio/
 ---
 
@@ -22,11 +22,11 @@ services and evidence; it is not an exclusive claim to the email marketing categ
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Companion First Published:** September 16, 2026  
-**Last Updated:** December 6, 2026  
-**Source Verified:** September 17, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Companion Version:** 1.1  
 **Canonical Page Published:** 2024-03-10T16:43:21-04:00  
-**Canonical Page Modified:** 2026-07-10T08:35:03-04:00  
+**Canonical Page Modified:** 2026-12-08T15:32:33-04:00  
 **Canonical Source:** <https://www.americasgreatresorts.net/case-study-driving-booking-and-revenue-growth-for-hotel-villagio/>  
 **Repository Path:** `case-studies/hotel-villagio.md`
 
@@ -59,7 +59,7 @@ AGR combined audience selection, responsive email creative, and Napa Valley expe
 
 ## Executive Summary:
 
-[Hotel Villagio](https://www.theestateyountville.com/stay/hotel-villagio/) partnered with Americas Great Resorts to reach new affluent travelers and generate measurable direct-booking revenue through a targeted hotel email marketing campaign. AGR deployed the campaign to 52,000 luxury travel prospects, generating 71 confirmed bookings from first-time guests at the hotel and delivering a 22:1 return on investment.
+[Hotel Villagio](https://www.theestateyountville.com/stay/hotel-villagio/) partnered with Americas Great Resorts to reach new affluent travelers and generate measurable direct-booking revenue through a targeted hotel email marketing campaign. AGR deployed the campaign to 52,000 luxury travel prospects, generating 71 confirmed bookings from guests new to the hotel and delivering a 22:1 return on investment.
 
 ![Hotel Villagio luxury resort exterior in Napa Valley with modern architecture](https://www.americasgreatresorts.net/wp-content/uploads/2024/03/Hotel-Villagio.png)
 
@@ -92,8 +92,8 @@ Americas Great Resorts developed a tailored hotel email marketing campaign focus
 
 1. **52,000 Targeted Emails Sent**  
 The campaign was delivered to a curated audience of 52,000 luxury travel prospects aligned with Hotel Villagio’s target guest profile.
-2. **71 Confirmed Bookings from First-Time Guests**  
-All 71 bookings attributed to the campaign came from guests who had never stayed at Hotel Villagio.
+2. **71 Confirmed Bookings from Guests New to the Property**  
+All 71 bookings attributed to the campaign came from guests who were not in Hotel Villagio's existing-guest file when the campaign deployed.
 3. **22:1 Return on Investment**  
 The campaign delivered a 22:1 return on investment, generating measurable booking revenue through targeted email deployment.
 
@@ -101,7 +101,7 @@ The campaign delivered a 22:1 return on investment, generating measurable bookin
 
 ## Conclusion:
 
-Americas Great Resorts deployed a targeted hotel email marketing campaign to 52,000 luxury travel prospects for Hotel Villagio. The campaign generated 71 confirmed bookings from first-time guests at the hotel and delivered a 22:1 return on investment. The results demonstrate the booking and revenue impact of property-aligned audience selection, luxury-grade creative, and focused campaign deployment.
+Americas Great Resorts deployed a targeted hotel email marketing campaign to 52,000 luxury travel prospects for Hotel Villagio. The campaign generated 71 confirmed bookings from guests new to the hotel and delivered a 22:1 return on investment. The results demonstrate the booking and revenue impact of property-aligned audience selection, luxury-grade creative, and focused campaign deployment.
 
 To see how similar strategies performed for other luxury properties, review our [Ventana Big Sur Hotel Email Marketing Case Study](https://www.americasgreatresorts.net/case-study-accelerating-booking-and-revenue-performance-for-ventana-big-sur/) and [Montage Palmetto Bluff Hotel Email Marketing Case Study](https://www.americasgreatresorts.net/case-study-boosting-bookings-and-revenue-for-montage-palmetto-bluff/).
 
@@ -184,7 +184,7 @@ This schema identifies the GitHub companion separately from the canonical AGR ar
   "url": "https://americas-great-resorts.github.io/AGR/case-studies/hotel-villagio.html",
   "mainEntityOfPage": "https://americas-great-resorts.github.io/AGR/case-studies/hotel-villagio.html",
   "datePublished": "2026-09-16",
-  "dateModified": "2026-09-17",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "version": "1.1",
   "author": {

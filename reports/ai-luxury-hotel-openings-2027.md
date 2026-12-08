@@ -15,7 +15,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-luxury-hotel-openings-
 **Source Verified:** December 8, 2026  
 **Fieldwork:** November 16, 2026  
 **Canonical Page Published:** 2026-11-16T10:18:29-04:00  
-**Canonical Page Modified:** 2026-12-08T08:42:28-04:00  
+**Canonical Page Modified:** 2026-12-08T15:06:23-04:00  
 **Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/>  
 **Repository Path:** `reports/ai-luxury-hotel-openings-2027.md`
@@ -413,7 +413,7 @@ In this test, the hotels whose answers were fully correct had a current official
 
 ---
 
-[Knowledge Formation Optimization (KFO)](https://www.americasgreatresorts.net/knowledge-formation-optimization-kfo/) is AGR's approach to maintaining a hotel's verified facts across the trusted sources AI draws on, and to measuring whether AI reproduces them accurately. This test was not designed to measure KFO. To see what AI says about your own property today, run the free [Real-Time AI Visibility Report](https://www.americasgreatresorts.net/ai-visibility-test/). For how AI recommends hotels that are already open, see the [AGR Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/).
+[Knowledge Formation Optimization (KFO)](https://www.americasgreatresorts.net/knowledge-formation-optimization-kfo/) structures, sequences, distributes, corroborates, and corrects intellectual frameworks and entity definitions across the public information environment and measures whether AI systems reproduce them accurately across relevant queries and over time. This test was not designed to measure KFO. To see what AI says about your own property today, run the free [Real-Time AI Visibility Report](https://www.americasgreatresorts.net/ai-visibility-test/). For how AI recommends hotels that are already open, see the [AGR Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/).
 
 For what happens when a guest asks for help planning a stay rather than asking about the news, see [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](https://www.americasgreatresorts.net/ai-hotel-news-study/) AGR's December 7, 2026 study tested 47 luxury hotel news events, including Viceroy Park Avenue, The Ritz-Carlton Bal Harbour, The Knox and Rosewood Calistoga from this test. The engines gave the news in 130 of 141 direct answers and 115 of 141 trip-planning answers.
 

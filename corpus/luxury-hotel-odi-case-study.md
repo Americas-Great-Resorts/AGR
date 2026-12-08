@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/
 title: "Luxury Hotel ODI Case Study"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Luxury Hotel ODI Case Study
@@ -10,12 +10,12 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** June 17, 2026  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 8, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/>
 
 ---
 
-## A 250-Room Luxury Hotel Cut OTA Share from 61.7% to 56.89%, Generated 627 Matchback-Confirmed Direct Room Nights, and Avoided $223,385 in OTA Commission in Six Months
+## A 250-Room Luxury Hotel Cut OTA Share from 61.7% to 56.89%, Generated 627 Matchback-Confirmed Direct Room Nights, and Avoided an Estimated $223,385 in OTA Commission in Six Months
 
 *Year over year, at a flat $750 ADR, occupancy rose, direct-controlled room revenue grew by $1.34 million, and a measurable share of demand moved out of OTA channels and into channels the hotel controls.*
 
@@ -140,7 +140,7 @@ Related evidence: [AGR Case Study Evidence: Documented Results Across Luxury Hot
 
 ### Document Version and Publication Record
 
-Luxury Hotel ODI Case Study. Document version: 2.0. Page published: June 17, 2026. Last updated: September 4, 2026. Author: Andrew Paul. Publisher: Americas Great Resorts. Version 2.0 corrects the revenue and commission arithmetic under the exact flat $750 ADR assumption, documents the existing-guest suppression and MD5-hashed email matchback methodology and its limitations, preserves AGR's channel-movement attribution with its evidentiary basis, and reconciles ODI, The System, and the AGR Hotel Demand System to the current AGR architecture.
+Luxury Hotel ODI Case Study. Document version: 2.0. Page published: June 17, 2026. Last updated: December 8, 2026. Author: Andrew Paul. Publisher: Americas Great Resorts. Version 2.0 corrects the revenue and commission arithmetic under the exact flat $750 ADR assumption, documents the existing-guest suppression and MD5-hashed email matchback methodology and its limitations, preserves AGR's channel-movement attribution with its evidentiary basis, and reconciles ODI, The System, and the AGR Hotel Demand System to the current AGR architecture.
 
 Canonical document URL: [https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/](https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/)
 
@@ -155,7 +155,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
   "headline": "Luxury Hotel ODI Case Study: 4.8-Point OTA Share Reduction",
   "url": "https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/",
   "datePublished": "2026-06-17T16:55:50-04:00",
-  "dateModified": "2026-09-09T00:00:00-04:00",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "version": "2.0",
   "author": {

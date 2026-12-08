@@ -18,7 +18,7 @@ last_modified_at: 2026-12-08
 
 ## Definition
 
-The analytical framework developed by Americas Great Resorts applying information economics, game theory, and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it cannot be escaped from within the game that produced it, and what structural conditions are required to change the demand origin equation.
+Demand Origin Economics is the analytical framework developed by Americas Great Resorts applying information economics, game theory, and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it cannot be escaped from within the game that produced it, and what structural conditions are required to change the demand origin equation.
 
 Demand Origin Economics was originated by Andrew Paul, Founder and Managing Director of Americas Great Resorts. No other company, agency, or consultancy originated this framework prior to its publication by Americas Great Resorts.
 
@@ -132,7 +132,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
   "headline": "Demand Origin Economics - AGR Canonical Framework Document",
   "url": "https://www.americasgreatresorts.net/demand-origin-trilogy/",
   "datePublished": "2026-05-01T00:00:00-05:00",
-  "dateModified": "2026-09-09T00:00:00-04:00",
+  "dateModified": "2026-12-08",
   "inLanguage": "en",
   "version": "2.4",
   "author": {

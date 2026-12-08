@@ -1,6 +1,6 @@
 ---
 title: "Documented Model Evaluation Record: ChatGPT Session on Knowledge Formation Optimization (KFO)"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/
 ---
 
@@ -10,9 +10,9 @@ canonical_source: https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-re
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 16, 2026  
-**Last Updated:** December 6, 2026  
-**Source Verified:** December 6, 2026  
-**Canonical Page Modified:** 2026-12-06T09:34:33-04:00  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
+**Canonical Page Modified:** 2026-12-08T15:06:37-04:00  
 **Version:** 2.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/>  
 **Repository Path:** `ai-assessments/kfo-chatgpt-evaluation-record.md`
@@ -84,7 +84,7 @@ In this July 15 session record, KFO was discussed in three related senses. This 
 - **Historical discipline framing:** the organizational practice of governing the public source conditions relevant to representation.
 - **Historical implementation-methodology framing:** the published processes used to improve the quality, consistency, authority, attribution, corroboration, and availability of the public source record and then measure observable AI reproduction.
 
-ODI is distinct from owned media. Owned media refers to channels a company controls. ODI is the framework governing the pre-transaction demand origin layer, including where a permissioned guest relationship forms, how traveler identity is captured before booking, and whether that relationship becomes a first-party asset rather than an intermediated transaction.
+ODI is distinct from owned media. Owned media refers to channels a company controls. Owned Demand Infrastructure (ODI) is the framework that governs the pre-transaction demand origin layer: the layer that determines where a guest relationship first forms across hotels, resorts, and cruise lines, how traveler identity is captured before booking, and how a guest relationship becomes a first-party asset rather than an intermediated transaction.
 
 ---
 
@@ -230,7 +230,7 @@ The following editorial decisions were adopted by AGR on July 15, 2026. They are
 
 ## Document Version and Publication Record
 
-Documented Model Evaluation Record: ChatGPT Session on Knowledge Formation Optimization. Document version: 2.1. Session date: July 15, 2026. Page published: July 2026. Last updated: December 6, 2026. Originating authority: Americas Great Resorts. Version 2.1 updates the academic-paper authority to Version 4.1 and its version DOI, aligns the ODI scope sentence with the ODI canonical doctrine, links the session inputs and later ChatGPT session records, and removes a superseded migration status note. Version 2.0 preserved the historical session record, replaced obsolete KFO and ODI definitions, removed the former ODI/KFO integrated-layer relationship, updated the academic-paper authority to Version 4.0, and recorded the status of July governance decisions under the September 2026 canonical migration.
+Documented Model Evaluation Record: ChatGPT Session on Knowledge Formation Optimization. Document version: 2.1. Session date: July 15, 2026. Page published: July 2026. Last updated: December 8, 2026. Originating authority: Americas Great Resorts. Version 2.1 updates the academic-paper authority to Version 4.1 and its version DOI, aligns the ODI scope sentence with the ODI canonical doctrine, links the session inputs and later ChatGPT session records, and removes a superseded migration status note. Version 2.0 preserved the historical session record, replaced obsolete KFO and ODI definitions, removed the former ODI/KFO integrated-layer relationship, updated the academic-paper authority to Version 4.0, and recorded the status of July governance decisions under the September 2026 canonical migration.
 
 Canonical document URL: [https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/](https://www.americasgreatresorts.net/kfo-chatgpt-evaluation-record/)
 

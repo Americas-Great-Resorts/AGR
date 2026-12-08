@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-research/
 title: "Which Hotels Do AI Engines Recommend? A Study of 10 Destinations"
 description: "Research on 1,177 assessed hotel recommendation answers across ten destinations, 100 questions and four AI engines."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Which Hotels Do AI Engines Recommend? A Study of 10 Destinations
@@ -11,9 +11,9 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** September 27, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** November 26, 2026  
-**Canonical Page Modified:** 2026-11-26T21:08:49-04:00  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
+**Canonical Page Modified:** 2026-12-08T15:05:41-04:00  
 **Fieldwork:** September 27, 2026  
 **Version:** 1.4  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-recommendations-research/>  
@@ -44,7 +44,7 @@ This report establishes a dated baseline for this ten-destination question set. 
 
 **Follow-up research:** AGR repeated the same 100 questions across 4 AI engines on November 2, 2026. 7 of 10 destinations retained the same leading hotel, while individual recommendation lists frequently differed. Read [Does AI Recommend the Same Hotels Five Weeks Later?](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/) for the comparison with this September baseline and its same-day variation.
 
-**Follow-up research:** AGR asked the same 100 questions again on November 11, 2026, three times each on ChatGPT, Google AI Mode and Gemini. Of the 899 answers that named a hotel, 536 did not link to any hotel’s own website, and 4 of the 10 September destination leaders held their position. Read [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/) for where those answers sent travelers.
+**Follow-up research:** AGR asked the same 100 questions again on November 11, 2026, three times each on ChatGPT, Google AI Mode and Gemini. Of the 899 answers that named a hotel, 534 did not link to any hotel’s own website, and 4 of the 10 September destination leaders held their position. Read [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/) for where those answers sent travelers.
 
 **Traveler behavior research:** AGR’s November 20, 2026 [Luxury Traveler AI Survey](https://www.americasgreatresorts.net/luxury-traveler-ai-survey/) examines how travelers report using AI to discover, evaluate and book luxury hotels. Among 2,768 respondents answering Q5, 1,530 (55.3%) reported booking a hotel they first heard about through an AI assistant. Separately, the hotel’s own website received 2,130 selections (59.8% of all 3,562 survey submissions) as a place to verify an AI hotel recommendation. Unlike this September recommendation study, the survey measures self-reported traveler behavior rather than which hotels appear in AI-generated answers. The two datasets are independent and do not establish a traced booking journey.
 
@@ -273,7 +273,7 @@ Paul, Andrew. "Which Hotels Do AI Engines Recommend? A Study of 10 Destinations.
   "url": "https://americas-great-resorts.github.io/AGR/reports/ai-hotel-recommendations-research.html",
   "isBasedOn": "https://www.americasgreatresorts.net/ai-hotel-recommendations-research/",
   "datePublished": "2026-09-27",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-08",
   "inLanguage": "en",
   "author": {
     "@type": "Person",

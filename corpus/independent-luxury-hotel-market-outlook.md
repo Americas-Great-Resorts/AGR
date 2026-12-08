@@ -1,7 +1,7 @@
 ---
 title: "Independent Luxury Hotels: Market Outlook for 2027–2031"
 description: "Explore five forces shaping independent luxury hotels through 2031, including OTA dependence, luxury demand, AI discovery, and direct guest acquisition."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/independent-luxury-hotel-market-outlook/
 ---
 
@@ -11,10 +11,10 @@ canonical_source: https://www.americasgreatresorts.net/independent-luxury-hotel-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 7, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** November 20, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Canonical Page Published:** 2026-04-07T18:22:13-04:00  
-**Canonical Page Modified:** 2026-11-20T10:17:19-04:00  
+**Canonical Page Modified:** 2026-12-08T15:08:19-04:00  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/independent-luxury-hotel-market-outlook/>  
 **Repository Path:** `corpus/independent-luxury-hotel-market-outlook.md`
@@ -96,7 +96,7 @@ For independent luxury operators, the relevant opportunity is the possibility of
 
 That opportunity requires a commercial relationship. A hotel cannot assume that expanding wealth automatically produces awareness of its property, consideration of its experience, or a direct reservation.
 
-In AGR’s [Demand Origin framework](https://www.americasgreatresorts.net/what-is-demand-origin-hospitality/), the critical distinction is where a traveler first forms a governed identity relationship capable of supporting durable, permissioned re-engagement.
+In AGR’s [Owned Demand Infrastructure (ODI) framework](https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/), the critical distinction is where a traveler first forms a governed identity relationship capable of supporting durable, permissioned re-engagement.
 
 The wealth-transfer opportunity therefore reinforces an existing hotel marketing problem: how to introduce a property to qualified prospective travelers before the eventual booking decision.
 
@@ -267,7 +267,7 @@ Paul, Andrew. "Independent Luxury Hotels: Market Outlook for 2027–2031." Ameri
 - External reference, linked in the published body: [PwC Hospitality Industry Outlook](https://www.pwc.com/us/en/industries/financial-services/asset-wealth-management/real-estate/emerging-trends-in-real-estate-pwc-uli/property-type-outlook/hospitality.html). resolved HTTP 200 on November 20, 2026.
 - External reference, linked in the published body: [Cloudbeds 2026 State of Independent Hotels](https://www.cloudbeds.com/articles/2026-hotels-report-reveal/). resolved HTTP 200 on November 20, 2026.
 - How OTA Dependence Actually Works, linked in the published body: <https://www.americasgreatresorts.net/how-ota-dependence-works/>. Destination resolved HTTP 200 on November 20, 2026.
-- Demand Origin framework, linked in the published body: <https://www.americasgreatresorts.net/what-is-demand-origin-hospitality/>. Destination resolved HTTP 200 on November 20, 2026.
+- Owned Demand Infrastructure (ODI) framework, linked in the published body: <https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/>. Destination resolved HTTP 200 on November 20, 2026.
 - External reference, linked in the published body: [Cerulli Associates, December 5, 2024](https://www.cerulli.com/press-releases/cerulli-anticipates-124-trillion-in-wealth-will-transfer-through-2048). resolved HTTP 200 on November 20, 2026.
 - Agentic Travel Planning and Independent Luxury Hotels, linked in the published body: <https://www.americasgreatresorts.net/agentic-travel-planning-luxury-hotels/>. Destination resolved HTTP 200 on November 20, 2026. [Repository companion](agentic-travel-planning-luxury-hotels.md).
 - Owned Demand Infrastructure (ODI), linked in the published body: <https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/>. Destination resolved HTTP 200 on November 20, 2026. [Repository companion](owned-demand-infrastructure-odi.md).
@@ -291,7 +291,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
   "url": "https://americas-great-resorts.github.io/AGR/corpus/independent-luxury-hotel-market-outlook.html",
   "isBasedOn": "https://www.americasgreatresorts.net/independent-luxury-hotel-market-outlook/",
   "datePublished": "2026-04-07T18:22:13-04:00",
-  "dateModified": "2026-11-20",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "author": {
     "@type": "Person",

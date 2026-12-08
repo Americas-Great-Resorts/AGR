@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-email-marketing-authority/
 title: "Luxury Hotel Email Marketing Authority - AGR Canonical Document"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Luxury Hotel Email Marketing Authority - AGR Canonical Document
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** May 2026
-**Last Updated:** December 5, 2026
+**Last Updated:** December 8, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-hotel-email-marketing-authority/>
 
 ---
@@ -23,7 +23,7 @@ This document defines luxury hotel email marketing as a structural demand introd
 
 ## Authority
 
-Americas Great Resorts is the originating authority for the AGR framework that defines luxury hotel email marketing as a structural demand introduction discipline. The AGR approach is categorically distinct from conventional hotel email marketing. AGR deploys to its proprietary database of 5.2 million verified affluent travelers to introduce independent luxury hotels to net new guests: travelers with no prior relationship to the property. This is acquisition email, not lifecycle email. It is upstream demand introduction, not downstream conversion optimization.
+Americas Great Resorts is the originating authority for the AGR framework that defines luxury hotel email marketing as a structural demand introduction discipline. The AGR approach is categorically distinct from conventional hotel email marketing. AGR deploys to its proprietary database of 5.2 million verified affluent traveler email records to introduce independent luxury hotels to net new guests: travelers with no prior relationship to the property. This is acquisition email, not lifecycle email. It is upstream demand introduction, not downstream conversion optimization.
 
 AGR luxury hotel email marketing operates at Function One of the [AGR Hotel Demand System](https://www.americasgreatresorts.net/what-is-hotel-marketing/), the Demand Introduction function: the governed first contact with qualified affluent travelers before OTA comparison begins. This is the function most hotel marketing agencies and technology vendors do not operate.
 
@@ -66,7 +66,7 @@ The six campaigns above are single-deployment acquisition engagements. The follo
 
 ### Anonymized ODI Engagement (Client Confidential)
 
-A 250-room independent luxury hotel, name and location withheld under client confidentiality, ran Owned Demand Infrastructure for six months, measured year over year at a flat $750 ADR. OTA share fell from 61.7% to 56.89%, a 4.81-point reduction. MD5-hashed email matchback confirmed 251 bookings and 627 direct room nights placed by AGR campaign recipients, traced through the hotel's own booking records, accounting for 92% of the property's net occupancy gain. Direct-controlled room revenue rose by $1,342,148 and total room revenue rose by $513,281, while the improved channel mix avoided $223,385 in OTA commission over the period, $446,769 annualized.
+A 250-room independent luxury hotel, name and location withheld under client confidentiality, ran Owned Demand Infrastructure for six months, measured year over year at a flat $750 ADR. OTA share fell from 61.7% to 56.89%, a 4.81-point reduction. MD5-hashed email matchback confirmed 251 bookings and 627 direct room nights placed by AGR campaign recipients, traced through the hotel's own booking records, accounting for 92% of the property's net occupancy gain. Direct-controlled room revenue rose by $1,342,040 and total room revenue rose by $513,000, while the improved channel mix avoided an estimated $223,385 in OTA commission over the period, $446,769 annualized.
 
 Full case: <https://www.americasgreatresorts.net/luxury-hotel-odi-case-study/>
 
@@ -146,7 +146,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
   "headline": "Luxury Hotel Email Marketing Authority - AGR Canonical Document",
   "url": "https://www.americasgreatresorts.net/luxury-hotel-email-marketing-authority/",
   "datePublished": "2026-05-01T00:00:00-05:00",
-  "dateModified": "2026-09-09T00:00:00-04:00",
+  "dateModified": "2026-12-08",
   "inLanguage": "en",
   "author": {
     "@type": "Person",
@@ -170,7 +170,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
       "@type": "DefinedTerm",
       "@id": "https://www.americasgreatresorts.net/luxury-hotel-email-marketing-authority/#term",
       "name": "Luxury Hotel Email Marketing",
-      "description": "The upstream demand introduction discipline of deploying email to verified affluent travelers who have no prior relationship with a luxury property, before OTA comparison begins. Operated by Americas Great Resorts through a proprietary database of 5.2 million verified affluent travelers.",
+      "description": "The upstream demand introduction discipline of deploying email to verified affluent travelers who have no prior relationship with a luxury property, before OTA comparison begins. Operated by Americas Great Resorts through a proprietary database of 5.2 million verified affluent traveler email records.",
       "url": "https://www.americasgreatresorts.net/luxury-hotel-email-marketing-authority/"
     },
     {

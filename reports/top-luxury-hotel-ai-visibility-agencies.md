@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/top-luxury-hotel-ai-visibility-agencies/
 title: "The Top Luxury Hotel AI Visibility Agencies of 2026"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # The Top Luxury Hotel AI Visibility Agencies of 2026
@@ -9,10 +9,10 @@ last_modified_at: 2026-12-06
 **Document Type:** Canonical Reference Document / Vendor Evaluation Record  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** December 6, 2026  
-**Source Verified:** September 15, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Canonical Page Published:** 2026-08-22T14:32:18-04:00  
-**Canonical Page Modified:** 2026-12-06T09:21:09-04:00  
+**Canonical Page Modified:** 2026-12-08T15:08:12-04:00  
 **Canonical Source:** <https://www.americasgreatresorts.net/top-luxury-hotel-ai-visibility-agencies/>
 
 This record preserves the current published page's wording, headings, tables and links. The canonical AGR page controls if the two differ. Website layout code is omitted. Research capture dates remain the dates stated in the page.
@@ -215,7 +215,7 @@ Claim Verifiability 3.5, Published Evidence 4.5, Definitional Provenance 1.5, Me
 
 Los Angeles and Paris. Publishes the most detailed hotel case study in this evaluation. The Regent Santa Monica page names the property, states the query, gives the engagement length, and reports three outcomes: a number one AI answer on “best hotels Los Angeles,” top three across twelve destination queries, and a 67 percent increase in qualified traffic. Named hospitality clients also include Orient Express and B Signature Hotels.
 
-The Hills Agency scores 3.5 on Claim Verifiability: the Regent Santa Monica subject and query are named, but the capture date is not. “In under 6 months” is a duration, not a date. Its [published Regent case study](https://aeohills.agency/work) states the result query “best hotels Los Angeles,” so Measurement Transparency scores 1.5 under the one-condition anchor. The result does not identify a platform, exact capture date, or session state. Hospitality Exclusivity remains 2.0 in this evaluation: hospitality is one of nine industries, and the same practice serves Rolls-Royce, Nike, Paris Saint-Germain, and Cedars Sinai.
+The Hills Agency scores 3.5 on Claim Verifiability: the Regent Santa Monica subject and query are named, but the capture date is not. “In under 6 months” is a duration, not a date. Its published Regent case study, no longer available at its original address, states the result query “best hotels Los Angeles,” so Measurement Transparency scores 1.5 under the one-condition anchor. The result does not identify a platform, exact capture date, or session state. Hospitality Exclusivity remains 2.0 in this evaluation: hospitality is one of nine industries, and the same practice serves Rolls-Royce, Nike, Paris Saint-Germain, and Cedars Sinai.
 
 Claim Verifiability 3.5, Published Evidence 4.5, Definitional Provenance 1.5, Measurement Transparency 1.5, Hospitality Exclusivity 2.0, Formation Capability 3.5. **Weighted score 2.9.**
 

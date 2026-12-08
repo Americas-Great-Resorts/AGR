@@ -1,7 +1,7 @@
 ---
 title: "AI Hotel Recommendations: Same Leaders, Changing Lists"
 description: "AGR repeated 100 hotel questions across 4 AI engines five weeks later. Compare persistent hotel visibility, changing lineups and same-day variation."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/
 ---
 
@@ -11,11 +11,11 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 2, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** November 26, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Fieldwork:** September 27 and November 2, 2026  
 **Canonical Page Published:** 2026-11-02T15:47:20-04:00  
-**Canonical Page Modified:** 2026-11-26T21:15:22-04:00  
+**Canonical Page Modified:** 2026-12-08T15:05:38-04:00  
 **Version:** 1.2  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/>  
 **Repository Path:** `reports/ai-hotel-recommendations-five-weeks-later.md`
@@ -300,7 +300,7 @@ The [September 10-destination study](https://www.americasgreatresorts.net/ai-hot
 
 The [AGR Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/) examines a separate July 29, 2026 6-market collection. Its 824 recommendation slots should not be pooled with this follow-up or treated as the same measurement.
 
-[The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/) asked the same 100 questions again on November 11, 2026, three times each on ChatGPT, Google AI Mode and Gemini. Copilot was not included. Of the 899 answers that named a hotel, 536 did not link to any hotel’s own website, and 4 of the 10 September destination leaders held their position.
+[The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/) asked the same 100 questions again on November 11, 2026, three times each on ChatGPT, Google AI Mode and Gemini. Copilot was not included. Of the 899 answers that named a hotel, 534 did not link to any hotel’s own website, and 4 of the 10 September destination leaders held their position.
 
 **Publisher disclosure.** AGR provides hotel marketing and AI visibility services.
 
@@ -346,7 +346,7 @@ Paul, Andrew. "Does AI Recommend the Same Hotels Five Weeks Later?" Americas Gre
   "url": "https://americas-great-resorts.github.io/AGR/reports/ai-hotel-recommendations-five-weeks-later.html",
   "isBasedOn": "https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/",
   "datePublished": "2026-11-02T15:47:20-04:00",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "temporalCoverage": "2026-09-27/2026-11-02",
   "author": {

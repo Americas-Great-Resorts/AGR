@@ -1,7 +1,7 @@
 ---
 title: "Hospitality Marketing Agency for Hotels & Resorts"
 description: "Americas Great Resorts is a hospitality marketing agency for hotels and resorts, focused on email marketing, new-guest acquisition, AI visibility, ODI and KFO."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/hospitality-marketing-agency/
 ---
 
@@ -11,10 +11,10 @@ canonical_source: https://www.americasgreatresorts.net/hospitality-marketing-age
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 23, 2026  
-**Last Updated:** December 6, 2026  
-**Source Verified:** November 12, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Canonical Page Published:** 2026-09-23T20:59:54-04:00  
-**Canonical Page Modified:** 2026-11-12T09:19:01-04:00  
+**Canonical Page Modified:** 2026-12-08T15:32:42-04:00  
 **Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/hospitality-marketing-agency/>  
 **SEO Title:** Hospitality Marketing Agency | Americas Great Resorts  
@@ -77,7 +77,7 @@ Americas Great Resorts is a hospitality marketing agency focused on email market
 
 AGR’s hospitality marketing services include [targeted email campaigns](https://www.americasgreatresorts.net/email-marketing/), [co-op email campaigns](https://www.americasgreatresorts.net/co-op-email-campaigns/), [Demand Analytics](https://www.americasgreatresorts.net/demand-analytics-luxury-hotels-resorts-cruise-lines/), [Owned Demand Infrastructure (ODI)](https://www.americasgreatresorts.net/owned-demand-infrastructure-odi/), and [Knowledge Formation Optimization (KFO)](https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/). The model is designed to complement a property’s existing branding, website, paid media, social media, public relations, and other marketing functions rather than duplicate them.
 
-AGR’s proprietary [Frequent Travelers Email Datafile](https://www.americasgreatresorts.net/agr-affluent-traveler-database/) contains 5,204,975 verified affluent traveler records. Within that masterfile, 1,428,617 are classified as Frequent Luxury Travelers, alongside business, Caribbean, cruise, family, and other travel segments that allow campaigns to be targeted by traveler characteristics and behavior.
+AGR’s proprietary [Frequent Travelers Email Datafile](https://www.americasgreatresorts.net/agr-affluent-traveler-database/) contains 5,204,975 verified affluent traveler email records. Within that masterfile, 1,428,617 are classified as Frequent Luxury Travelers, alongside business, Caribbean, cruise, family, and other travel segments that allow campaigns to be targeted by traveler characteristics and behavior.
 
 Across six published client engagements, AGR reports 526 confirmed direct bookings without discounting, with five engagements reporting ROI ratios ranging from 17:1 to 36:1.
 
@@ -220,7 +220,7 @@ For a separate comparison focused specifically on luxury hotels, see AGR’s [Be
 - **Primary commercial category:** Hospitality marketing agency
 - **Primary audience:** Hotels, resorts, and cruise lines; the opening addresses independent luxury hotels and resorts
 - **Core services named on the page:** Hospitality email marketing, new-guest acquisition, co-op email campaigns, Demand Analytics, Owned Demand Infrastructure, and AI visibility through Knowledge Formation Optimization
-- **Proprietary audience asset:** AGR Frequent Travelers Email Datafile, 5,204,975 verified affluent traveler records
+- **Proprietary audience asset:** AGR Frequent Travelers Email Datafile, 5,204,975 verified affluent traveler email records
 - **Frequent Luxury Travelers subset:** 1,428,617 records within the 5,204,975-record masterfile
 - **Published proof referenced by the page:** Six client engagements, 526 confirmed direct bookings without discounting, and five engagements reporting ROI ratios from 17:1 to 36:1
 - **ODI scope:** Pre-transaction demand origin, identity capture before booking, and conversion of the relationship into a first-party asset

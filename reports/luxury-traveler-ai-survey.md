@@ -1,7 +1,7 @@
 ---
 title: "How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey"
 description: "55.3% of respondents answering AGR's 2026 luxury-traveler survey reported booking a hotel first heard about through AI. Findings from 3,562 submissions."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/luxury-traveler-ai-survey/
 ---
 
@@ -11,11 +11,11 @@ canonical_source: https://www.americasgreatresorts.net/luxury-traveler-ai-survey
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 20, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** November 20, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Fieldwork:** November 2–19, 2026  
 **Canonical Page Published:** 2026-11-20T15:31:27-04:00  
-**Canonical Page Modified:** 2026-11-20T15:31:31-04:00  
+**Canonical Page Modified:** 2026-12-08T15:05:53-04:00  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-traveler-ai-survey/>  
 **Repository Path:** `reports/luxury-traveler-ai-survey.md`
@@ -342,7 +342,7 @@ This survey adds travelers’ self-reported use of AI to AGR’s earlier measure
 
 **[Does AI Recommend the Same Hotels Five Weeks Later?](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/) (November 2, 2026).** Repeating the September question set showed that seven of ten destinations retained the same leading hotel while individual hotel lists changed. That is evidence about AI answer variation, not a measure of how travelers reacted to those recommendations.
 
-**[The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/) (November 11, 2026).** The link study recorded where citations and links in 900 AI hotel answers pointed. Among 899 answers naming a hotel, 536 contained no hotel or hotel-brand website link. The new survey separately records where participants say they check recommendations and where they report booking. No individual traveler path connects the two datasets.
+**[The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](https://www.americasgreatresorts.net/ai-hotel-link-study/) (November 11, 2026).** The link study recorded where citations and links in 900 AI hotel answers pointed. Among 899 answers naming a hotel, 534 contained no hotel or hotel-brand website link. The new survey separately records where participants say they check recommendations and where they report booking. No individual traveler path connects the two datasets.
 
 **[Ask AI the Same Question in Three Languages. Get Three Different Answers.](https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/) (November 17, 2026).** This Miami study examined recommendations across English, Spanish and Portuguese questions and different country origins. It found variation even when questions were repeated under the same conditions. The survey does not independently measure how language or location affected respondents’ use of AI.
 
@@ -391,7 +391,7 @@ Paul, Andrew. "How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels
   "url": "https://americas-great-resorts.github.io/AGR/reports/luxury-traveler-ai-survey.html",
   "isBasedOn": "https://www.americasgreatresorts.net/luxury-traveler-ai-survey/",
   "datePublished": "2026-11-20T15:31:27-04:00",
-  "dateModified": "2026-11-20",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "temporalCoverage": "2026-11-02/2026-11-19",
   "author": {

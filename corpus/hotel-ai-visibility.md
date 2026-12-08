@@ -1,6 +1,6 @@
 ---
 title: "AI Visibility for Hotels: How to Check Yours and What to Fix"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility/
 ---
 
@@ -10,9 +10,9 @@ canonical_source: https://www.americasgreatresorts.net/hotel-ai-visibility/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** 2026-05-28  
-**Last Updated:** December 6, 2026  
-**Source Verified:** December 6, 2026  
-**Canonical Page Modified:** 2026-11-23T20:59:56-04:00  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
+**Canonical Page Modified:** 2026-12-08T15:05:50-04:00  
 **Canonical Source:** <https://www.americasgreatresorts.net/hotel-ai-visibility/>  
 **Repository Path:** `corpus/hotel-ai-visibility.md`
 
@@ -72,7 +72,7 @@ In AGR’s July 29, 2026 capture, **23 hotels received half of 824 recommendatio
 
 ### Many answers named hotels without linking to an official hotel site
 
-In AGR’s November 11, 2026 study, ChatGPT, Google AI Mode, and Gemini produced 900 answers. Of the 899 answers that named a hotel, **536 (59.6%) had no hotel or hotel-brand website link anywhere in the answer**. Counting formal citations alone, **705 of 899 (78.4%) had no hotel or hotel-brand website citation**. AGR counted at the answer level. An answer with an official-site link could still omit official links for other hotels it named. The study did not measure clicks or bookings. [AGR AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/)
+In AGR’s November 11, 2026 study, ChatGPT, Google AI Mode, and Gemini produced 900 answers. Of the 899 answers that named a hotel, **534 (59.4%) had no hotel or hotel-brand website link anywhere in the answer**. Counting formal citations alone, **704 of 899 (78.3%) had no hotel or hotel-brand website citation**. AGR counted at the answer level. An answer with an official-site link could still omit official links for other hotels it named. The study did not measure clicks or bookings. [AGR AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/)
 
 In the saved Google AI Mode data, **1,303 of 1,309 hotel cards** had a hotel website in the website field. In the separate link field, 794 pointed to Google and 515 were blank. None pointed to a hotel website. Hotel-site links also appeared in answer text. The study did not verify how each saved link rendered on screen. Record the destinations you can open in your own test. [AGR AI Hotel Link Study](https://www.americasgreatresorts.net/ai-hotel-link-study/)
 

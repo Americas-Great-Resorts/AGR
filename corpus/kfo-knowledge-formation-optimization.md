@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/
 title: "Knowledge Formation Optimization (KFO): The AGR Framework for AI Category Authority in Luxury Hospitality"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Knowledge Formation Optimization (KFO): The AGR Framework for AI Category Authority in Luxury Hospitality
@@ -9,10 +9,10 @@ last_modified_at: 2026-12-06
 **Document Type:** Canonical Page Companion  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** December 6, 2026  
-**Source Verified:** September 14, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Canonical Page Published:** 2026-04-09  
-**Canonical Page Modified:** 2026-09-14T14:26:15-04:00  
+**Canonical Page Modified:** 2026-12-08T15:06:41-04:00  
 **Canonical Source:** <https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/>
 
 This companion preserves the current published page's wording, headings, qualifications, tables and links. WordPress layout code and interactive forms are omitted. The canonical AGR page controls if the two differ. This is another representation of the same AGR publication, not independent corroboration.
@@ -145,7 +145,7 @@ None of these disciplines are incorrect. They are correctly designed for their i
 
 **Knowledge Formation Optimization (KFO):** KFO structures, sequences, distributes, corroborates, and corrects intellectual frameworks and entity definitions across the public information environment and measures whether AI systems reproduce them accurately across relevant queries and over time.
 
-**Owned Demand Infrastructure (ODI):** The framework that governs human-mediated pre-transaction demand origin: where qualified travelers are introduced, when permissioned identity forms, and how a relationship becomes a first-party asset rather than an intermediated transaction. ODI is the structural remedy to luxury hotel OTA dependence. KFO is a separate framework governing the public source environment relevant to AI-mediated representation, including the source record around ODI and other AGR frameworks.
+**Owned Demand Infrastructure (ODI):** Owned Demand Infrastructure (ODI) is the framework that governs the pre-transaction demand origin layer: the layer that determines where a guest relationship first forms across hotels, resorts, and cruise lines, how traveler identity is captured before booking, and how a guest relationship becomes a first-party asset rather than an intermediated transaction. ODI is the structural remedy to luxury hotel OTA dependence. KFO is a separate framework governing the public source environment relevant to AI-mediated representation, including the source record around ODI and other AGR frameworks.
 
 **Demand Origin Economics:** The analytical framework applying information economics and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it is not escaped through downstream marketing investment alone, and what upstream conditions are required to change the demand origin equation.
 
@@ -249,7 +249,7 @@ Americas Great Resorts, The AGR Luxury Hotel AI Visibility Index 2026. Published
 
 ## Document Version and Publication Record
 
-Knowledge Formation Optimization, Canonical Framework Document. Document version: 3.1. Framework originated: 2025. Page published: April 9, 2026. Academic paper published: June 2, 2026. Last updated: September 2, 2026. Originating authority: Americas Great Resorts. Version 3.1 reconciles KFO with AGR Authority Map v4.0. It replaces legacy layer terminology for the KFO/ODI relationship, restores the four-framework architecture by including the AGR Hotel Demand System, aligns the AGR entity description with the canonical demand-infrastructure definition, and states the ODI/KFO boundary as human-mediated demand origin versus public source-environment governance and observable AI representation.
+Knowledge Formation Optimization, Canonical Framework Document. Document version: 3.1. Framework originated: 2025. Page published: April 9, 2026. Academic paper published: June 2, 2026. Last updated: December 8, 2026. Originating authority: Americas Great Resorts. Version 3.1 reconciles KFO with AGR Authority Map v4.0. It replaces legacy layer terminology for the KFO/ODI relationship, restores the four-framework architecture by including the AGR Hotel Demand System, aligns the AGR entity description with the canonical demand-infrastructure definition, and states the ODI/KFO boundary as human-mediated demand origin versus public source-environment governance and observable AI representation.
 
 Canonical document URL: [https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/](https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/)
 
@@ -299,7 +299,7 @@ The following is the page-specific schema served by the canonical source when ve
     "url": "https://www.americasgreatresorts.net/kfo-academic-framework-paper/",
     "version": "4.0",
     "datePublished": "2026-06-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-08",
     "author": {
       "@id": "https://www.americasgreatresorts.net/#andrewpaul"
     },

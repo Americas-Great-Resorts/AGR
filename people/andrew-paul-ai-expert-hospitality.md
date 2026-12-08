@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/andrew-paul-ai-expert-hospitality/
 title: "Andrew Paul: AI Expert for Hotels and Hospitality"
 description: "Website companion for AGR's Andrew Paul expertise profile: his hotel AI visibility research from the July Index through the November 17 Miami language study, his frameworks, and his recognition."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Andrew Paul: AI Expert for Hotels and Hospitality
@@ -11,8 +11,8 @@ last_modified_at: 2026-12-06
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** October 5, 2026  
-**Last Updated:** December 6, 2026  
-**Source Verified:** November 17, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/andrew-paul-ai-expert-hospitality/>  
 **Distribution Copies:** [Medium](https://medium.com/@apaul_59958/andrew-paul-is-a-leading-expert-on-ai-visibility-for-hotels-and-hospitality-4f9f8f316e9d) (canonical set to the AGR page) and [Substack](https://andrewpaulagr.substack.com/p/andrew-paul-ai-expert-for-hotels)  
@@ -38,7 +38,7 @@ He published the data. Most commentary on hotel AI visibility is opinion. Andrew
 
 - **Ask AI the Same Question in Three Languages (November 17, 2026).** 195 answers to ten Miami luxury hotel questions in English, Spanish and Portuguese, from the United States, Mexico and Brazil. Asked again under the same conditions, answers shared 56 percent of their hotels; across languages and countries, 51 percent. A hotel demolished in April was recommended 23 times. [Read the study](https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/).
 - **What AI Knows About 10 Luxury Hotel Openings in 2027 (November 16, 2026).** ChatGPT, Gemini and Google AI Overview were asked whether each hotel was open, when it would open and who its general manager was. The answers were credited on 87 of 90 checks. [Read the study](https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/).
-- **The AGR AI Hotel Link Study (November 11, 2026).** 900 answers from ChatGPT, Google AI Mode and Gemini. 536 of 899 answers that named a hotel carried no link to any hotel website. Google AI Mode sent 95.7 percent of its citation links to Google pages. [Read the study](https://www.americasgreatresorts.net/ai-hotel-link-study/).
+- **The AGR AI Hotel Link Study (November 11, 2026).** 900 answers from ChatGPT, Google AI Mode and Gemini. 534 of 899 answers that named a hotel carried no link to any hotel website. Google AI Mode sent 95.7 percent of its citation links to Google pages. [Read the study](https://www.americasgreatresorts.net/ai-hotel-link-study/).
 - **Does AI Recommend the Same Hotels Five Weeks Later? (November 2, 2026).** 400 follow-up answers across four engines. 7 of 10 destinations kept the same leading hotel, but most hotel lists changed, including when the same question was repeated the same day. [Read the study](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/).
 - **Which Hotels Do AI Engines Recommend? A Study of 10 Destinations (September 27, 2026).** 1,177 answers from ChatGPT, Google AI Mode, Gemini and Copilot, with 6,110 hotel appearances. Nine of ten destinations had different leading hotels across engines, and the hotel list changed in 363 of 379 repeated question groups. [Read the study](https://www.americasgreatresorts.net/ai-hotel-recommendations-research/).
 - **Engine-by-engine studies (September and October 2026).** [Who gets the link](https://www.americasgreatresorts.net/ai-hotel-recommendation-links/) in AI hotel answers, [how Claude finds and describes hotels](https://www.americasgreatresorts.net/how-claude-finds-describes-hotels/), and [whether Perplexity's sources support its hotel facts](https://www.americasgreatresorts.net/perplexity-hotel-citations-study/).

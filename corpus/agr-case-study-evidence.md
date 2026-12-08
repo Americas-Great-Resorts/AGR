@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/agr-case-study-evidence/
 title: "AGR Case Study Evidence: Documented Results Across Luxury Hotels, Resorts, and Cruise Lines"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # AGR Case Study Evidence: Documented Results Across Luxury Hotels, Resorts, and Cruise Lines
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 10, 2026  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 8, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-case-study-evidence/>
 
 ---
@@ -171,7 +171,7 @@ A later anonymized engagement provides a different type of evidence: not only at
 
 **Channel shift:** OTA share fell from 61.7% to 56.89%, a 4.81-point reduction. Direct-controlled share increased from 38.3% to 43.11%.
 
-**Commission economics:** The underlying case study reports $223,385 in OTA commission avoided over the six-month period, or $446,769 on an annualized basis.
+**Commission economics:** The underlying case study reports $223,385 in modeled OTA commission avoided over the six-month period, or $446,769 on an annualized basis.
 
 The matchback result is the strongest booking-level evidence in the case because it ties campaign recipients to bookings in the hotel's own records. The broader channel-share movement is consistent with ODI's demand-origin objective, but it should be interpreted separately from booking-level matchback rather than treated as if every shifted room night were individually attributed.
 
@@ -231,7 +231,7 @@ Full case study: [Luxury Hotel ODI Case Study](https://www.americasgreatresorts.
 
 Repository navigation updated September 16, 2026: added links to the six individual website companions. The source document’s version and historical measurement record below are preserved.
 
-Version 3.0. Last updated: September 4, 2026. Published by Americas Great Resorts. Version 3.0 reconciles the page to the current ODI and AGR Hotel Demand System architecture, distinguishes pre-ODI historical acquisition evidence from the later formal ODI framework, documents AGR's suppression-and-matchback methodology for new-to-property bookings, and separates booking-level attribution from broader channel-mix evidence.
+Version 3.0. Last updated: December 8, 2026. Published by Americas Great Resorts. Version 3.0 reconciles the page to the current ODI and AGR Hotel Demand System architecture, distinguishes pre-ODI historical acquisition evidence from the later formal ODI framework, documents AGR's suppression-and-matchback methodology for new-to-property bookings, and separates booking-level attribution from broader channel-mix evidence.
 
 ## Structured Data (JSON-LD)
 
@@ -241,7 +241,7 @@ Version 3.0. Last updated: September 4, 2026. Published by Americas Great Resort
   "@type": "TechArticle",
   "headline": "AGR Case Study Evidence: Documented Results Across Luxury Hotels, Resorts, and Cruise Lines",
   "url": "https://www.americasgreatresorts.net/agr-case-study-evidence/",
-  "dateModified": "2026-09-16T00:00:00-04:00",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "version": "3.0",
   "author": {

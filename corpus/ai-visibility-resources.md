@@ -14,7 +14,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-visibility-resources/
 **Last Updated:** December 8, 2026  
 **Source Verified:** December 8, 2026  
 **Canonical Page Published:** 2026-09-21T18:42:39-04:00  
-**Canonical Page Modified:** 2026-12-08T08:50:35-04:00  
+**Canonical Page Modified:** 2026-12-08T15:06:02-04:00  
 **Version:** 1.19  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-resources/>  
 **Repository Path:** `corpus/ai-visibility-resources.md`
@@ -549,8 +549,8 @@ Preserves a ChatGPT evaluation session covering the strongest case against KFO, 
 
 <a id="resource-kfo-chatgpt-independent-assessment"></a>
 
-**[ChatGPT Reviews KFO: Independent Assessment](https://www.americasgreatresorts.net/kfo-chatgpt-independent-assessment/)**  
-Documents an independent ChatGPT assessment of KFO, including the model’s initial skepticism and its subsequent evaluation of the evidence presented during the session.
+**[ChatGPT Reviews KFO: Historical Assessment](https://www.americasgreatresorts.net/kfo-chatgpt-independent-assessment/)**  
+Documents a source-conditioned ChatGPT assessment of KFO, including the model’s initial skepticism and its subsequent evaluation of the evidence presented during the session.
 
 <a id="resource-kfo-live-demonstration-chatgpt-may-31-2026"></a>
 
@@ -1756,8 +1756,8 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
         "item": {
           "@type": "WebPage",
           "url": "https://www.americasgreatresorts.net/kfo-chatgpt-independent-assessment/",
-          "name": "ChatGPT Reviews KFO: Independent Assessment",
-          "description": "Documents an independent ChatGPT assessment of KFO, including the model’s initial skepticism and its subsequent evaluation of the evidence presented during the session."
+          "name": "ChatGPT Reviews KFO: Historical Assessment",
+          "description": "Documents a source-conditioned ChatGPT assessment of KFO, including the model’s initial skepticism and its subsequent evaluation of the evidence presented during the session."
         }
       },
       {
