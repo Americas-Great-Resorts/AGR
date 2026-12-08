@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-index/
 title: "The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Edition:** 2026, published July 29, 2026  
-**Version:** 1.4  
-**Last Updated:** December 5, 2026  
+**Version:** 1.5  
+**Last Updated:** December 8, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-index/>  
 **PDF Edition:** <https://www.americasgreatresorts.net/ai-visibility-index-2026.pdf>  
 
@@ -343,7 +343,7 @@ The September 27, 2026 [Which Hotels Do AI Engines Recommend? A Study of 10 Dest
 
 **Five-week follow-up.** On November 2, 2026, AGR repeated the September study's 100 questions across 4 AI engines. 7 of 10 destinations retained the same leading hotel, while individual recommendation lists frequently differed. [Does AI Recommend the Same Hotels Five Weeks Later?](ai-hotel-recommendations-five-weeks-later.md) compares those results with September's baseline and same-day variation. This follow-up belongs to the September research series, separate from the July Index; its counts should not be pooled with the Index. [Canonical follow-up report](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/). The canonical Index page added this cross-reference on November 2, 2026; the Index figures, fieldwork dates and methodology are unchanged.
 
-**Link study.** On November 11, 2026, AGR asked the September study's 100 questions again, three times each on ChatGPT, Google AI Mode and Gemini. Of the 899 answers that named a hotel, 536 did not link to any hotel's own website. [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](ai-hotel-link-study.md) measures where those answers sent travelers. It belongs to the September research series, separate from the July Index; its counts should not be pooled with the Index. [Canonical study page](https://www.americasgreatresorts.net/ai-hotel-link-study/). The canonical Index page added this cross-reference on November 11, 2026; the Index figures, fieldwork dates and methodology are unchanged.
+**Link study.** On November 11, 2026, AGR asked the September study's 100 questions again, three times each on ChatGPT, Google AI Mode and Gemini. Of the 899 answers that named a hotel, 534 did not link to any hotel's own website (536 before the link study's December 1, 2026 scoring correction; the canonical Index page was corrected December 8, 2026). [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](ai-hotel-link-study.md) measures where those answers sent travelers. It belongs to the September research series, separate from the July Index; its counts should not be pooled with the Index. [Canonical study page](https://www.americasgreatresorts.net/ai-hotel-link-study/). The canonical Index page added this cross-reference on November 11, 2026; the Index figures, fieldwork dates and methodology are unchanged.
 
 **Hotel openings study.** On November 16, 2026, AGR asked ChatGPT, Gemini and Google AI Overview one identical question about each of ten luxury hotels opening or reopening in 2027: whether it was open, when it was scheduled to open, and who its general manager was. The answers received credit on 87 of 90 checks. [What AI Knows About 10 Luxury Hotel Openings in 2027](ai-luxury-hotel-openings-2027.md) reports each hotel's published record next to what each platform said. It is a standalone study, separate from the July Index and the September research series. [Canonical study page](https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/).
 
@@ -352,6 +352,8 @@ The September 27, 2026 [Which Hotels Do AI Engines Recommend? A Study of 10 Dest
 **Language study.** On November 17, 2026, AGR asked ten Miami luxury hotel questions in English and Spanish from the United States, Spanish from Mexico and Portuguese from Brazil, across ChatGPT, Gemini, Google AI Mode and Google AI Overview. On two questions asked three times in every group, answers shared 56 percent of their hotels within the same language and origin and 51 percent across them. [Ask AI the Same Question in Three Languages. Get Three Different Answers.](ai-hotel-recommendations-by-language.md) reports the results. It is a standalone study, separate from the July Index and the September research series. [Canonical study page](https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/). The canonical Index page added this cross-reference on November 17, 2026; the Index figures, fieldwork dates and methodology are unchanged.
 
 **Mandarin Oriental, Miami follow-up, November 17, 2026.** In the November 17, 2026 language study, which asked a different set of Miami questions in English, Spanish and Portuguese, Mandarin Oriental, Miami was recommended in 23 answers by Gemini, ChatGPT and Google AI Overview, 219 days after demolition. The later study used a different protocol and does not change what the July 29 answers said. The canonical Index page added this follow-up to its demolished-hotel section on November 17, 2026; the Index figures, fieldwork dates and methodology are unchanged.
+
+**Hotel news study.** On December 7, 2026, AGR tested whether 47 recent luxury hotel news events, including closures, reopenings, rebrands and new restaurants, reached ChatGPT, Gemini and Google AI Mode. The engines gave the news in 130 of 141 direct answers and 115 of 141 trip-planning answers. ChatGPT planned stays at The Plaza and The Little Nell during their announced closures. [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](ai-hotel-news-study.md) reports the results. It is a standalone study, separate from the July Index and the September research series. [Canonical study page](https://www.americasgreatresorts.net/ai-hotel-news-study/). The canonical Index page added this cross-reference on December 8, 2026; the Index figures, fieldwork dates and methodology are unchanged.
 
 ---
 
@@ -412,7 +414,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
       "url": "https://www.americasgreatresorts.net/ai-visibility-index/",
       "mainEntityOfPage": "https://www.americasgreatresorts.net/ai-visibility-index/",
       "datePublished": "2026-07-29",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-08",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "author": {"@type": "Person", "name": "Andrew Paul", "jobTitle": "Founder and Managing Director", "sameAs": "https://orcid.org/0009-0007-0281-3266"},

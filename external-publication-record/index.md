@@ -11,7 +11,7 @@ last_modified_at: 2026-12-06
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2026  
-**Last Updated:** December 6, 2026  
+**Last Updated:** December 8, 2026  
 **Canonical Source:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/external-publication-record/index.md>  
 
 ---
@@ -25,6 +25,16 @@ The distributed nature of this corpus - spanning trade publications, structured 
 ODI and KFO are parallel AGR frameworks separated by channel. ODI governs human-mediated demand origin and permissioned relationship formation. KFO addresses the public source environment relevant to AI-mediated representation. Publication across external surfaces can support KFO source-environment work, but it does not make KFO part of ODI or ODI part of KFO.
 
 ---
+
+## December 8 hotel news study
+
+Americas Great Resorts published **AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.** on December 8, 2026. On the night of December 7, 2026, AGR asked ChatGPT, Gemini and Google AI Mode a direct, an open and a trip-planning question about each of 47 news events at 46 upscale and luxury US hotels in 23 markets, published October 13 to December 4, 2026: 141 questions and 423 answers, each scored by hand as current, stale or absent against the published news fact. Direct questions got the new fact in 130 of 141 answers (92%) and trip-planning questions in 115 of 141 (82%); ChatGPT gave it in 31 of 47 trip-planning answers (66%) and planned stays at The Plaza and The Little Nell during their announced closures after giving both closures correctly when asked directly. Openings, closures and date changes were current in 147 of 153 answers (96%); new restaurants, bars and spas appeared in 20 of 54 recommendation answers (37%). Trade press, wire releases and press rooms made up 5% to 6% of cited sources on each engine, and the original news article appeared in 24 of 282 direct and trip-planning answers (9%). Four hotel websites cited in ChatGPT's stale trip-planning answers did not carry the news when checked the same night. The study describes one collection night and does not measure clicks, traffic or bookings or establish why any engine gave a particular answer.
+
+| Publication | Canonical AGR page | Repository companion |
+| --- | --- | --- |
+| AI Knows Your Hotel's News. It Just Doesn't Tell the Guest. | [AGR study](https://www.americasgreatresorts.net/ai-hotel-news-study/) | [Research companion](../reports/ai-hotel-news-study.md) |
+
+The AI Hotel Link Study, What AI Knows About 10 Luxury Hotel Openings in 2027 and the AI Visibility Index were revised the same day to link the study, and the AI Visibility Resource Index lists it under AGR Original Research. This is an AGR-controlled publication and its repository representation, not independent coverage. Repository inventory: 240 Markdown files, comprising 227 content records, eleven folder indexes, the root index and README.
 
 ## December 6 release v1.14
 
@@ -578,6 +588,13 @@ On November 27, 2026, AGR put 304 luxury cruise questions to ChatGPT, Gemini and
 - Canonical publication: <https://www.americasgreatresorts.net/luxury-cruise-outlook-2027/>
 - Repository record: [Research companion](../reports/luxury-cruise-outlook-2027.md)
 
+### AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.
+
+On the night of December 7, 2026, AGR asked ChatGPT, Gemini and Google AI Mode about 47 recent news events at 46 upscale and luxury US hotels: 423 answers. Direct questions got the new fact in 130 of 141 answers (92%) and trip-planning questions in 115 of 141 (82%); ChatGPT planned stays at The Plaza and The Little Nell during their announced closures.
+
+- Canonical publication: <https://www.americasgreatresorts.net/ai-hotel-news-study/>
+- Repository record: [Research companion](../reports/ai-hotel-news-study.md)
+
 ### Ask AI the Same Question in Three Languages. Get Three Different Answers.
 
 On November 17, 2026, AGR asked ten Miami luxury hotel questions in English and Spanish from the United States, Spanish from Mexico and Portuguese from Brazil, across ChatGPT, Gemini, Google AI Mode and Google AI Overview. On two repeated questions, answers shared 56% of their hotels within the same language and origin and 51% across them, and the demolished Mandarin Oriental, Miami was recommended in 23 answers.
@@ -1017,6 +1034,7 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
   * Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets: [Repository companion](../reports/luxury-condo-ai-visibility-study.md)
   * Does AI Recommend the Same South Florida Luxury Condos Two Months Later?: [Repository companion](../reports/south-florida-luxury-condos-two-months-later.md)
   * How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey: [Repository companion](../reports/luxury-traveler-ai-survey.md)
+  * AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.: [Repository companion](../reports/ai-hotel-news-study.md)
   * Luxury Cruise Outlook 2027: Who AI Recommends, and Who Gets the Link: [Repository companion](../reports/luxury-cruise-outlook-2027.md)
   * Ask AI the Same Question in Three Languages. Get Three Different Answers.: [Repository companion](../reports/ai-hotel-recommendations-by-language.md)
   * What AI Knows About 10 Luxury Hotel Openings in 2027: [Repository companion](../reports/ai-luxury-hotel-openings-2027.md)

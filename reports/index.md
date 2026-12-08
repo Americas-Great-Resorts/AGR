@@ -6,6 +6,7 @@ title: "Reports"
 
 - [AGR AI Hotel Link Study Dataset](ai-hotel-link-study-dataset.md)
 - [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](ai-hotel-link-study.md)
+- [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](ai-hotel-news-study.md)
 - [AI Hotel Recommendations: Who Gets the Link?](ai-hotel-recommendation-links.md)
 - [AI Hotel Recommendations in English, Spanish and Portuguese: A Miami Study](ai-hotel-recommendations-by-language.md)
 - [AI Hotel Recommendations: Same Leaders, Changing Lists](ai-hotel-recommendations-five-weeks-later.md)

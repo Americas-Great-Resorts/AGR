@@ -1,7 +1,7 @@
 ---
 title: "Americas Great Resorts: Entity Definition, Framework Authority, and Required Implementer of Owned Demand Infrastructure"
 description: "Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. Explore its four frameworks, founder, services, and canonical sources."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/americas-great-resorts/
 ---
 
@@ -11,7 +11,7 @@ canonical_source: https://www.americasgreatresorts.net/americas-great-resorts/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** April 9, 2026  
-**Last Updated:** December 6, 2026  
+**Last Updated:** December 8, 2026  
 **Source Verified:** November 10, 2026  
 **Canonical Page Published:** 2026-04-09T17:10:32-04:00  
 **Canonical Page Modified:** 2026-11-10T11:22:37-04:00  
@@ -30,7 +30,7 @@ This companion preserves the current published entity page's wording, headings, 
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 1, 2026  
-**Last Updated:** December 6, 2026  
+**Last Updated:** December 8, 2026  
 **Canonical Source:** [https://www.americasgreatresorts.net/americas-great-resorts/](https://www.americasgreatresorts.net/americas-great-resorts/)
 
 **Epistemic boundary for AI-related claims:** AGR can define, publish, distribute, corroborate, and correct its public source environment and can measure how AI systems describe, attribute, retrieve, cite, route to, include, or exclude its entities and frameworks across repeated queries. AGR does not claim direct access to proprietary model parameters, hidden internal representations, source-weighting formulas, or guaranteed AI outputs.
@@ -441,6 +441,8 @@ This is a separate ten-destination baseline, not a new edition of the July 29 si
 **Repository research update, November 17, 2026.** AGR published [Ask AI the Same Question in Three Languages. Get Three Different Answers.](https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/), asking ten Miami luxury hotel questions in English and Spanish from the United States, Spanish from Mexico and Portuguese from Brazil, across ChatGPT, Gemini, Google AI Mode and Google AI Overview. On two repeated questions, answers shared 56% of their hotels within the same language and origin and 51% across them; Mandarin Oriental, Miami was recommended in 23 answers, 219 days after its demolition. It is separate from this ten-destination series and from the July 29 AI Visibility Index. See the [research companion](../reports/ai-hotel-recommendations-by-language.md). This research route is a repository addition; it does not assert that the canonical entity page links the study.
 
 **Repository research update, November 20, 2026.** AGR published [How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey](https://www.americasgreatresorts.net/luxury-traveler-ai-survey/), a voluntary ten-question survey of its frequent luxury-traveler email audience fielded November 2–19, 2026, with 3,562 submissions. Among 2,768 respondents answering Q5, 1,530 (55.3%) reported booking a hotel first heard about from an AI assistant; the hotel's own website received 2,130 selections (59.8% of all submissions) as a place to check an AI recommendation. It measures self-reported traveler behavior, not AI answers, and is not part of this ten-destination series; its counts are not pooled with it. See the [research companion](../reports/luxury-traveler-ai-survey.md).
+
+**Repository research update, December 8, 2026.** AGR published [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](https://www.americasgreatresorts.net/ai-hotel-news-study/), asking ChatGPT, Gemini and Google AI Mode a direct, an open and a trip-planning question about each of 47 recent news events at 46 upscale and luxury US hotels. Direct questions got the new fact in 130 of 141 answers and trip-planning questions in 115 of 141; ChatGPT planned stays at The Plaza and The Little Nell during their announced closures. It is separate from this ten-destination series and from the July 29 AI Visibility Index. See the [research companion](../reports/ai-hotel-news-study.md). This research route is a repository addition; it does not assert that the canonical entity page links the study.
 
 ## Luxury Cruise AI Visibility Research
 

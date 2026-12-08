@@ -1,7 +1,7 @@
 ---
 title: "What AI Knows About 10 Luxury Hotel Openings in 2027"
 description: "We asked ChatGPT, Gemini and Google AI Overview about 10 luxury hotels opening in 2027: status, opening date, GM. 87 of 90 checks matched."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/
 ---
 
@@ -11,12 +11,12 @@ canonical_source: https://www.americasgreatresorts.net/ai-luxury-hotel-openings-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 16, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** November 16, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Fieldwork:** November 16, 2026  
 **Canonical Page Published:** 2026-11-16T10:18:29-04:00  
-**Canonical Page Modified:** 2026-11-16T10:27:27-04:00  
-**Version:** 1.0  
+**Canonical Page Modified:** 2026-12-08T08:42:28-04:00  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/>  
 **Repository Path:** `reports/ai-luxury-hotel-openings-2027.md`
 
@@ -33,6 +33,8 @@ canonical_source: https://www.americasgreatresorts.net/ai-luxury-hotel-openings-
 ## Purpose and Evidence Boundary
 
 This file preserves the published AGR study as a research companion, including its headline figures, Quick Answers, both exhibits, the ten hotel records with each platform's quoted answer and score, interpretation, method, limits and related links. In-page hotel links are rewritten as links to the canonical page. The canonical website page controls if the two differ. This is another representation of the same AGR publication, not independent corroboration.
+
+Version 1.1 resynchronizes this companion with the canonical page as revised December 8, 2026, which added a related-research paragraph linking AGR's December 7, 2026 hotel news study. No scores, exhibits, method or limits changed.
 
 This study is a standalone answer-accuracy test. It is not part of the July 29, 2026 AI Visibility Index or the September ten-destination research series, and its checks should not be pooled with those studies. Answer-level captures are retained internally; this companion publishes the study's findings and quoted excerpts.
 
@@ -413,6 +415,8 @@ In this test, the hotels whose answers were fully correct had a current official
 
 [Knowledge Formation Optimization (KFO)](https://www.americasgreatresorts.net/knowledge-formation-optimization-kfo/) is AGR's approach to maintaining a hotel's verified facts across the trusted sources AI draws on, and to measuring whether AI reproduces them accurately. This test was not designed to measure KFO. To see what AI says about your own property today, run the free [Real-Time AI Visibility Report](https://www.americasgreatresorts.net/ai-visibility-test/). For how AI recommends hotels that are already open, see the [AGR Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/ai-visibility-index/).
 
+For what happens when a guest asks for help planning a stay rather than asking about the news, see [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](https://www.americasgreatresorts.net/ai-hotel-news-study/) AGR's December 7, 2026 study tested 47 luxury hotel news events, including Viceroy Park Avenue, The Ritz-Carlton Bal Harbour, The Knox and Rosewood Calistoga from this test. The engines gave the news in 130 of 141 direct answers and 115 of 141 trip-planning answers.
+
 ## Methodology
 
 ---
@@ -447,6 +451,7 @@ Paul, Andrew. "What AI Knows About 10 Luxury Hotel Openings in 2027." Americas G
 
 - [The AGR Luxury Hotel AI Visibility Index](ai-visibility-index.md): July 29, 2026 six-market study, in which ChatGPT recommended The Ritz-Carlton Bal Harbour, Miami while it was closed for renovation; the Index page links this study.
 - [The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers](ai-hotel-link-study.md): November 11, 2026 study of where AI hotel answers link; it links this study under related work.
+- [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](ai-hotel-news-study.md): December 7, 2026 study of 47 luxury hotel news events, including four hotels from this test; the canonical page links it under AGR services and related research as of December 8, 2026.
 - [Which Hotels Do AI Engines Recommend? A Study of 10 Destinations](ai-hotel-recommendations-research.md): the September 27, 2026 ten-destination baseline.
 - [AI Visibility Report for Hotels and Condo Developments](../corpus/ai-visibility-test.md): AGR's real-time report tool.
 - [AI Visibility, KFO & Hospitality AI Resource Index](../corpus/ai-visibility-resources.md)
@@ -465,7 +470,7 @@ Paul, Andrew. "What AI Knows About 10 Luxury Hotel Openings in 2027." Americas G
   "url": "https://americas-great-resorts.github.io/AGR/reports/ai-luxury-hotel-openings-2027.html",
   "isBasedOn": "https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/",
   "datePublished": "2026-11-16T10:18:29-04:00",
-  "dateModified": "2026-11-16",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "temporalCoverage": "2026-11-16",
   "author": {

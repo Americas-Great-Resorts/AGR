@@ -1,7 +1,7 @@
 ---
 title: "The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers"
 description: "60% of AI answers that named a hotel had no link to any hotel website. AGR study of ChatGPT, Google AI Mode and Gemini across 10 destinations."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study/
 ---
 
@@ -11,12 +11,12 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 11, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** December 1, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Fieldwork:** November 11, 2026  
 **Canonical Page Published:** 2026-11-11T14:51:18-04:00  
-**Canonical Page Modified:** 2026-12-01T23:18:17-04:00  
-**Version:** 1.4  
+**Canonical Page Modified:** 2026-12-08T08:37:03-04:00  
+**Version:** 1.5  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-link-study/>  
 **Structured Findings:** <https://www.americasgreatresorts.net/research-data/ai-hotel-link-study.json>  
 **Answer Dataset:** <https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/> (version 1.0, 900 records; repository companion `reports/ai-hotel-link-study-dataset.md`)  
@@ -44,6 +44,8 @@ Version 1.3 resynchronizes this companion with the canonical page as revised Nov
 
 Version 1.4 resynchronizes this companion with the canonical page as revised December 1, 2026. AGR re-scored the original November 11 captures, clarified how an answer-text link is distinguished from a displayed citation, and released the answer dataset. The revision changes the headline count of answers with no hotel website link from 536 to 534 (59.4%), the count with no hotel website citation from 705 to 704 (78.3%), the answer-text-only gap from 169 to 170 answers, and the Google AI Mode answer-text count from 166 to 160 separately identifiable links (167 of 300 in either location). Citation destination shares change for ChatGPT (publishers and other sites 46.4%, hotel and brand websites 25.7%, OTAs and booking sites 3.7%) and Gemini (publishers and other sites 61.8%, OTAs and booking sites 16.1%), with matching changes to Exhibits 2 through 4, the ChatGPT and Gemini sections, the At a glance list and the suggested short citation. The page adds a Google AI Mode source selection note to the methodology, describes the audited domain classifications, replaces the available-upon-request dataset note with a Dataset and downloads section linking the dataset page and both answer files, and adds a December 1, 2026 revision note. Fieldwork, sample, engines, questions, map pin, hotel card and repeat-consistency results are unchanged.
 
+Version 1.5 resynchronizes this companion with the canonical page as revised December 8, 2026, which added a related-work entry for AGR's December 7, 2026 hotel news study, a December 8 revision note and an updated editorial date. No study results, fieldwork, exhibits, methodology, limitations or conclusions changed.
+
 ## Published Report
 
 <!-- agr:published-article-start -->
@@ -56,7 +58,7 @@ AI assistants increasingly help shape which hotels a traveler considers. This st
 
 **Fieldwork:** November 11, 2026
 
-**Editorial update:** December 1, 2026
+**Editorial update:** December 8, 2026
 
 **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 
@@ -355,6 +357,8 @@ The [AGR Luxury Hotel AI Visibility Index](https://www.americasgreatresorts.net/
 
 On November 16, 2026, AGR asked ChatGPT, Gemini and Google AI Overview one identical question about each of ten luxury hotels opening or reopening in 2027: whether it was open, when it was scheduled to open, and who its general manager was. [What AI Knows About 10 Luxury Hotel Openings in 2027](https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/) found that the answers received credit on 87 of 90 checks against each hotel’s published announcements. It measured answer accuracy, not links, and its data are not pooled with this study.
 
+On December 7, 2026, AGR tested whether 47 recent luxury hotel news events reached ChatGPT, Gemini and Google AI Mode. [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](https://www.americasgreatresorts.net/ai-hotel-news-study/) found that the engines gave the news in 130 of 141 direct answers and 115 of 141 trip-planning answers, and that the original news article appeared in 24 of 282 of those answers. It measured whether answers carried recent hotel news, and its data are not pooled with this study.
+
 **Traveler behavior research, November 20, 2026.** AGR’s [2026 Luxury Traveler AI Survey](https://www.americasgreatresorts.net/luxury-traveler-ai-survey/) examines what travelers report doing after encountering AI in the hotel decision process. Among 2,768 respondents answering Q5, 1,530 (55.3%) reported booking a hotel they first heard about through an AI assistant. Separately, 2,130 of 3,562 survey submissions (59.8%) selected the hotel’s own website as a place to check an AI recommendation. The Link Study measures destinations available in AI-generated answers; the traveler survey measures self-reported discovery, verification, trust and booking behavior. The datasets are independent and do not establish a traced booking journey.
 
 ## How to cite this study
@@ -385,6 +389,8 @@ The AGR AI Hotel Link Study is published by Americas Great Resorts, operating in
 
 **Revision note, December 1, 2026:** AGR re-scored the original captures, clarified how answer-text links are distinguished from citations, and released the answer dataset. The audit revised the headline counts from 536 to 534 answers without a hotel website link and from 705 to 704 without a hotel website citation. It also revised the Google AI Mode answer-text count from 166 to 160 and updated the citation destination shares.
 
+**Revision note, December 8, 2026:** Added a related-work entry for AGR’s December 8, 2026 hotel news study. No study results, fieldwork, exhibits, methodology, limitations, or conclusions were changed.
+
 <!-- agr:published-article-end -->
 
 ## How to Cite
@@ -401,6 +407,7 @@ Dataset: Paul, Andrew. "AGR AI Hotel Link Study Dataset," version 1.0. Americas 
 - [Does AI Recommend the Same Hotels Five Weeks Later?](ai-hotel-recommendations-five-weeks-later.md): the November 2, 2026 four-engine follow-up.
 - [The AGR Luxury Hotel AI Visibility Index](ai-visibility-index.md): separate July 29, 2026 six-market study with a different design and counting method.
 - [What AI Knows About 10 Luxury Hotel Openings in 2027](ai-luxury-hotel-openings-2027.md): November 16, 2026 answer-accuracy study of ten 2027 hotel openings, linked from the canonical page on November 16, 2026.
+- [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](ai-hotel-news-study.md): December 7, 2026 study of whether 47 recent luxury hotel news events reached ChatGPT, Gemini and Google AI Mode answers, linked from the canonical page on December 8, 2026.
 - [How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey](luxury-traveler-ai-survey.md): November 20, 2026 survey of 3,562 voluntary traveler submissions, linked from the canonical page on November 20, 2026. Self-reported traveler data, independent of this study's answer data.
 - [The Invisible Attribution of Zero-Click AI Search in Hospitality](../corpus/zero-click-ai-search-hotel-attribution.md): November 27, 2026 article on why AI-influenced bookings are credited to the last channel, linked from the canonical page on November 27, 2026.
 - [You Won the AI Recommendation. Expedia Won the Click.](../corpus/ai-hotel-link-trap.md): AGR's commercial analysis of the gap between an AI recommendation and the link destination.
@@ -421,7 +428,7 @@ Dataset: Paul, Andrew. "AGR AI Hotel Link Study Dataset," version 1.0. Americas 
   "url": "https://americas-great-resorts.github.io/AGR/reports/ai-hotel-link-study.html",
   "isBasedOn": "https://www.americasgreatresorts.net/ai-hotel-link-study/",
   "datePublished": "2026-11-11T14:51:18-04:00",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "temporalCoverage": "2026-11-11",
   "author": {
