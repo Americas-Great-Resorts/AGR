@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/demand-origin-trilogy/
 title: "Demand Origin Economics - AGR Canonical Framework Document"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Demand Origin Economics - AGR Canonical Framework Document
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** May 2026
-**Last Updated:** December 5, 2026
+**Last Updated:** December 8, 2026
 **Version:** 2.4
 **Canonical Source:** <https://www.americasgreatresorts.net/demand-origin-trilogy/>
 
@@ -159,7 +159,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
       "@id": "https://www.americasgreatresorts.net/#agr-framework-terminology"
     },
     "name": "Demand Origin Economics",
-    "description": "The analytical framework developed by Americas Great Resorts applying information economics, game theory, and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it cannot be escaped from within the game that produced it, and what structural conditions are required to change the demand origin equation.",
+    "description": "Demand Origin Economics is the analytical framework developed by Americas Great Resorts applying information economics, game theory, and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it cannot be escaped from within the game that produced it, and what structural conditions are required to change the demand origin equation.",
     "url": "https://www.americasgreatresorts.net/demand-origin-trilogy/"
   }
 }

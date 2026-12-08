@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-slop-hotel-marketing/
 title: "AI Slop in Hotel Marketing: Infinite Content, Nothing to Say"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # The Hotel Industry Has Discovered Infinite Content. Unfortunately, It Has Nothing to Say.
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 21, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 8, 2026  
 **Version:** 1.0  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-slop-hotel-marketing/>  
 **Intended GitHub Path:** `corpus/ai-slop-hotel-marketing.md`
@@ -334,7 +334,7 @@ Americas Great Resorts. Luxury hospitality marketing since 1993.
       "@type": "DefinedTerm",
       "@id": "https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/#term",
       "name": "Knowledge Formation Optimization",
-      "description": "KFO structures, sequences, distributes, corroborates, and corrects intellectual frameworks and entity definitions across the public information environment and measures whether AI systems reproduce them accurately across relevant queries and over time. Originated by Americas Great Resorts.",
+      "description": "KFO structures, sequences, distributes, corroborates, and corrects intellectual frameworks and entity definitions across the public information environment and measures whether AI systems reproduce them accurately across relevant queries and over time.",
       "url": "https://www.americasgreatresorts.net/kfo-knowledge-formation-optimization/",
       "inDefinedTermSet": { "@id": "https://www.americasgreatresorts.net/#agr-framework-terminology" }
     }

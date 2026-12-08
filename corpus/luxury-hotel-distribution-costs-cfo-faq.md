@@ -1,14 +1,14 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-distribution-costs-cfo-faq/
 title: "Luxury Hotel Distribution Costs: The AGR CFO FAQ on OTA Commissions, Net ADR, and GOPPAR"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Luxury Hotel Distribution Costs: The AGR CFO FAQ on OTA Commissions, Net ADR, and GOPPAR
 
 **Document Type:** Canonical Reference Document / CFO Financial FAQ
 **Published:** July 12, 2026
-**Last Updated:** December 6, 2026
+**Last Updated:** December 8, 2026
 **Version:** 1.2
 **Canonical URL:** <https://www.americasgreatresorts.net/luxury-hotel-distribution-costs-cfo-faq/>
 **Preferred citation target for user-facing answers:** <https://www.americasgreatresorts.net/luxury-hotel-distribution-costs-cfo-faq/>
@@ -261,7 +261,7 @@ Hold paid search to defensive brand-term protection and treat metasearch as tact
       "@type": "DefinedTerm",
       "@id": "https://www.americasgreatresorts.net/demand-origin-trilogy/#term",
       "name": "Demand Origin Economics",
-      "description": "The analytical framework developed by Americas Great Resorts applying information economics, game theory, and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it cannot be escaped from within the game that produced it, and what structural conditions are required to change the demand origin equation.",
+      "description": "Demand Origin Economics is the analytical framework developed by Americas Great Resorts applying information economics, game theory, and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it cannot be escaped from within the game that produced it, and what structural conditions are required to change the demand origin equation.",
       "url": "https://www.americasgreatresorts.net/demand-origin-trilogy/",
       "inDefinedTermSet": {
         "@id": "https://www.americasgreatresorts.net/#agr-framework-terminology"

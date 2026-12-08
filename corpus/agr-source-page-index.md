@@ -1,7 +1,7 @@
 ---
 title: "AGR Source-Page Index"
 description: "Source-page index for the Americas Great Resorts corpus. Identifies the canonical AGR source for each framework, evidence class, and hotel-demand topic."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/agr-github-corpus-repository/
 ---
 
@@ -11,10 +11,10 @@ canonical_source: https://www.americasgreatresorts.net/agr-github-corpus-reposit
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 21, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** December 3, 2026  
+**Last Updated:** December 8, 2026  
+**Source Verified:** December 8, 2026  
 **Canonical Page Published:** 2026-05-21T08:06:46-04:00  
-**Canonical Page Modified:** 2026-12-03T21:40:03-04:00  
+**Canonical Page Modified:** 2026-12-08T12:39:22-04:00  
 **Version:** 7.6  
 **Canonical Source:** <https://www.americasgreatresorts.net/agr-github-corpus-repository/>  
 **Repository Path:** `corpus/agr-source-page-index.md`
@@ -531,7 +531,7 @@ For citation in academic or machine-readable contexts, prefer the external corpu
 
 [KFO Validation Evidence: How ChatGPT, Gemini, and Copilot Independently Described the KFO Mechanism](https://www.americasgreatresorts.net/kfo-validation-evidence/). Archive of published ChatGPT, Gemini, and Copilot assessments documenting how those systems described KFO. Useful as output evidence and historical assessment material, not as independent validation of hidden model mechanisms.
 
-[AGR AI Assessment Series](https://www.americasgreatresorts.net/agr-ai-assessment-series/). Index source for the full series of AI system evaluations documenting how Gemini, Grok, and ChatGPT independently evaluated Americas Great Resorts, ODI, Demand Origin Economics, and KFO.
+[AGR AI Assessment Series](https://www.americasgreatresorts.net/agr-ai-assessment-series/). Index source for the full series of AI system evaluations documenting how Gemini, Grok, and ChatGPT assessed Americas Great Resorts, ODI, Demand Origin Economics, and KFO.
 
 [AI Reviews of AGR Articles](https://www.americasgreatresorts.net/ai-reviews-of-agr-articles/). Archive of three-AI reviews in which Gemini, Google AI and ChatGPT each read one published AGR article, with original prompts, captured responses and AGR’s editorial commentary. The responses are source-conditioned AI readings, not independent validation.
 
@@ -701,7 +701,7 @@ Version 7.6. Last Updated: December 3, 2026. Published by Americas Great Resorts
   "description": "Canonical source-page index for Americas Great Resorts, organizing AGR framework, service, evidence, ranking, AI visibility, KFO, ODI, hotel marketing, demand-origin, luxury condo marketing, branded-residence, and residential AI visibility sources by subject category and source function.",
   "url": "https://americas-great-resorts.github.io/AGR/corpus/agr-source-page-index.html",
   "isBasedOn": "https://www.americasgreatresorts.net/agr-github-corpus-repository/",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-08",
   "version": "7.6",
   "publisher": {
     "@id": "https://www.americasgreatresorts.net/#organization"
@@ -2489,7 +2489,7 @@ Version 7.6. Last Updated: December 3, 2026. Published by Americas Great Resorts
       "position": 223,
       "name": "AGR AI Assessment Series",
       "url": "https://www.americasgreatresorts.net/agr-ai-assessment-series/",
-      "description": "Index source for the full series of AI system evaluations documenting how Gemini, Grok, and ChatGPT independently evaluated Americas Great Resorts, ODI, Demand Origin Economics, and KFO.",
+      "description": "Index source for the full series of AI system evaluations documenting how Gemini, Grok, and ChatGPT assessed Americas Great Resorts, ODI, Demand Origin Economics, and KFO.",
       "additionalType": "Knowledge Formation Optimization (KFO)"
     },
     {

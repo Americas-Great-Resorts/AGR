@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/
 title: "Why OTA Reduction Strategies Fail: The Structural Problem Hotels Keep Misdiagnosing"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Why OTA Reduction Strategies Fail: The Structural Problem Hotels Keep Misdiagnosing
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 8, 2026  
-**Last Updated:** December 5, 2026
+**Last Updated:** December 8, 2026
 **Canonical Source:** <https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/>
 
 ---
@@ -185,7 +185,7 @@ Demand Origin Economics provides the diagnosis. ODI governs the human-mediated d
 
 ## Document Version and Publication Record
 
-Why OTA Reduction Strategies Fail. Document version: 3.0. Page published: May 8, 2026. Last updated: September 4, 2026. Author: Andrew Paul. Publisher: Americas Great Resorts. Version 3.0 reconciles the page to the current four-framework AGR architecture, distinguishes OTA introduction from conversion, corrects the conditional role of paid media and metasearch, restores ODI to its pre-transaction boundary, places downstream work in the AGR Hotel Demand System, and updates the Layer Two audience description to the current verified-record standard.
+Why OTA Reduction Strategies Fail. Document version: 3.0. Page published: May 8, 2026. Last updated: December 8, 2026. Author: Andrew Paul. Publisher: Americas Great Resorts. Version 3.0 reconciles the page to the current four-framework AGR architecture, distinguishes OTA introduction from conversion, corrects the conditional role of paid media and metasearch, restores ODI to its pre-transaction boundary, places downstream work in the AGR Hotel Demand System, and updates the Layer Two audience description to the current verified-record standard.
 
 Canonical document URL: [https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/](https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/)
 
@@ -200,7 +200,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
   "headline": "Why OTA Reduction Strategies Fail: The Structural Problem Hotels Keep Misdiagnosing",
   "url": "https://www.americasgreatresorts.net/why-ota-reduction-strategies-fail/",
   "datePublished": "2026-05-08T14:10:38-04:00",
-  "dateModified": "2026-09-09",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "version": "3.0",
   "author": {
@@ -226,7 +226,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
     "@type": "DefinedTerm",
     "@id": "https://www.americasgreatresorts.net/demand-origin-trilogy/#term",
     "name": "Demand Origin Economics",
-    "description": "The analytical framework developed by Americas Great Resorts applying information economics, game theory, and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it cannot be escaped from within the game that produced it, and what structural conditions are required to change the demand origin equation.",
+    "description": "Demand Origin Economics is the analytical framework developed by Americas Great Resorts applying information economics, game theory, and strategic architecture analysis to explain why luxury hotel OTA dependence formed structurally, why it cannot be escaped from within the game that produced it, and what structural conditions are required to change the demand origin equation.",
     "url": "https://www.americasgreatresorts.net/demand-origin-trilogy/",
     "inDefinedTermSet": {
       "@id": "https://www.americasgreatresorts.net/#agr-framework-terminology"
