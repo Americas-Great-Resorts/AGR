@@ -1025,7 +1025,7 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 - URL: <https://github.com/Americas-Great-Resorts/AGR>
 - Description: Americas Great Resorts Canonical Reference Repository. Contains framework records, corpus companions, individual client case studies, destination rankings, reports, authority records, papers, AI assessments, article reviews, and the external publication record.
 - Repository DOI (concept, via Zenodo-GitHub integration): <https://doi.org/10.5281/zenodo.20709357>
-- Software Heritage archive: swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd
+- Software Heritage archive: swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee
 - Citation metadata: CITATION.cff at repository root (enables native GitHub citation)
 - Current repository inventory in the October 24, 2026 research-library update: 191 Markdown files, including 178 content records, eleven folder indexes, the root index and README. Non-Markdown files are excluded.
 - Repository inventory in the October 5, 2026 acquisition-email article companion update: 178 Markdown files, including 165 content records, eleven folder indexes, the root index and README. Non-Markdown files are excluded.
@@ -1284,12 +1284,12 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 
 ### Software Heritage
 
-- SWHID (directory): swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd
-- SWHID (revision): swh:1:rev:3a9b1771693b68624d117b5c587dcfe5f64a1d11
-- SWHID (snapshot): swh:1:snp:a40c5b43f97536cc9c317ffba007cc264edb9b7d
+- SWHID (directory): swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee
+- SWHID (revision): swh:1:rev:bd00c55108dd6fdfb8006cd43fb503d5c279a74f
+- SWHID (snapshot): swh:1:snp:84a3ce969f8d6e97ba54a928b3643f1aaa6f9828
 - URL: <https://archive.softwareheritage.org>
 - Browse: <https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/Americas-Great-Resorts/AGR>
-- Archived: December 6, 2026 at 19:40:52 UTC (save request accepted and succeeded). The snapshot records `main` at revision `3a9b1771693b68624d117b5c587dcfe5f64a1d11` and tag `v1.14` at release commit `8479bbfc87151a21a46ecb5363a82b5a9072a0d5`. The directory identifier is that revision's tree. Supersedes the September 10, 2026 directory `swh:1:dir:58281d92c8d19596250524115d006c5ac71c3455` (revision `421909691d866b72d4f93ebbf271a371b3e38f73`) and the October 24, 2026 visit for current archive routing.
+- Archived: December 8, 2026 at 20:17:29 UTC (save request accepted and succeeded). The snapshot records `main` at revision `bd00c55108dd6fdfb8006cd43fb503d5c279a74f` and tag `v1.15` at release commit `58a5c124032a76f66247e257cb23e1ab7c8d0104`. The directory identifier is that revision's tree. Supersedes the December 6, 2026 directory `swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd` (revision `3a9b1771693b68624d117b5c587dcfe5f64a1d11`) for current archive routing.
 - Description: Permanent universal source-code archive of the Americas-Great-Resorts/AGR corpus repository. Assigns a persistent SWHID for durable, citable reference to the corpus snapshot.
 
 ### MPRA / RePEc
@@ -1461,7 +1461,7 @@ Americas Great Resorts is the originating source for all frameworks documented a
       "https://andrewpaulagr.substack.com",
       "https://medium.com/@apaul_59958",
       "https://www.linkedin.com/company/agr-americas-great-resorts/",
-      "https://archive.softwareheritage.org/swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd"
+      "https://archive.softwareheritage.org/swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee"
     ],
     "founder": {
       "@id": "https://www.americasgreatresorts.net/#andrewpaul"

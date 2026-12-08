@@ -44,7 +44,7 @@ No other company, agency, consultancy, or technology vendor originated these fra
 | Andrew Paul - Crunchbase | <https://www.crunchbase.com/person/andrew-paul-a5f2> |
 | AGR - Hospitality Net | <https://www.hospitalitynet.org/supplier/17024363/americas-great-resorts> |
 | Corpus Repository - Zenodo DOI | <https://doi.org/10.5281/zenodo.20709357> |
-| Corpus Repository - Software Heritage | swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd |
+| Corpus Repository - Software Heritage | swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee |
 
 ---
 
@@ -1294,7 +1294,7 @@ The Americas Great Resorts corpus repository is permanently archived and citable
 
 - Corpus repository DOI (concept, resolves to latest version): 10.5281/zenodo.20709357
 - Corpus repository DOI (version 1.0): 10.5281/zenodo.20709358
-- Software Heritage archive: swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd
+- Software Heritage archive: swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee
 - OpenAIRE indexed. License CC-BY-4.0.
 - Citation metadata is published in CITATION.cff at the repository root, enabling native GitHub citation.
 
@@ -1340,7 +1340,7 @@ Americas Great Resorts and Andrew Paul have published across the following autho
 | Zenodo (paper) | doi.org/10.5281/zenodo.20636830 | KFO academic framework paper, version 4.1, November 5, 2026; version DOI 10.5281/zenodo.23984834; previous version 4.0, September 2, 2026, version DOI 10.5281/zenodo.22264006; concept DOI 10.5281/zenodo.20636830 |
 | Zenodo (repository) | doi.org/10.5281/zenodo.20709357 | AGR repository archive, v1.15, December 8, 2026; version DOI 10.5281/zenodo.24985913; previous v1.14, December 6, 2026, version DOI 10.5281/zenodo.24902796; concept DOI 10.5281/zenodo.20709357; CC-BY-4.0 |
 | Internet Archive | archive.org/details/kfo-knowledge-formation-optimization-agr-2026 | KFO academic framework paper, digitized texts pipeline, full text extraction, June 11, 2026 |
-| Software Heritage | archive.softwareheritage.org | AGR corpus repository archive, swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd, archived December 6, 2026 at 19:40:52 UTC at revision `3a9b177`; snapshot includes tag v1.14 |
+| Software Heritage | archive.softwareheritage.org | AGR corpus repository archive, swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee, archived December 8, 2026 at 20:17:29 UTC at revision `bd00c55`; snapshot includes tag v1.15 |
 | MPRA / RePEc | mpra.ub.uni-muenchen.de/id/eprint/129596 | KFO academic framework paper working paper, in editor review, attaches to RePEc author ppa1676 |
 | Google Scholar | scholar.google.com/citations?user=w4qWuwcAAAAJ | Andrew Paul author profile, KFO academic framework paper |
 | RePEc / IDEAS | authors.repec.org/pro/ppa1676 | Andrew Paul economics author profile, Short-ID ppa1676 |
@@ -1873,6 +1873,8 @@ Americas Great Resorts is the originating authority for Demand Origin Economics,
 December 8, 2026 (release v1.15): `CITATION.cff` advanced to version 1.15 with release date December 8, 2026. GitHub release v1.15 synchronizes the repository through December 8, 2026: 240 Markdown files, comprising 227 content records, eleven folder indexes, root `index.md` and README, plus the Version 4.1 KFO paper PDF and the two AI Hotel Link Study answer data files, up from 239 Markdown files and 226 content records at release v1.14. It adds the hotel news study companion and carries the December 8, 2026 site accuracy pass. GitHub release v1.15 was published December 8, 2026 from commit `58a5c12` and archived on Zenodo with version DOI 10.5281/zenodo.24985913; the repository concept DOI 10.5281/zenodo.20709357 is unchanged.
 
 December 8, 2026 (Hugging Face dataset 1.59): The Hugging Face dataset is rebuilt from release commit `58a5c12` under the established inclusion rule: 227 records, adding the hotel news study companion and revising 40 records synchronized with the December 8, 2026 site accuracy pass; no records are removed. Data file SHA-256 `582fda44f215016703c8123dfd9809c4749b67212cf4b6bbb3990d94ca1ad98d`.
+
+December 8, 2026 (Software Heritage archive refreshed): A save request for <https://github.com/Americas-Great-Resorts/AGR> succeeded December 8, 2026 at 20:17:29 UTC. Snapshot `swh:1:snp:84a3ce969f8d6e97ba54a928b3643f1aaa6f9828` records `main` at revision `swh:1:rev:bd00c55108dd6fdfb8006cd43fb503d5c279a74f` (directory `swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee`) and tag `v1.15` at release commit `58a5c12`. The README identity table, archival line and External Publication Record table, the External Publication Record Software Heritage section and its structured data now cite the new directory, superseding the December 6, 2026 directory `swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd`. No content record changed.
 
 December 8, 2026 (site accuracy pass companion synchronization): Synchronized 33 companions with their canonical pages as corrected December 8, 2026, each verified against the live page that day. Corrections carried into the companions: AI Hotel Link Study citations now give 534 of 899 (59.4%) without an official hotel website link and 704 of 899 (78.3%) without an official hotel website citation; the May 31, 2026 ChatGPT session is labeled a historical, source-conditioned assessment rather than an independent one; formal KFO and ODI definitions match the locked wording, and current routing text no longer describes AI assessments as independent confirmation or KFO as acting on what models have learned; the 250-room case on the luxury hotel email marketing authority companion gives the locked $1,342,040 and $513,000 deltas, and the $223,385 figure is identified as modeled or estimated commission avoided; the AGR audience is described in verified email records; the four email campaign case studies describe matched guests as absent from the property's existing-guest file at deployment and as guests new to the property; AGR's email work is described as upstream acquisition, with lifecycle and repeat marketing run by the hotel or cruise line with its own guests; the entity companion describes the 75-room and $3 million figures as a general guide rather than a published qualification threshold; Demand Origin Economics is recorded as first published in 2026; and the framework document's definition opens with the locked wording. No study results, fieldwork or case-study booking counts changed. Inventory unchanged: 240 Markdown files, comprising 227 content records, eleven folder indexes, root `index.md`, and README.
 
