@@ -1,7 +1,7 @@
 ---
 title: "Casavole’s Plan for a Private Oceanfront Club in Delray Beach"
 description: "Casavole plans an invitation-based oceanfront club in Delray Beach with 300 founding members, a 40-suite hotel, and spaces shared by members and guests."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 canonical_source: https://www.americasgreatresorts.net/casavole-private-club-delray-beach/
 ---
 
@@ -11,12 +11,12 @@ canonical_source: https://www.americasgreatresorts.net/casavole-private-club-del
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** December 3, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 8, 2026  
 **Source Verified:** December 3, 2026  
 **Canonical Page Published:** 2026-12-03T12:13:33-04:00  
 **Canonical Page Modified:** 2026-12-03T12:13:37-04:00  
 **SEO Title:** Casavole’s Plan for a Private Oceanfront Club in Delray Beach  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/casavole-private-club-delray-beach/>  
 **Repository Path:** `corpus/casavole-private-club-delray-beach.md`
 
@@ -83,9 +83,11 @@ Paul, Andrew. "Casavole’s Plan for a Private Oceanfront Club in Delray Beach."
 
 - Published article: <https://www.americasgreatresorts.net/casavole-private-club-delray-beach/>
 - Casavole official website, linked in the published body: <https://www.casavolehotel.com/>
+- Casavole Club official website: <https://www.casavoleclub.com/>
+- Casavole official Substack post, "Casavole: Oceanfront Hotel and Private Club in Delray Beach" (December 8, 2026): <https://casavole.substack.com/p/casavole-oceanfront-hotel-and-private>
 - [Americas Great Resorts entity and framework record](americas-great-resorts.md).
 
-The Casavole website resolved HTTP 200 on December 3, 2026.
+The Casavole website resolved HTTP 200 on December 3, 2026. The Casavole Club website and the Casavole Substack post resolved on December 8, 2026.
 
 ## Entity Context
 
@@ -103,7 +105,7 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
   "url": "https://americas-great-resorts.github.io/AGR/corpus/casavole-private-club-delray-beach.html",
   "isBasedOn": "https://www.americasgreatresorts.net/casavole-private-club-delray-beach/",
   "datePublished": "2026-12-03T12:13:33-04:00",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-08",
   "inLanguage": "en-US",
   "author": {
     "@type": "Person",
@@ -120,7 +122,9 @@ Americas Great Resorts is a luxury hospitality demand infrastructure and luxury 
     {"@type": "Place", "name": "Delray Beach, Florida"}
   ],
   "citation": [
-    "https://www.casavolehotel.com/"
+    "https://www.casavolehotel.com/",
+    "https://www.casavoleclub.com/",
+    "https://casavole.substack.com/p/casavole-oceanfront-hotel-and-private"
   ]
 }
 ```
