@@ -1,7 +1,7 @@
 ---
 title: "AI Hotel Recommendations in English, Spanish and Portuguese: A Miami Study"
 description: "AGR asked ChatGPT, Gemini and Google's AI for Miami's best luxury hotels in English, Spanish and Portuguese. The lists didn't match, and a demolished hotel kept appearing."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/
 ---
 
@@ -11,11 +11,11 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 17, 2026  
-**Last Updated:** December 5, 2026  
-**Source Verified:** November 26, 2026  
+**Last Updated:** December 9, 2026  
+**Source Verified:** December 9, 2026  
 **Fieldwork:** November 17, 2026  
-**Canonical Page Modified:** 2026-11-26T21:17:33-04:00  
-**Version:** 1.1  
+**Canonical Page Modified:** 2026-12-09T16:03:12-04:00  
+**Version:** 1.2  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/>  
 **Repository Path:** `reports/ai-hotel-recommendations-by-language.md`
 
@@ -31,7 +31,7 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-
 
 ## Purpose and Evidence Boundary
 
-This file preserves the published AGR study as a research companion, including its headline figures, Quick Answers, all five exhibits, interpretation, method, limits, prior work and citation guidance. Version 1.1 adds the Related analysis paragraph the canonical page added on November 26, 2026 under What this means for a luxury hotel, linking The Velvet Rope Problem; no finding, exhibit or method text changed. Exhibit 2, a bar chart on the canonical page, is reproduced as a table of the same values; Exhibit 3, a timeline graphic, is reproduced as a dated list. The canonical website page controls if the two differ. This is another representation of the same AGR publication, not independent corroboration.
+This file preserves the published AGR study as a research companion, including its headline figures, Quick Answers, all five exhibits, interpretation, method, limits, prior work and citation guidance. Version 1.1 adds the Related analysis paragraph the canonical page added on November 26, 2026 under What this means for a luxury hotel, linking The Velvet Rope Problem; no finding, exhibit or method text changed. Version 1.2 adds the December 9 follow-up paragraph the canonical page added on December 9, 2026 under Prior work, linking AGR's Mexico language study and its Spanish edition; no finding, exhibit or method text changed. Exhibit 2, a bar chart on the canonical page, is reproduced as a table of the same values; Exhibit 3, a timeline graphic, is reproduced as a dated list. The canonical website page controls if the two differ. This is another representation of the same AGR publication, not independent corroboration.
 
 This study is a standalone language-and-origin study. It is not part of the July 29, 2026 AI Visibility Index or the September ten-destination research series, and its counts should not be pooled with those studies. The capture dataset and scoring ledger are retained by AGR and available on request; this companion publishes the study's findings.
 
@@ -286,6 +286,8 @@ AGR’s [July 15, 2026 Miami capture](https://www.americasgreatresorts.net/best-
 
 AGR’s September 27, 2026 study, [Which Hotels Do AI Engines Recommend? A Study of 10 Destinations](https://www.americasgreatresorts.net/ai-hotel-recommendations-research/), used three repetitions per question and engine, and its [five-week follow-up](https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/) compared lists over time. [What AI Knows About 10 Luxury Hotel Openings in 2027](https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/), captured November 16, 2026, recorded how the engines described The Ritz-Carlton Bal Harbour, Miami when asked about it directly. These studies used different protocols and are not pooled with this dataset.
 
+**December 9 follow-up:** AGR’s December 9, 2026 study, [Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.](https://www.americasgreatresorts.net/ai-mexico-hotels-english-spanish/), took the language test to six Mexico destinations: Cancún, Riviera Maya, Tulum, Los Cabos, Punta Mita and Mexico City. It asked ChatGPT, Gemini, Google AI Mode, Bing’s AI search and Meta AI 30 luxury hotel questions in English from the US, Spanish from the US and Spanish from Mexico, in two runs, for 900 answers. The same question asked twice the same way shared 64 percent of its hotels. English and Spanish answers shared 56 percent, with the largest gap on Bing’s AI search. As in Miami, asking from Mexico changed the cited sources more than the hotels. A [Spanish version](https://www.americasgreatresorts.net/hoteles-lujo-mexico-ia-ingles-espanol/) of the study is also published. The two studies used different protocols and are not pooled.
+
 ## How to cite this study
 
 ---
@@ -317,6 +319,7 @@ Paul, Andrew. "Ask AI the Same Question in Three Languages. Get Three Different 
 - [AI Visibility, KFO & Hospitality AI Resource Index](../corpus/ai-visibility-resources.md)
 - [Americas Great Resorts](../corpus/americas-great-resorts.md): publisher and entity record.
 - [The Velvet Rope Problem: What Happens to Luxury When Everyone Has the Same Concierge?](../corpus/velvet-rope-problem-ai-luxury-hotels.md): November 26, 2026 AGR opinion article linked from the canonical page; an argument that cites this study's Mandarin Oriental and overlap figures, not additional data.
+- [Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.](ai-mexico-hotels-english-spanish.md): December 9, 2026 Mexico language study across six destinations and five AI engines, linked from this study's prior work as of December 9, 2026, with its [Spanish edition](hoteles-lujo-mexico-ia-ingles-espanol.md). Not pooled with this study.
 
 ## Companion Structured Data
 
@@ -332,7 +335,7 @@ Paul, Andrew. "Ask AI the Same Question in Three Languages. Get Three Different 
   "url": "https://americas-great-resorts.github.io/AGR/reports/ai-hotel-recommendations-by-language.html",
   "isBasedOn": "https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/",
   "datePublished": "2026-11-17",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-09",
   "inLanguage": "en-US",
   "temporalCoverage": "2026-11-17",
   "spatialCoverage": "Miami, Florida",
@@ -349,7 +352,8 @@ Paul, Andrew. "Ask AI the Same Question in Three Languages. Get Three Different 
     "https://www.americasgreatresorts.net/ai-hotel-recommendations-research/",
     "https://www.americasgreatresorts.net/ai-hotel-recommendations-five-weeks-later/",
     "https://www.americasgreatresorts.net/ai-luxury-hotel-openings-2027/",
-    "https://www.americasgreatresorts.net/velvet-rope-problem-ai-luxury-hotels/"
+    "https://www.americasgreatresorts.net/velvet-rope-problem-ai-luxury-hotels/",
+    "https://www.americasgreatresorts.net/ai-mexico-hotels-english-spanish/"
   ],
   "about": [
     {"@type": "Thing", "name": "AI hotel recommendations"},

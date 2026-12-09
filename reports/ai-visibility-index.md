@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-index/
 title: "The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology"
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-08
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Edition:** 2026, published July 29, 2026  
-**Version:** 1.5  
-**Last Updated:** December 8, 2026  
+**Version:** 1.6  
+**Last Updated:** December 9, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-index/>  
 **PDF Edition:** <https://www.americasgreatresorts.net/ai-visibility-index-2026.pdf>  
 
@@ -355,6 +355,8 @@ The September 27, 2026 [Which Hotels Do AI Engines Recommend? A Study of 10 Dest
 
 **Hotel news study.** On December 7, 2026, AGR tested whether 47 recent luxury hotel news events, including closures, reopenings, rebrands and new restaurants, reached ChatGPT, Gemini and Google AI Mode. The engines gave the news in 130 of 141 direct answers and 115 of 141 trip-planning answers. ChatGPT planned stays at The Plaza and The Little Nell during their announced closures. [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](ai-hotel-news-study.md) reports the results. It is a standalone study, separate from the July Index and the September research series. [Canonical study page](https://www.americasgreatresorts.net/ai-hotel-news-study/). The canonical Index page added this cross-reference on December 8, 2026; the Index figures, fieldwork dates and methodology are unchanged.
 
+**Mexico language study.** On December 9, 2026, AGR asked ChatGPT, Gemini, Google AI Mode, Bing's AI search and Meta AI 30 luxury hotel questions about Cancún, Riviera Maya, Tulum, Los Cabos, Punta Mita and Mexico City, in English from the US, Spanish from the US and Spanish from Mexico, in two runs, for 900 answers. The same question asked twice the same way shared 64 percent of its hotels. English and Spanish answers shared 56 percent, with the largest gap on Bing's AI search. Spanish answers from Mexico and the US named similar hotels but cited different sources. [Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.](ai-mexico-hotels-english-spanish.md) reports the results, with a [Spanish edition](hoteles-lujo-mexico-ia-ingles-espanol.md) for readers in Mexico. It is a standalone study, separate from the July Index and the September research series. [Canonical study page](https://www.americasgreatresorts.net/ai-mexico-hotels-english-spanish/). The canonical Index page added this cross-reference on December 9, 2026; the Index figures, fieldwork dates and methodology are unchanged.
+
 ---
 
 ## Related Technical-Adoption Analysis
@@ -414,7 +416,7 @@ Americas Great Resorts. Luxury hospitality demand infrastructure since 1993.
       "url": "https://www.americasgreatresorts.net/ai-visibility-index/",
       "mainEntityOfPage": "https://www.americasgreatresorts.net/ai-visibility-index/",
       "datePublished": "2026-07-29",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-09",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "author": {"@type": "Person", "name": "Andrew Paul", "jobTitle": "Founder and Managing Director", "sameAs": "https://orcid.org/0009-0007-0281-3266"},

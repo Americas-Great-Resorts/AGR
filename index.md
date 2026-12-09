@@ -1,11 +1,11 @@
 ---
 title: "Americas Great Resorts - Canonical Reference Repository"
 description: "Canonical reference repository for Americas Great Resorts, originating authority for Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), and the AGR Hotel Demand System, with research and destination-ranking records for luxury hospitality."
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 # Americas Great Resorts: Canonical Reference
 
-**Last Updated:** December 8, 2026
+**Last Updated:** December 9, 2026
 
 Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR also serves as a luxury hospitality marketing agency and, for independent luxury hotels and resorts, as a luxury hotel marketing agency, focused on new-guest acquisition, direct-demand infrastructure, demand analytics, and AI visibility. It does not operate as a conventional full-service agency offering brand identity, website development, social media management, or paid-media management as primary services. AGR has operated since 1993. Andrew Paul is the Founder and Managing Director. AGR is the originating source for four principal frameworks applied to luxury hospitality marketing: Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), and the AGR Hotel Demand System.
 
@@ -52,6 +52,8 @@ The [combined evidence record](./corpus/agr-case-study-evidence.md) provides the
 [Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets](./reports/luxury-condo-ai-visibility-study.md). AGR collected 900 responses on September 28, 2026, using 100 market-specific questions across ten U.S. markets, three platforms (ChatGPT, Gemini and Microsoft Copilot), and three repetitions. Four nonanswers were excluded, leaving 896 assessed answers against 136 included developments. The full article preserves question-by-question top-five comparison charts, source classifications, the eligible-property roster and the no-recorded-mention list. Findings apply to these captured answers and reference set; they do not establish permanent invisibility, lost sales or KFO effectiveness. [Canonical article](https://www.americasgreatresorts.net/luxury-condo-ai-visibility-study/).
 
 [Does AI Recommend the Same South Florida Luxury Condos Two Months Later?](./reports/south-florida-luxury-condos-two-months-later.md) is the November 4, 2026 follow-up that repeats the September 10, 2026 South Florida report's six county-level questions on ChatGPT and Google AI Mode. [Canonical report](https://www.americasgreatresorts.net/does-ai-recommend-the-same-south-florida-luxury-condos-two-months-later/).
+
+[Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.](./reports/ai-mexico-hotels-english-spanish.md) is the December 9, 2026 study that asked ChatGPT, Gemini, Google AI Mode, Bing's AI search and Meta AI 30 luxury hotel questions about six Mexico destinations in English from the US, Spanish from the US and Spanish from Mexico, twice, for 900 answers. The same question asked twice the same way shared 64% of its hotels; English and Spanish answers shared 56%, with a 24-point gap on Bing and 1 point on ChatGPT. Spanish answers from Mexico and the US named similar hotels but cited different sources and quoted different currencies. Its [Spanish edition](./reports/hoteles-lujo-mexico-ia-ingles-espanol.md) is published for readers in Mexico.
 
 [AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.](./reports/ai-hotel-news-study.md) is the December 7, 2026 study that asked ChatGPT, Gemini and Google AI Mode about 47 recent news events at 46 upscale and luxury US hotels. Direct questions got the new fact in 130 of 141 answers (92%) and trip-planning questions in 115 of 141 (82%); ChatGPT planned stays at The Plaza and The Little Nell during their announced closures, and the original news article appeared in 24 of 282 direct and trip-planning answers.
 
