@@ -26,6 +26,10 @@ ODI and KFO are parallel AGR frameworks separated by channel. ODI governs human-
 
 ---
 
+## December 9 release v1.16
+
+GitHub release v1.16 synchronizes the repository through December 9, 2026: 242 Markdown files, comprising 229 content records, eleven folder indexes, the root index and README, plus the Version 4.1 PDF and the two AI Hotel Link Study answer data files, up from 240 Markdown files at release v1.15. It adds the companions of **Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.** and its Spanish edition, synchronizes the Miami language study, AI Visibility Index and AI Visibility Resource Index companions, and carries the Zenodo Record lines of the 21 research studies deposited December 9, 2026. Research results and case-study booking counts are unchanged. GitHub release v1.16 was published December 9, 2026 from commit `87c5513` and archived on Zenodo with version DOI 10.5281/zenodo.25033591; the repository concept DOI 10.5281/zenodo.20709357 is unchanged. The Hugging Face corpus dataset, card version 1.62, records the release; its 229-record data file is unchanged from card version 1.61.
+
 ## December 9 Zenodo research study records
 
 On December 9, 2026, Americas Great Resorts deposited 21 of its published AI research studies on Zenodo, each as its own Publication / Report record with its own DOI, by Andrew Paul (ORCID 0009-0007-0281-3266) under CC BY 4.0. Each record holds a PDF capture of the study's canonical page taken December 9, 2026, plus any data file AGR already publishes openly, and links the canonical page and the repository companion. These are AGR-controlled deposits, not independent coverage.
