@@ -1,7 +1,7 @@
 ---
 title: "How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey"
 description: "55.3% of respondents answering AGR's 2026 luxury-traveler survey reported booking a hotel first heard about through AI. Findings from 3,562 submissions."
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 canonical_source: https://www.americasgreatresorts.net/luxury-traveler-ai-survey/
 ---
 
@@ -11,13 +11,14 @@ canonical_source: https://www.americasgreatresorts.net/luxury-traveler-ai-survey
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 20, 2026  
-**Last Updated:** December 8, 2026  
+**Last Updated:** December 9, 2026  
 **Source Verified:** December 8, 2026  
 **Fieldwork:** November 2–19, 2026  
 **Canonical Page Published:** 2026-11-20T15:31:27-04:00  
 **Canonical Page Modified:** 2026-12-08T15:05:53-04:00  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-traveler-ai-survey/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032697](https://doi.org/10.5281/zenodo.25032697), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 **Repository Path:** `reports/luxury-traveler-ai-survey.md`
 
 ## Retrieval Summary

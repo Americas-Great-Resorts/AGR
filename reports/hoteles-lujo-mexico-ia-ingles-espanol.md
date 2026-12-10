@@ -19,8 +19,9 @@ lang: es-MX
 **Fieldwork:** December 9, 2026  
 **Canonical Page Published:** 2026-12-09T15:45:21-04:00  
 **Canonical Page Modified:** 2026-12-09T15:45:25-04:00  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/hoteles-lujo-mexico-ia-ingles-espanol/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032693](https://doi.org/10.5281/zenodo.25032693), published December 9, 2026 under CC BY 4.0: PDF captures of this Spanish edition and of the English canonical page; the record is shared with the English edition  
 **Repository Path:** `reports/hoteles-lujo-mexico-ia-ingles-espanol.md`
 
 ## Resumen para recuperación

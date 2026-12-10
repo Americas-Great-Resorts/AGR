@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/luxury-hotel-ai-recommendation-study/
 title: "The Luxury Hotel AI Recommendation Study: What Predicts Recommendation Frequency?"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # The Luxury Hotel AI Recommendation Study: What Predicts Recommendation Frequency?
@@ -13,8 +13,9 @@ last_modified_at: 2026-12-05
 **Infrastructure Crawl Date:** September 6, 2026  
 **Public-Record Coding Dates:** September 7-8, 2026  
 **Published:** September 8, 2026  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-hotel-ai-recommendation-study/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032677](https://doi.org/10.5281/zenodo.25032677), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 
 ---
 

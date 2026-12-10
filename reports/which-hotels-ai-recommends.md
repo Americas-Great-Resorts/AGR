@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/which-hotels-ai-recommends/
 title: "Which Hotels Do AI Systems Actually Recommend? 824 Recommendations Measured"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Which Hotels Do AI Systems Actually Recommend? 824 Recommendations Measured
@@ -12,8 +12,9 @@ last_modified_at: 2026-12-05
 **Capture Date:** July 29, 2026  
 **Audit Date:** August 18, 2026  
 **Published:** August 18, 2026  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/which-hotels-ai-recommends/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032675](https://doi.org/10.5281/zenodo.25032675), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 
 ---
 

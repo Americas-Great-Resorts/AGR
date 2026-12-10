@@ -1,7 +1,7 @@
 ---
 title: "AI Knows Your Hotel's News. It Just Doesn't Tell the Guest."
 description: "We tested 47 luxury hotel news stories in ChatGPT, Gemini and Google AI Mode. AI knew the news. Guests planning a stay didn't always get it."
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-news-study/
 ---
 
@@ -11,13 +11,14 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-news-study/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** December 8, 2026  
-**Last Updated:** December 8, 2026  
+**Last Updated:** December 9, 2026  
 **Source Verified:** December 8, 2026  
 **Fieldwork:** December 7, 2026  
 **Canonical Page Published:** 2026-12-08T08:17:33-04:00  
 **Canonical Page Modified:** 2026-12-08T08:31:09-04:00  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-news-study/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032708](https://doi.org/10.5281/zenodo.25032708), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 **Repository Path:** `reports/ai-hotel-news-study.md`
 
 ## Retrieval Summary

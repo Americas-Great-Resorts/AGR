@@ -1,7 +1,7 @@
 ---
 title: "South Florida Luxury Condo AI Visibility: 2 Months Later"
 description: "AGR asked ChatGPT and Google AI Mode the same South Florida condo questions 55 days later. None of 17 shortlists matched, and the sales links changed."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 canonical_source: https://www.americasgreatresorts.net/does-ai-recommend-the-same-south-florida-luxury-condos-two-months-later/
 ---
 
@@ -11,13 +11,14 @@ canonical_source: https://www.americasgreatresorts.net/does-ai-recommend-the-sam
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 4, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 9, 2026  
 **Source Verified:** November 4, 2026  
 **Fieldwork:** September 10 and November 4, 2026  
 **Canonical Page Published:** 2026-11-04T12:56:28-04:00  
 **Canonical Page Modified:** 2026-11-04T13:42:22-04:00  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/does-ai-recommend-the-same-south-florida-luxury-condos-two-months-later/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032719](https://doi.org/10.5281/zenodo.25032719), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 **Repository Path:** `reports/south-florida-luxury-condos-two-months-later.md`
 
 ## Retrieval Summary

@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/how-claude-finds-describes-hotels/
 title: "How Claude Finds and Describes Hotels: What 80 Answers Revealed"
 description: "AGR research on 80 Claude hotel answers across six destinations: shortlist changes between repeated questions and how accurately property details were preserved."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # How Claude Finds and Describes Hotels: What 80 Answers Revealed
@@ -11,11 +11,12 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** October 6, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 9, 2026  
 **Fieldwork:** October 6, 2026  
 **Source Verified:** October 11, 2026  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/how-claude-finds-describes-hotels/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032706](https://doi.org/10.5281/zenodo.25032706), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 **Repository Path:** `reports/how-claude-finds-describes-hotels.md`
 
 ## Purpose and Evidence Boundary

@@ -10,9 +10,10 @@ last_modified_at: 2026-12-09
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Edition:** 2026, published July 29, 2026  
-**Version:** 1.6  
+**Version:** 1.7  
 **Last Updated:** December 9, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-index/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032670](https://doi.org/10.5281/zenodo.25032670), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page and the structured findings JSON  
 **PDF Edition:** <https://www.americasgreatresorts.net/ai-visibility-index-2026.pdf>  
 
 ---

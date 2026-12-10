@@ -1,14 +1,14 @@
 ---
 title: "South Florida Luxury Condo AI Visibility Report: Absent, Misrepresented, or Found?"
 description: "An analysis of 27 AI answers documenting omissions, conflicting project details, and misidentified sales channels for South Florida luxury condo developments."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 canonical_source: https://www.americasgreatresorts.net/south-florida-luxury-condo-ai-visibility-report/
 ---
 
 # South Florida Luxury Condo AI Visibility Report: Absent, Misrepresented, or Found?
 
 **Document Type:** Research Reference / Repository Companion  
-**Document Version:** 2.0  
+**Document Version:** 2.1  
 **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Canonical Article Published:** September 10, 2026  
@@ -16,9 +16,10 @@ canonical_source: https://www.americasgreatresorts.net/south-florida-luxury-cond
 **Canonical Page Modified:** 2026-11-04T13:04:39-04:00  
 **Source Verified:** November 4, 2026  
 **Companion Prepared:** September 10, 2026  
-**Companion Updated:** November 4, 2026  
+**Companion Updated:** December 9, 2026  
 **Testing Date:** September 10, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/south-florida-luxury-condo-ai-visibility-report/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032710](https://doi.org/10.5281/zenodo.25032710), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 **Repository Location:** `reports/south-florida-luxury-condo-ai-visibility-report.md`
 
 ## Purpose and source authority

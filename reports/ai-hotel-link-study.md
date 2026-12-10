@@ -1,7 +1,7 @@
 ---
 title: "The AGR AI Hotel Link Study: Where 900 AI Answers Send Travelers"
 description: "59.4% of AI answers that named a hotel had no link to any hotel website. AGR study of ChatGPT, Google AI Mode and Gemini across 10 destinations."
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study/
 ---
 
@@ -11,13 +11,14 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study/
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** November 11, 2026  
-**Last Updated:** December 8, 2026  
+**Last Updated:** December 9, 2026  
 **Source Verified:** December 8, 2026  
 **Fieldwork:** November 11, 2026  
 **Canonical Page Published:** 2026-11-11T14:51:18-04:00  
 **Canonical Page Modified:** 2026-12-08T08:37:03-04:00  
-**Version:** 1.5  
+**Version:** 1.6  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-link-study/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032687](https://doi.org/10.5281/zenodo.25032687), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page, the structured findings JSON and the answer dataset in CSV and JSON  
 **Structured Findings:** <https://www.americasgreatresorts.net/research-data/ai-hotel-link-study.json>  
 **Answer Dataset:** <https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/> (version 1.0, 900 records; repository companion `reports/ai-hotel-link-study-dataset.md`)  
 **Repository Path:** `reports/ai-hotel-link-study.md`

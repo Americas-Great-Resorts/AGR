@@ -1,7 +1,7 @@
 ---
 title: "AGR AI Hotel Link Study Dataset"
 description: "Download AGR’s dataset of 900 hotel answers from ChatGPT, Google AI Mode and Gemini. Explore hotel mentions, official website links and citations in CSV or JSON."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/
 ---
 
@@ -11,14 +11,15 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-link-study-datas
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** December 1, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 9, 2026  
 **Source Verified:** December 1, 2026  
 **Fieldwork:** November 11, 2026  
 **Canonical Page Published:** 2026-12-01T23:19:11-04:00  
 **Canonical Page Modified:** 2026-12-01T23:19:14-04:00  
 **Dataset Version:** 1.0  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-link-study-dataset/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032687](https://doi.org/10.5281/zenodo.25032687), published December 9, 2026 under CC BY 4.0: the dataset's CSV and JSON answer files, deposited in the Zenodo record of The AGR AI Hotel Link Study together with the study PDF and its structured findings JSON  
 **Study:** <https://www.americasgreatresorts.net/ai-hotel-link-study/>  
 **Original Downloads:** <https://www.americasgreatresorts.net/research-data/ai-hotel-link-study-answer-dataset.csv> and <https://www.americasgreatresorts.net/research-data/ai-hotel-link-study-answer-dataset.json>  
 **Repository Copies:** `reports/data/ai-hotel-link-study/`  

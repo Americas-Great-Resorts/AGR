@@ -2,7 +2,7 @@
 canonical_source: https://www.americasgreatresorts.net/luxury-condo-ai-official-sales-channel/
 title: "Does AI Identify Your Luxury Condo Development’s Official Sales Team?"
 description: "Four documented AI sales-channel and website mismatches involving luxury condos, and a short procedure developers can use to check their own project."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Does AI Identify Your Luxury Condo Development’s Official Sales Team?
@@ -11,11 +11,12 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Published:** October 14, 2026  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 9, 2026  
 **Evidence Dates:** September 10, 2026 (South Florida answers); September 28, 2026 (ten-market answers); September 29, 2026 (initial website checks, UTC)  
 **Source Verified:** October 19, 2026  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-condo-ai-official-sales-channel/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032714](https://doi.org/10.5281/zenodo.25032714), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 **Repository Path:** `reports/luxury-condo-ai-official-sales-channel.md`
 
 ## Purpose and Evidence Boundary

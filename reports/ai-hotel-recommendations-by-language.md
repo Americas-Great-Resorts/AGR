@@ -15,8 +15,9 @@ canonical_source: https://www.americasgreatresorts.net/ai-hotel-recommendations-
 **Source Verified:** December 9, 2026  
 **Fieldwork:** November 17, 2026  
 **Canonical Page Modified:** 2026-12-09T16:03:12-04:00  
-**Version:** 1.2  
+**Version:** 1.3  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-hotel-recommendations-by-language/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032691](https://doi.org/10.5281/zenodo.25032691), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 **Repository Path:** `reports/ai-hotel-recommendations-by-language.md`
 
 ## Retrieval Summary

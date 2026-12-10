@@ -16,8 +16,9 @@ canonical_source: https://www.americasgreatresorts.net/ai-mexico-hotels-english-
 **Fieldwork:** December 9, 2026  
 **Canonical Page Published:** 2026-12-09T15:17:55-04:00  
 **Canonical Page Modified:** 2026-12-09T15:48:48-04:00  
-**Version:** 1.0  
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-mexico-hotels-english-spanish/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032693](https://doi.org/10.5281/zenodo.25032693), published December 9, 2026 under CC BY 4.0: PDF captures of this page and of its Spanish edition  
 **Spanish Edition:** <https://www.americasgreatresorts.net/hoteles-lujo-mexico-ia-ingles-espanol/> (repository companion: [`reports/hoteles-lujo-mexico-ia-ingles-espanol.md`](hoteles-lujo-mexico-ia-ingles-espanol.md))  
 **Repository Path:** `reports/ai-mexico-hotels-english-spanish.md`
 

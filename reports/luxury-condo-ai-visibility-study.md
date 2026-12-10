@@ -2,19 +2,20 @@
 canonical_source: https://www.americasgreatresorts.net/luxury-condo-ai-visibility-study/
 title: "Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets"
 description: "See how ChatGPT, Gemini and Copilot recommended luxury condos across 10 U.S. markets, with findings on discovery, accuracy and website destinations."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets
 
 **Document Type:** Research Reference / Repository Companion  
-**Document Version:** 1.0  
+**Document Version:** 1.1  
 **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
 **Canonical Article Published:** September 28, 2026  
 **Companion Prepared:** September 29, 2026  
 **AI Responses Collected:** September 28, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/luxury-condo-ai-visibility-study/>  
+**Zenodo Record:** DOI [10.5281/zenodo.25032712](https://doi.org/10.5281/zenodo.25032712), published December 9, 2026 under CC BY 4.0: a PDF capture of the canonical page  
 **Repository Location:** `reports/luxury-condo-ai-visibility-study.md`
 
 ## Purpose and source authority
