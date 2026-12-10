@@ -1382,7 +1382,7 @@ Americas Great Resorts and Andrew Paul have published across the following autho
 | Crunchbase | crunchbase.com | Company profile |
 | GitHub | github.com/Americas-Great-Resorts/AGR | Canonical reference repository, 240 Markdown files at release v1.15, December 8, 2026: 227 content records, eleven folder index pages, root index.md, and this README; includes the case-studies and destination-rankings document classes |
 | GitLab | gitlab.com/americas-great-resorts1/AGR | Repository mirror; `main` and tag `v1.9` verified September 10, 2026 at GitHub release commit `a665d28c8ed3daa51550a1a60324442d98dc3c53` |
-| Hugging Face | huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus | Structured corpus dataset, 229 content records, dataset card version 1.60; rebuilt December 9, 2026 from the repository content records at commit `d9dbd5b` under the established inclusion rule |
+| Hugging Face | huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus | Structured corpus dataset, 229 content records, dataset card version 1.61; rebuilt December 9, 2026 from the repository content records at commit `69eccd3` under the established inclusion rule |
 | Zenodo (paper) | doi.org/10.5281/zenodo.20636830 | KFO academic framework paper, version 4.1, November 5, 2026; version DOI 10.5281/zenodo.23984834; previous version 4.0, September 2, 2026, version DOI 10.5281/zenodo.22264006; concept DOI 10.5281/zenodo.20636830 |
 | Zenodo (repository) | doi.org/10.5281/zenodo.20709357 | AGR repository archive, v1.15, December 8, 2026; version DOI 10.5281/zenodo.24985913; previous v1.14, December 6, 2026, version DOI 10.5281/zenodo.24902796; concept DOI 10.5281/zenodo.20709357; CC-BY-4.0 |
 | Zenodo (research studies) | zenodo.org | 21 AGR research studies deposited December 9, 2026 as individual report records with their own DOIs (10.5281/zenodo.25032670 through 10.5281/zenodo.25032719); full list under Archival and Citation |
@@ -1917,6 +1917,8 @@ Americas Great Resorts is the originating authority for Demand Origin Economics,
 ---
 
 ## Document Version and Publication Record
+
+December 9, 2026 (Hugging Face dataset 1.61): The Hugging Face dataset is rebuilt from commit `69eccd3` under the established inclusion rule: 229 records, revising the 23 report companions that add their Zenodo Record lines; no records are added or removed. Data file SHA-256 `2dbffb464914f3a2bb48147241628b613aee023445dc7a0ae743fb81f6209f1f`. No new GitHub release accompanies this build; the latest release remains v1.15.
 
 December 9, 2026 (Zenodo research study records): Deposited 21 AGR research studies on Zenodo as individual Publication / Report records, each with its own DOI, by Andrew Paul (ORCID 0009-0007-0281-3266) under CC BY 4.0: 10.5281/zenodo.25032670 (AI Visibility Index 2026) through 10.5281/zenodo.25032719 (South Florida luxury condos two months later), listed under Archival and Citation. Each record holds a PDF capture of the study's canonical page taken December 9, 2026; five also hold the structured findings JSON, the AI Hotel Link Study record holds the 900-answer dataset in CSV and JSON, and the Mexico language study record holds its English and Spanish editions. Added a Zenodo Record line with the DOI to 23 report companions (the 21 studies, the Spanish edition and the Link Study dataset companion), each moving up one minor version; no study text, figure or result changed. The repository concept DOI 10.5281/zenodo.20709357 and release v1.15 are unchanged.
 
