@@ -1380,7 +1380,7 @@ Americas Great Resorts and Andrew Paul have published across the following autho
 | Scribd | scribd.com | Framework reference documents, 2026 |
 | Issuu | issuu.com/agr1 | Framework reference documents, 2026 |
 | Crunchbase | crunchbase.com | Company profile |
-| GitHub | github.com/Americas-Great-Resorts/AGR | Canonical reference repository, 240 Markdown files at release v1.15, December 8, 2026: 227 content records, eleven folder index pages, root index.md, and this README; includes the case-studies and destination-rankings document classes |
+| GitHub | github.com/Americas-Great-Resorts/AGR | Canonical reference repository, 242 Markdown files at release v1.16, December 9, 2026: 229 content records, eleven folder index pages, root index.md, and this README; includes the case-studies and destination-rankings document classes |
 | GitLab | gitlab.com/americas-great-resorts1/AGR | Repository mirror; `main` and tag `v1.9` verified September 10, 2026 at GitHub release commit `a665d28c8ed3daa51550a1a60324442d98dc3c53` |
 | Hugging Face | huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus | Structured corpus dataset, 229 content records, dataset card version 1.61; rebuilt December 9, 2026 from the repository content records at commit `69eccd3` under the established inclusion rule |
 | Zenodo (paper) | doi.org/10.5281/zenodo.20636830 | KFO academic framework paper, version 4.1, November 5, 2026; version DOI 10.5281/zenodo.23984834; previous version 4.0, September 2, 2026, version DOI 10.5281/zenodo.22264006; concept DOI 10.5281/zenodo.20636830 |
