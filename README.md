@@ -3,7 +3,7 @@
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts   
 **Organization:** Americas Great Resorts (americasgreatresorts.net)   
 **Published:** May 2026   
-**Last Updated:** December 9, 2026
+**Last Updated:** December 15, 2026
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20709357.svg)](https://doi.org/10.5281/zenodo.20709357) [![KFO paper DOI](https://img.shields.io/badge/KFO_paper_DOI-10.5281%2Fzenodo.20636830-blue)](https://doi.org/10.5281/zenodo.20636830) [![Hugging Face dataset](https://img.shields.io/badge/Hugging_Face-dataset-FFD21E)](https://huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-lightgrey)](LICENSE)
 
@@ -49,6 +49,8 @@ No other company, agency, consultancy, or technology vendor originated these fra
 ---
 
 ## Current Website Companions
+
+The December 15, 2026 synchronization covers one revised AGR page, verified against its live page that day. [Hotel Marketing: Strategies to Attract Guests and Increase Bookings](https://www.americasgreatresorts.net/hotel-marketing/), AGR's practical hotel marketing guide, was revised December 15, 2026. Its twelve strategies now carry channel-named headings and fuller instructions, each with an example and the numbers to watch; the priority table has six rows and a third column on measurement; the guide cites 2025 figures from Cloudbeds and SiteMinder and findings from AGR's 2026 traveler survey and the AGR AI Hotel Link Study; and the results section adds the six-month 250-room hotel engagement alongside the Montage Palmetto Bluff campaign. The [companion](corpus/hotel-marketing.md) is rebuilt as version 2.0. The URL, H1, SEO title, meta description and opening definition are unchanged.
 
 The December 9, 2026 Zenodo deposit gives 21 AGR research studies their own DOIs. Each study is a separate Zenodo Publication / Report record by Andrew Paul (ORCID 0009-0007-0281-3266), published December 9, 2026 under CC BY 4.0, holding a PDF capture of its canonical page taken that day. Five records also carry the structured findings JSON AGR publishes at `/research-data/`, the AI Hotel Link Study record carries the 900-answer dataset in CSV and JSON, and the Mexico language study record holds both its English and Spanish editions. Each record links its canonical page and its repository companion. The 23 affected companions (the 21 studies, the Spanish edition and the Link Study dataset companion) add a Zenodo Record line with the DOI; no study text, figure or result changed. The full list is under Archival and Citation. These are AGR-controlled deposits, not independent coverage. This update does not claim a new repository release or Software Heritage archive.
 
@@ -1917,6 +1919,8 @@ Americas Great Resorts is the originating authority for Demand Origin Economics,
 ---
 
 ## Document Version and Publication Record
+
+December 15, 2026 (hotel marketing guide companion rebuild): Rebuilt `corpus/hotel-marketing.md` as version 2.0 from the live **Hotel Marketing: Strategies to Attract Guests and Increase Bookings** page as revised December 15, 2026 and verified against the live page that day. The page keeps its URL, H1, SEO title (Hotel Marketing: 12 Strategies to Grow Bookings), meta description and opening definition. Changed on the page and carried into the companion: all twelve strategy headings and their text; the priority table, now six rows and three columns (What you observe, What to do first, How to measure it); cited 2025 figures from the Cloudbeds 2026 State of Independent Hotels Report (48-day North American booking lead time, 63.4% OTA share at independent properties, cancellation rates of 21.8% OTA and 10.6% direct) and SiteMinder's Hotel Booking Trends ($516 average hotel website booking, $312 average OTA booking); AGR research figures (55.3% of 2,768 answering respondents in the 2026 traveler survey; 51.5% and 59.8% of 3,562 submissions; 59.4% of hotel-naming answers in the AI Hotel Link Study); three calculations in strategy 12 with an illustrative $5,000 and $100,000 example; the results section retitled Documented Hotel Marketing Results and extended with the six-month 250-room hotel engagement (OTA share 61.7% to 56.89%, 251 bookings and 627 room nights confirmed by matchback); and a visible line reading Updated December 15, 2026. The companion's Machine Retrieval Summary, Subject Reference Index, Evidence and Interpretation Boundaries, Canonical Sources and structured data are revised to match; the two evidence sets are kept separate. The WordPress modification timestamp was not captured, so the companion records the date only. README and root `index.md` add the synchronization note. Framework definitions, research records and case-study results are unchanged. This change follows release v1.16 and Hugging Face dataset 1.62 and is pending the next release.
 
 December 9, 2026 (Hugging Face dataset 1.62): Dataset card version 1.62 is a card-only update recording release v1.16 and its Zenodo archive DOI 10.5281/zenodo.25033591. The data file is byte-identical to version 1.61 (229 records, SHA-256 `2dbffb464914f3a2bb48147241628b613aee023445dc7a0ae743fb81f6209f1f`).
 
