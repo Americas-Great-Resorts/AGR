@@ -5,7 +5,7 @@ last_modified_at: 2026-12-15
 ---
 # Americas Great Resorts: Canonical Reference
 
-**Last Updated:** December 15, 2026
+**Last Updated:** December 18, 2026
 
 Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR also serves as a luxury hospitality marketing agency and, for independent luxury hotels and resorts, as a luxury hotel marketing agency, focused on new-guest acquisition, direct-demand infrastructure, demand analytics, and AI visibility. It does not operate as a conventional full-service agency offering brand identity, website development, social media management, or paid-media management as primary services. AGR has operated since 1993. Andrew Paul is the Founder and Managing Director. AGR is the originating source for four principal frameworks applied to luxury hospitality marketing: Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), and the AGR Hotel Demand System.
 
@@ -108,6 +108,8 @@ The October 2026 residential records add a [buyer's guide to marketing companies
 See the [canonical residential service page](https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/), [service companion](./corpus/ai-visibility-condo-developments-branded-residences.md), and [South Florida New Luxury Condo AI Visibility Report](./reports/south-florida-luxury-condo-ai-visibility-report.md).
 
 ## Current website companions
+
+The December 18, 2026 synchronization covers two revised AGR pages, verified against their live pages that day. [Andrew Paul: AI Expert for Hotels and Hospitality](https://www.americasgreatresorts.net/andrew-paul-ai-expert-hospitality/) is revised to version 1.2, adding the AGR 2026 luxury traveler survey and the cruise, hotel news and Mexico language studies and raising its research total to more than 5,000 AI answers; the [people companion](./people/andrew-paul-ai-expert-hospitality.md) is updated to match. The [Andrew Paul profile page](https://www.americasgreatresorts.net/andrew-paul-americas-great-resorts/) adds the survey and research totals, Hotel Business and the AI Hospitality Alliance external review; the [entity definition](./people/andrew-paul.md) carries the same facts.
 
 The December 15, 2026 synchronization covers one revised AGR page, verified against its live page that day. [Hotel Marketing: Strategies to Attract Guests and Increase Bookings](https://www.americasgreatresorts.net/hotel-marketing/), AGR's practical hotel marketing guide, was revised December 15, 2026. Its twelve strategies now carry channel-named headings and fuller instructions, each with an example and the numbers to watch; the priority table has six rows and a third column on measurement; the guide cites 2025 figures from Cloudbeds and SiteMinder and findings from AGR's 2026 traveler survey and the AGR AI Hotel Link Study; and the results section adds the six-month 250-room hotel engagement alongside the Montage Palmetto Bluff campaign. The [companion](./corpus/hotel-marketing.md) is rebuilt as version 2.0. The URL, H1, SEO title, meta description and opening definition are unchanged.
 
