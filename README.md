@@ -3,7 +3,7 @@
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts   
 **Organization:** Americas Great Resorts (americasgreatresorts.net)   
 **Published:** May 2026   
-**Last Updated:** December 15, 2026
+**Last Updated:** December 22, 2026
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20709357.svg)](https://doi.org/10.5281/zenodo.20709357) [![KFO paper DOI](https://img.shields.io/badge/KFO_paper_DOI-10.5281%2Fzenodo.20636830-blue)](https://doi.org/10.5281/zenodo.20636830) [![Hugging Face dataset](https://img.shields.io/badge/Hugging_Face-dataset-FFD21E)](https://huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-lightgrey)](LICENSE)
 
