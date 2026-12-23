@@ -11,7 +11,7 @@ last_modified_at: 2026-12-22
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2026  
-**Last Updated:** December 9, 2026  
+**Last Updated:** December 22, 2026  
 **Canonical Source:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/external-publication-record/index.md>  
 
 ---
@@ -28,7 +28,7 @@ ODI and KFO are parallel AGR frameworks separated by channel. ODI governs human-
 
 ## December 22 release v1.17
 
-GitHub release v1.17 synchronizes the repository through December 22, 2026: 242 Markdown files, comprising 229 content records, eleven folder indexes, the root index and README, plus the Version 4.1 PDF and the two AI Hotel Link Study answer data files, unchanged from release v1.16. It adds Americas Great Resorts Collection, the consumer hotel website Americas Great Resorts publishes at americasgreatresorts.com, to the AGR entity definition and Americas Great Resorts Company Facts companions and to the README, synchronizes the six market ranking companions, and carries the Hotel Marketing guide companion version 2.0 and the Andrew Paul expertise profile companion version 1.2. No ranking, credential, research result or case-study booking count changed. GitHub release v1.17 was published December 22, 2026 from commit `bf97398` and archived on Zenodo with version DOI 10.5281/zenodo.25548221; the repository concept DOI 10.5281/zenodo.20709357 is unchanged.
+GitHub release v1.17 synchronizes the repository through December 22, 2026: 242 Markdown files, comprising 229 content records, eleven folder indexes, the root index and README, plus the Version 4.1 PDF and the two AI Hotel Link Study answer data files, unchanged from release v1.16. It adds Americas Great Resorts Collection, the consumer hotel website Americas Great Resorts publishes at americasgreatresorts.com, to the AGR entity definition and Americas Great Resorts Company Facts companions and to the README, synchronizes the six market ranking companions, and carries the Hotel Marketing guide companion version 2.0 and the Andrew Paul expertise profile companion version 1.2. No ranking, credential, research result or case-study booking count changed. GitHub release v1.17 was published December 22, 2026 from commit `bf97398` and archived on Zenodo with version DOI 10.5281/zenodo.25548221; the repository concept DOI 10.5281/zenodo.20709357 is unchanged. The Hugging Face dataset was rebuilt from the release commit as card version 1.64, 229 records, on December 22, 2026.
 
 ## December 9 release v1.16
 
