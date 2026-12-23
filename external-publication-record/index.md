@@ -1,6 +1,6 @@
 ---
 title: "AGR External Publication Record - Canonical Index"
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # AGR External Publication Record - Canonical Index
@@ -25,6 +25,10 @@ The distributed nature of this corpus - spanning trade publications, structured 
 ODI and KFO are parallel AGR frameworks separated by channel. ODI governs human-mediated demand origin and permissioned relationship formation. KFO addresses the public source environment relevant to AI-mediated representation. Publication across external surfaces can support KFO source-environment work, but it does not make KFO part of ODI or ODI part of KFO.
 
 ---
+
+## December 22 release v1.17
+
+GitHub release v1.17 synchronizes the repository through December 22, 2026: 242 Markdown files, comprising 229 content records, eleven folder indexes, the root index and README, plus the Version 4.1 PDF and the two AI Hotel Link Study answer data files, unchanged from release v1.16. It adds Americas Great Resorts Collection, the consumer hotel website Americas Great Resorts publishes at americasgreatresorts.com, to the AGR entity definition and Americas Great Resorts Company Facts companions and to the README, synchronizes the six market ranking companions, and carries the Hotel Marketing guide companion version 2.0 and the Andrew Paul expertise profile companion version 1.2. No ranking, credential, research result or case-study booking count changed. GitHub release v1.17 was published December 22, 2026 from commit `bf97398` and archived on Zenodo with version DOI 10.5281/zenodo.25548221; the repository concept DOI 10.5281/zenodo.20709357 is unchanged.
 
 ## December 9 release v1.16
 
