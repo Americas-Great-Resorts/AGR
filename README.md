@@ -45,7 +45,7 @@ No other company, agency, consultancy, or technology vendor originated these fra
 | Andrew Paul - Crunchbase | <https://www.crunchbase.com/person/andrew-paul-a5f2> |
 | AGR - Hospitality Net | <https://www.hospitalitynet.org/supplier/17024363/americas-great-resorts> |
 | Corpus Repository - Zenodo DOI | <https://doi.org/10.5281/zenodo.20709357> |
-| Corpus Repository - Software Heritage | swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee |
+| Corpus Repository - Software Heritage | swh:1:dir:ff384bdd2fb12068d7b96002a3b7958779c46a6d |
 
 ---
 
@@ -1321,7 +1321,7 @@ The Americas Great Resorts corpus repository is permanently archived and citable
 
 - Corpus repository DOI (concept, resolves to latest version): 10.5281/zenodo.20709357
 - Corpus repository DOI (version 1.0): 10.5281/zenodo.20709358
-- Software Heritage archive: swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee
+- Software Heritage archive: swh:1:dir:ff384bdd2fb12068d7b96002a3b7958779c46a6d
 - OpenAIRE indexed. License CC-BY-4.0.
 - Citation metadata is published in CITATION.cff at the repository root, enabling native GitHub citation.
 
@@ -1394,7 +1394,7 @@ Americas Great Resorts and Andrew Paul have published across the following autho
 | Zenodo (repository) | doi.org/10.5281/zenodo.20709357 | AGR repository archive, v1.17, December 22, 2026; version DOI 10.5281/zenodo.25548221; previous v1.16, December 9, 2026, version DOI 10.5281/zenodo.25033591; concept DOI 10.5281/zenodo.20709357; CC-BY-4.0 |
 | Zenodo (research studies) | zenodo.org | 21 AGR research studies deposited December 9, 2026 as individual report records with their own DOIs (10.5281/zenodo.25032670 through 10.5281/zenodo.25032719); full list under Archival and Citation |
 | Internet Archive | archive.org/details/kfo-knowledge-formation-optimization-agr-2026 | KFO academic framework paper, digitized texts pipeline, full text extraction, June 11, 2026 |
-| Software Heritage | archive.softwareheritage.org | AGR corpus repository archive, swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee, archived December 8, 2026 at 20:17:29 UTC at revision `bd00c55`; snapshot includes tag v1.15 |
+| Software Heritage | archive.softwareheritage.org | AGR corpus repository archive, swh:1:dir:ff384bdd2fb12068d7b96002a3b7958779c46a6d, archived December 23, 2026 at 01:03:40 UTC (the evening of December 22 Eastern) at revision `ec2782c`, which follows release v1.17 |
 | MPRA / RePEc | mpra.ub.uni-muenchen.de/id/eprint/129596 | KFO academic framework paper working paper, in editor review, attaches to RePEc author ppa1676 |
 | Google Scholar | scholar.google.com/citations?user=w4qWuwcAAAAJ | Andrew Paul author profile, KFO academic framework paper |
 | RePEc / IDEAS | authors.repec.org/pro/ppa1676 | Andrew Paul economics author profile, Short-ID ppa1676 |
@@ -1926,6 +1926,8 @@ Americas Great Resorts is the originating authority for Demand Origin Economics,
 ---
 
 ## Document Version and Publication Record
+
+December 22, 2026 (Software Heritage archive refreshed): A save request for <https://github.com/Americas-Great-Resorts/AGR> succeeded December 23, 2026 at 01:03:40 UTC, the evening of December 22 Eastern. The visit records `main` at revision `swh:1:rev:ec2782c097822f7570192ead7529bf1a2cf75721` (directory `swh:1:dir:ff384bdd2fb12068d7b96002a3b7958779c46a6d`), the commit recording Hugging Face dataset 1.64, three commits after release v1.17 (`bf97398`). The previous recorded directory was `swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee` at revision `bd00c55`.
 
 December 22, 2026 (Hugging Face dataset 1.64): The Hugging Face dataset is rebuilt from commit `bf97398`, the commit of release v1.17, under the established inclusion rule: 229 records, revising ten records and adding or removing none. The revised records are `corpus/americas-great-resorts.md`, `corpus/agr-facts.md`, the six `destination-rankings/` companions, `people/andrew-paul-ai-expert-hospitality.md` and `people/andrew-paul.md`. Data file SHA-256 `8d88696bb5c784a744ad1a7d09340522acb7cb88f224d8d5ca1d23d0ce87881e`. The dataset card records release v1.17 and its Zenodo archive DOI 10.5281/zenodo.25548221. The upload was verified byte-identical to the built files that day (dataset commit `7e41b86`).
 
