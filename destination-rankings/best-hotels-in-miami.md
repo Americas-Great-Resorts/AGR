@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-miami/
 title: "The Best Hotels in Miami: AGR Market Ranking"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # The Best Hotels in Miami: AGR Market Ranking
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 15, 2026  
-**Last Updated:** December 5, 2026
-**Version:** 1.6  
+**Last Updated:** December 22, 2026
+**Version:** 1.7  
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-miami/>  
 **Repository Path:** `destination-rankings/best-hotels-in-miami.md`  
 
@@ -176,6 +176,7 @@ The governing principle: the closer the booking sits to the hotel, the more cont
 ## Canonical Sources
 
 - Published ranking (canonical source): <https://www.americasgreatresorts.net/best-hotels-in-miami/>
+- Americas Great Resorts Collection, Miami and Miami Beach destination page (linked from the published ranking since December 22, 2026): <https://www.americasgreatresorts.com/destinations/united-states/florida/miami-and-miami-beach/>
 - All AGR hotel rankings and resort reviews: <https://www.americasgreatresorts.net/category/americas-great-resorts-top-hotel-picks/>
 - Companion market ranking, Las Vegas: <https://www.americasgreatresorts.net/best-hotels-in-las-vegas/>
 - Companion market ranking, New York City: <https://www.americasgreatresorts.net/best-hotels-in-new-york-city/>

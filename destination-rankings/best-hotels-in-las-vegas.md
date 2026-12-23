@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-las-vegas/
 title: "The Best Hotels in Las Vegas: AGR Market Ranking"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # The Best Hotels in Las Vegas: AGR Market Ranking
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** July 25, 2026
-**Last Updated:** December 5, 2026
-**Version:** 1.2
+**Last Updated:** December 22, 2026
+**Version:** 1.3
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-las-vegas/>
 **Repository Path:** `destination-rankings/best-hotels-in-las-vegas.md`
 
@@ -179,6 +179,7 @@ The governing principle: the closer the booking sits to the hotel, the more cont
 ## Canonical Sources
 
 - Published ranking (canonical source): <https://www.americasgreatresorts.net/best-hotels-in-las-vegas/>
+- Americas Great Resorts Collection, Las Vegas destination page (linked from the published ranking since December 22, 2026): <https://www.americasgreatresorts.com/destinations/united-states/nevada/las-vegas/>
 - All AGR hotel rankings and resort reviews: <https://www.americasgreatresorts.net/category/americas-great-resorts-top-hotel-picks/>
 - Companion market ranking, New York City: <https://www.americasgreatresorts.net/best-hotels-in-new-york-city/>
 - Companion market ranking, Miami: <https://www.americasgreatresorts.net/best-hotels-in-miami/>

@@ -1,6 +1,6 @@
 ---
 title: "The Best Hotels in New York City: AGR Market Ranking"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-new-york-city/
 ---
 
@@ -10,10 +10,10 @@ canonical_source: https://www.americasgreatresorts.net/best-hotels-in-new-york-c
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 10, 2026  
-**Last Updated:** December 6, 2026  
-**Source Verified:** December 6, 2026  
-**Canonical Page Modified:** 2026-10-04T13:43:32-04:00  
-**Version:** 1.7  
+**Last Updated:** December 22, 2026  
+**Source Verified:** December 22, 2026  
+**Canonical Page Modified:** 2026-12-22T20:09:35-04:00  
+**Version:** 1.8  
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-new-york-city/>  
 **Repository Path:** `destination-rankings/best-hotels-in-new-york-city.md`
 
@@ -25,7 +25,7 @@ This is the Markdown companion to the canonical Best Hotels in New York City ran
 
 ## Published Page
 
-These are the ten best hotels in New York City, ranked by Americas Great Resorts. **Article updated September 16, 2026.** Aman New York holds the number one position, followed by Baccarat Hotel New York, The Peninsula New York, The Ritz-Carlton New York, Central Park, and Crosby Street Hotel. All ten are in Manhattan. This guide focuses on luxury hotels, with comparisons to help you choose by neighborhood, style, and the way you want to spend your stay.
+These are the ten best hotels in New York City, ranked by Americas Great Resorts. **Article updated December 22, 2026.** Aman New York holds the number one position, followed by Baccarat Hotel New York, The Peninsula New York, The Ritz-Carlton New York, Central Park, and Crosby Street Hotel. All ten are in Manhattan. This guide focuses on luxury hotels, with comparisons to help you choose by neighborhood, style, and the way you want to spend your stay.
 
 AGR weighs independent inspection credentials alongside published hotel features and traveler needs. The recommendations below explain both the appeal and the practical tradeoffs. Hotel size is not a quality score, and AI recommendation frequency does not determine the order.
 
@@ -299,6 +299,8 @@ Americas Great Resorts works with luxury hotels on AI representation, owned dema
 
 ## Related Americas Great Resorts guides
 
+Browse [luxury hotels in New York City](https://www.americasgreatresorts.com/destinations/united-states/new-york/new-york-city/) on Americas Great Resorts Collection, where travelers book with the hotel itself.
+
 More Americas Great Resorts destination rankings:
 
 - [Best Hotels in Las Vegas](https://www.americasgreatresorts.net/best-hotels-in-las-vegas/)
@@ -311,7 +313,7 @@ See all of our hotel coverage: [Americas Great Resorts Top Hotel Picks](https://
 
 ## About this page
 
-Published by [Americas Great Resorts](https://www.americasgreatresorts.net/about-us/), founded in 1993 and led by Andrew Paul, Founder and Managing Director. Article updated September 16, 2026; ranking reviewed September 15, 2026. The September 15 ranking order is unchanged. Source-check dates appear with the credential table; the AI research remains a July 2026 record. AGR's recommendations are editorial, and placement is not sold.
+Published by [Americas Great Resorts](https://www.americasgreatresorts.net/about-us/), founded in 1993 and led by Andrew Paul, Founder and Managing Director. Article updated December 22, 2026; ranking reviewed September 15, 2026. The September 15 ranking order is unchanged. Source-check dates appear with the credential table; the AI research remains a July 2026 record. AGR's recommendations are editorial, and placement is not sold.
 
 **September 16 article update:** Restored award details to the opening ranked list, moved the credentials table earlier, and restored concise answers by traveler need. The September 15 hotel selections, ranking order, factual corrections, and map are retained. This editorial update does not represent new hotel inspections.
 

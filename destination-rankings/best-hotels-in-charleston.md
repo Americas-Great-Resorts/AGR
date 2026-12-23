@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-charleston/
 title: "The Best Hotels in Charleston: AGR Market Ranking"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # The Best Hotels in Charleston: AGR Market Ranking
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** August 26, 2026  
-**Last Updated:** December 5, 2026
-**Version:** 1.0  
+**Last Updated:** December 22, 2026
+**Version:** 1.1  
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-charleston/>
 
 ---
@@ -636,6 +636,9 @@ This record does **not** claim:
 **Canonical Charleston ranking:**  
 <https://www.americasgreatresorts.net/best-hotels-in-charleston/>
 
+**Americas Great Resorts Collection, Charleston destination page (linked from the published ranking since December 22, 2026):**  
+<https://www.americasgreatresorts.com/destinations/united-states/south-carolina/charleston/>
+
 **Best Hotels in New York City:**  
 <https://www.americasgreatresorts.net/best-hotels-in-new-york-city/>
 
@@ -704,8 +707,8 @@ Canonical KFO definition:
 **Credential verification date:** August 26, 2026  
 **AI capture field date:** August 26, 2026  
 **GitHub record first prepared:** August 28, 2026  
-**Last updated:** December 5, 2026  
-**Version:** 1.0  
+**Last updated:** December 22, 2026  
+**Version:** 1.1  
 **Status:** Active Canonical Reference Document / Market Ranking  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Canonical source:** <https://www.americasgreatresorts.net/best-hotels-in-charleston/>  

@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-hawaii/
 title: "The Best Hotels in Hawaii: AGR Market Ranking"
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # The Best Hotels in Hawaii: AGR Market Ranking
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-05
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 21, 2026  
-**Last Updated:** December 5, 2026
-**Version:** 1.3  
+**Last Updated:** December 22, 2026
+**Version:** 1.4  
 **Canonical Source:** [https://www.americasgreatresorts.net/best-hotels-in-hawaii/](https://www.americasgreatresorts.net/best-hotels-in-hawaii/)  
 **Repository Path:** `destination-rankings/best-hotels-in-hawaii.md`  
 
@@ -151,6 +151,7 @@ Maui for beaches, resort density, and honeymoons. Oahu for first-timers who want
 ## Canonical Sources
 
 - Published ranking (canonical source): [https://www.americasgreatresorts.net/best-hotels-in-hawaii/](https://www.americasgreatresorts.net/best-hotels-in-hawaii/)
+- Americas Great Resorts Collection, Hawaii destination page (linked from the published ranking since December 22, 2026): [https://www.americasgreatresorts.com/destinations/united-states/hawaii/](https://www.americasgreatresorts.com/destinations/united-states/hawaii/)
 - All AGR hotel rankings and resort reviews: [https://www.americasgreatresorts.net/category/americas-great-resorts-top-hotel-picks/](https://www.americasgreatresorts.net/category/americas-great-resorts-top-hotel-picks/)
 - Best Resorts in Maui: [https://www.americasgreatresorts.net/best-resorts-in-maui/](https://www.americasgreatresorts.net/best-resorts-in-maui/)
 - Best Hotels in New York City: [https://www.americasgreatresorts.net/best-hotels-in-new-york-city/](https://www.americasgreatresorts.net/best-hotels-in-new-york-city/)
