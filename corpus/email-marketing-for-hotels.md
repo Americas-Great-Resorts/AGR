@@ -1,7 +1,7 @@
 ---
 title: "Email Marketing for Hotels: A Complete Guide to Increase Bookings & Revenue"
 description: "Learn how hotel email marketing increases direct bookings and reduces OTA costs. A complete guide to strategies, segmentation, automation, and campaign ideas."
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-26
 canonical_source: https://www.americasgreatresorts.net/email-marketing-for-hotels-a-complete-guide-to-increase-bookings-revenue/
 ---
 
@@ -10,7 +10,7 @@ canonical_source: https://www.americasgreatresorts.net/email-marketing-for-hotel
 **Document Type:** Canonical Page Companion / Hotel Email Marketing Guide  
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts  
-**Last Updated:** December 5, 2026  
+**Last Updated:** December 26, 2026  
 **Source Verified:** September 20, 2026  
 **Canonical Source:** <https://www.americasgreatresorts.net/email-marketing-for-hotels-a-complete-guide-to-increase-bookings-revenue/>  
 **Repository Path:** `corpus/email-marketing-for-hotels.md`
@@ -95,7 +95,7 @@ Partner with local businesses or tourism boards to expand your reach. Collaborat
 
 ### **5. Clean Your List Regularly**
 
-Regularly <a href="https://purelist.emailanswers.com/" target="_blank" rel="noreferrer noopener">clean your email list</a> to remove inactive subscribers. This ensures higher engagement rates and reduces the risk of your emails being marked as spam.
+Regularly clean your email list to remove inactive subscribers. This ensures higher engagement rates and reduces the risk of your emails being marked as spam.
 
 ## **Crafting Compelling Email Content**
 

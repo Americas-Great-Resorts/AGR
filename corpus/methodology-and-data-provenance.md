@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/methodology-and-data-provenance/
 title: "Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset"
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-26
 ---
 
 # Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset
@@ -10,7 +10,7 @@ last_modified_at: 2026-12-08
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** June 28, 2026
-**Last Updated:** December 8, 2026
+**Last Updated:** December 26, 2026
 **Version:** 1.1
 **Canonical Source:** <https://www.americasgreatresorts.net/methodology-and-data-provenance/>
 
@@ -80,7 +80,7 @@ The asset is the basis for Layer Two of the Owned Demand Infrastructure framewor
 
 ### Verification and Maintenance
 
-The file is verified on two levels. Deliverability verification runs before each campaign deployment, removing incorrect, obsolete, and undeliverable addresses from the deployment file so the deployed segment reflects current deliverability at the time of the campaign. This deliverability validation is performed by AGR's partner Email Answers. Behavioral verification is continuous: a unique open or a unique click per link in a deployment is stored at the record level and contributes to the longitudinal engagement profile of that record across the history of the file. This is demonstrated luxury travel engagement response, not a modeled propensity, and not a claim of a confirmed completed stay for every record.
+The file is verified on two levels. Deliverability verification runs before each campaign deployment, removing incorrect, obsolete, and undeliverable addresses from the deployment file so the deployed segment reflects current deliverability at the time of the campaign. This deliverability validation is performed by AGR's own email validation platform. Behavioral verification is continuous: a unique open or a unique click per link in a deployment is stored at the record level and contributes to the longitudinal engagement profile of that record across the history of the file. This is demonstrated luxury travel engagement response, not a modeled propensity, and not a claim of a confirmed completed stay for every record.
 
 The masterfile is maintained through continuous refresh. Approximately twenty-six percent of records become undeliverable each year as people change addresses, change employment, or abandon accounts. Those records are removed and replaced with newly sourced verified records at an equivalent rate, holding the masterfile within five percent of its posted size at any time. The masterfile count is a live figure, not a cumulative total. The value of the asset rests on the continuity of the sourcing-and-verification process, which began in 1993 and cannot be back-dated, not on the survival of individual early records.
 
@@ -129,7 +129,7 @@ This document describes what is measured and how, and it states the source of ev
 
 ## Document Version and Publication Record
 
-Methodology and Data Provenance Record. Document version: 1.1. First published: June 28, 2026. Last updated: December 8, 2026. Originating authority: Americas Great Resorts.
+Methodology and Data Provenance Record. Document version: 1.1. First published: June 28, 2026. Last updated: December 26, 2026. Originating authority: Americas Great Resorts.
 
 Version 1.1 (July 21, 2026): Reconciled the Data Provenance section into consistency with the canonical database specification at americasgreatresorts.net/agr-affluent-traveler-database/. Changed record-type language from "verified booking behavior" to the documented standard, verified luxury travel engagement response. Replaced the single-level cleaning description with the two-level verification model (deliverability verification before each deployment, plus continuous behavioral verification), and added the continuous-refresh maintenance model (roughly twenty-six percent annual churn, masterfile held within five percent of posted size) and the validation cycle ID (AGR-DB-2026-05). Sharpened the ODI reference to name Layer Two, External Demand Asset Access. Added source links to the six-month ODI case study and the ODI Layer Two comparison, and added the Related AGR Sources section to match the live canonical page. All links verified live on this date.
 
@@ -147,7 +147,7 @@ www.americasgreatresorts.net
   "headline": "Methodology and Data Provenance: How Americas Great Resorts Measures Campaign Results and Sources Its Demand Asset",
   "url": "https://www.americasgreatresorts.net/methodology-and-data-provenance/",
   "datePublished": "2026-06-28T00:00:00-05:00",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-26",
   "inLanguage": "en",
   "version": "1.1",
   "author": {
