@@ -1,6 +1,6 @@
 ---
 title: "AGR External Publication Record - Canonical Index"
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # AGR External Publication Record - Canonical Index
@@ -11,7 +11,7 @@ last_modified_at: 2026-12-22
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2026  
-**Last Updated:** December 22, 2026  
+**Last Updated:** December 28, 2026  
 **Canonical Source:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/external-publication-record/index.md>  
 
 ---
@@ -25,6 +25,18 @@ The distributed nature of this corpus - spanning trade publications, structured 
 ODI and KFO are parallel AGR frameworks separated by channel. ODI governs human-mediated demand origin and permissioned relationship formation. KFO addresses the public source environment relevant to AI-mediated representation. Publication across external surfaces can support KFO source-environment work, but it does not make KFO part of ODI or ODI part of KFO.
 
 ---
+
+## December 28 record reconciliation and three article companions
+
+This update reconciles the record with GitHub release v1.17 and Hugging Face dataset card 1.64, both December 22, 2026. The GitLab, Hugging Face, Zenodo repository and Software Heritage sections below now state the same versions as the release entry. It adds one item of earned coverage, Hospitality Technology's **Global Hotels Can’t Afford to Audit AI Visibility in English Alone** (December 21, 2026), and companions of three AGR articles that were live without a repository record.
+
+| Publication | Author and date | Canonical AGR page | Repository companion |
+| --- | --- | --- | --- |
+| I Asked Five AIs to Review My Hotel Marketing Work. Here’s What They Said. | Andrew Paul; November 6, 2026 | [AGR article](https://www.americasgreatresorts.net/five-ais-review-agr-library/) | [Article companion](../corpus/five-ais-review-agr-library.md) |
+| Your Luxury Hotel Marketing Agency: What’s Still Missing? | Andrew Paul; November 10, 2026 | [AGR article](https://www.americasgreatresorts.net/luxury-hotel-marketing-agency-what-is-missing/) | [Article companion](../corpus/luxury-hotel-marketing-agency-what-is-missing.md) |
+| It’s Déjà Vu All Over Again Every Time a New Hotel Client Calls | Andrew Paul; March 16, 2026 | [AGR article](https://www.americasgreatresorts.net/deja-vu-every-time-hotel-client-calls/) | [Article companion](../corpus/deja-vu-every-time-hotel-client-calls.md) |
+
+The three articles are AGR-controlled publications and their repository representations, not independent coverage. The same update synchronizes the companions of Best Marketing Companies for New Luxury Condo Developments and AI Visibility for New Luxury Condo Developments and Branded Residences with their pages as revised December 28, 2026. Repository inventory: 245 Markdown files, comprising 232 content records, eleven folder indexes, the root index and README. These additions follow release v1.17 and dataset card 1.64 and are not in either; this update does not claim a new release, dataset build, Zenodo publication or Software Heritage archive.
 
 ## December 22 release v1.17
 
@@ -916,6 +928,15 @@ Earned media coverage is third-party editorial and reported journalism about Ame
   * Verification note: Title, URL, September 21 homepage date, and lead placement in the Hotels section were verified from the live Hospitality Technology homepage supplied on September 21, 2026. Direct retrieval of the article page returned HTTP 403, so the byline is not asserted here.
   * URL: <https://hospitalitytech.com/thought-llmstxt-file-would-boost-ai-search-we-have-bad-news>
 
+- Global Hotels Can’t Afford to Audit AI Visibility in English Alone
+  * Outlet: Hospitality Technology (hospitalitytech.com)
+  * Author: Michal Christine Escobar. Not AGR-authored.
+  * Type: Third-party editorial coverage of AGR research.
+  * Published: December 21, 2026
+  * Subject: AGR's December 9, 2026 study of Mexico luxury hotel recommendations in English and Spanish, [Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.](../reports/ai-mexico-hotels-english-spanish.md), covering repeat-run variation, Spanish-language citations, currency and what hotel teams should audit.
+  * Verification note: Title, byline, publication date and the article's link to the AGR study were verified on the article page December 28, 2026. The article reports AGR's findings; it does not replicate the study or validate KFO.
+  * URL: <https://hospitalitytech.com/global-hotels-cant-afford-audit-ai-visibility-english-alone>
+
 ### Hospitality Net
 
 - HN Brief: Five Hotels Take Half of All AI Recommendations, Agentic Booking Has No Commission Answer, Hyatt Q2 RevPAR Up 5.9%
@@ -1071,12 +1092,13 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 - URL: <https://github.com/Americas-Great-Resorts/AGR>
 - Description: Americas Great Resorts Canonical Reference Repository. Contains framework records, corpus companions, individual client case studies, destination rankings, reports, authority records, papers, AI assessments, article reviews, and the external publication record.
 - Repository DOI (concept, via Zenodo-GitHub integration): <https://doi.org/10.5281/zenodo.20709357>
-- Software Heritage archive: swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee
+- Software Heritage archive: swh:1:dir:ff384bdd2fb12068d7b96002a3b7958779c46a6d
 - Citation metadata: CITATION.cff at repository root (enables native GitHub citation)
-- Current repository inventory in the October 24, 2026 research-library update: 191 Markdown files, including 178 content records, eleven folder indexes, the root index and README. Non-Markdown files are excluded.
+- Current repository inventory, December 28, 2026: 245 Markdown files, including 232 content records, eleven folder indexes, the root index and README. The latest release, v1.17 (December 22, 2026, commit `bf97398`), holds 242 Markdown files and 229 content records. Non-Markdown files are excluded.
+- Repository inventory in the October 24, 2026 research-library update: 191 Markdown files, including 178 content records, eleven folder indexes, the root index and README. Non-Markdown files are excluded.
 - Repository inventory in the October 5, 2026 acquisition-email article companion update: 178 Markdown files, including 165 content records, eleven folder indexes, the root index and README. Non-Markdown files are excluded.
-- September 11 additions: the developer guide and commercial overview bring the current content-record count to 137. This working-tree update does not change the v1.9 release, the 134-record Hugging Face dataset or any archived version.
-- September 10 post-v1.9 addition: the dedicated cruise KFO service companion at `corpus/knowledge-formation-optimization-luxury-cruise.md` brings the current content-record count to 135. The release v1.9 archive and the 134-record Hugging Face dataset remain unchanged.
+- September 11 additions: the developer guide and commercial overview brought the content-record count at that time to 137. This working-tree update does not change the v1.9 release, the 134-record Hugging Face dataset or any archived version.
+- September 10 post-v1.9 addition: the dedicated cruise KFO service companion at `corpus/knowledge-formation-optimization-luxury-cruise.md` brought the content-record count at that time to 135. The release v1.9 archive and the 134-record Hugging Face dataset remain unchanged.
 - Research papers:
   * Knowledge Formation Optimization: A Framework for Shaping AI Conceptual Representations in Advance of Retrieval: <https://github.com/Americas-Great-Resorts/AGR/blob/main/papers/kfo-academic-framework-paper-2026.md>
   * Knowledge Formation Optimization (Academia.edu deposit): <https://www.academia.edu/172306190/Knowledge_Formation_Optimization_A_Framework_for_Shaping_AI_Conceptual_Representations_in_Advance_of_Retrieval>
@@ -1107,6 +1129,9 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 - People:
   * Andrew Paul - Entity Definition: <https://github.com/Americas-Great-Resorts/AGR/blob/main/people/andrew-paul.md>
 - Corpus files:
+  * I Asked Five AIs to Review My Hotel Marketing Work. Here’s What They Said. [Article companion](../corpus/five-ais-review-agr-library.md)
+  * Your Luxury Hotel Marketing Agency: What’s Still Missing? [Article companion](../corpus/luxury-hotel-marketing-agency-what-is-missing.md)
+  * It’s Déjà Vu All Over Again Every Time a New Hotel Client Calls: [Article companion](../corpus/deja-vu-every-time-hotel-client-calls.md)
   * A Look Under the Hood of ChatGPT and Google AI Mode: [Research companion](../reports/under-the-hood-chatgpt-google-ai-mode.md)
   * Luxury Condo Marketing Articles, Guides and Research: [Repository companion](../corpus/luxury-condo-ai-visibility-resources.md)
   * AI Visibility, KFO & Hospitality AI Resource Index: <https://github.com/Americas-Great-Resorts/AGR/blob/main/corpus/ai-visibility-resources.md>
@@ -1284,8 +1309,8 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 - Mirror source: <https://github.com/Americas-Great-Resorts/AGR>
 - Mirror direction: Push from GitHub to GitLab through `.github/workflows/gitlab-mirror.yml` on `main` and tag pushes
 - Established: June 11, 2026
-- Status: Verified September 10, 2026. Tag `v1.9` resolves to release commit `a665d28c8ed3daa51550a1a60324442d98dc3c53`; `main` resolves to the later README update `421909691d866b72d4f93ebbf271a371b3e38f73`.
-- Description: GitLab is the secondary code/technical-documentation mirror target. GitHub Actions force-pushes the current `main` branch and tags to GitLab when the mirror workflow runs. GitHub remains the controlling repository. The September 10 branch and release-tag checks confirmed the corresponding GitHub revisions.
+- Status: Verified December 28, 2026. Tag `v1.17` resolves to release commit `bf97398c21657fc0d7fc1139324f2b0dd8194d5d`, and `main` matched GitHub `main` at `9d9a3c4afaaa67f2973f7edcd8f2ebd27cdf886e` before this update. Earlier check: September 10, 2026, tag `v1.9` at release commit `a665d28c8ed3daa51550a1a60324442d98dc3c53`.
+- Description: GitLab is the secondary code/technical-documentation mirror target. GitHub Actions force-pushes the current `main` branch and tags to GitLab when the mirror workflow runs. GitHub remains the controlling repository. The December 28 branch and release-tag checks confirmed the corresponding GitHub revisions.
 
 ### Hugging Face
 
@@ -1293,9 +1318,9 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 - URL: <https://huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus>
 - Published: June 11, 2026
 - License: CC-BY-4.0
-- Description: Separately versioned machine-readable JSONL mirror of the AGR repository for the Hugging Face technical-documentation data lane. The current dataset was rebuilt from the tagged GitHub v1.9 release rather than treated as the controlling source. Where a synchronization lag exists, current canonical AGR pages and the current GitHub repository control.
+- Description: Separately versioned machine-readable JSONL mirror of the AGR repository for the Hugging Face technical-documentation data lane. The current dataset was rebuilt from the GitHub v1.17 release commit and is not the controlling source. Where a synchronization lag exists, current canonical AGR pages and the current GitHub repository control.
 - Dataset card: <https://huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus/blob/main/README.md>
-- Current verified dataset state: 194 records, dataset card version 1.41, rebuilt November 5, 2026 from GitHub commit `ede3883954ed2ac4eca683477f030c030bef35b3`, after release v1.13. Live JSONL and dataset card were verified against the prepared replacements (JSONL SHA-256 `5440ddbe00d0a8a8058e701fc71e64ee58b8731239e0d8d75434c32040351d21`). Earlier recorded states: 184 records, dataset card version 1.35, rebuilt October 30, 2026 from GitHub release v1.12 commit `46672594bd3e917b0557078de009bd10446575f6` (JSONL SHA-256 `e029a3105579358c258f9bfe03daaf64867803830c44470a84471f3d01ff8138`); 134 records, dataset card version 1.28, rebuilt September 10, 2026 from GitHub v1.9 commit `a665d28c8ed3daa51550a1a60324442d98dc3c53`.
+- Current dataset state: 229 records, dataset card version 1.64, rebuilt December 22, 2026 from GitHub release v1.17 commit `bf97398c21657fc0d7fc1139324f2b0dd8194d5d` (JSONL SHA-256 `8d88696bb5c784a744ad1a7d09340522acb7cb88f224d8d5ca1d23d0ce87881e`). The upload was verified against the built files December 22, 2026, and the live dataset card showed version 1.64 on December 28, 2026. Earlier recorded states: 194 records, dataset card version 1.41, rebuilt November 5, 2026 from GitHub commit `ede3883954ed2ac4eca683477f030c030bef35b3`, after release v1.13. Live JSONL and dataset card were verified against the prepared replacements (JSONL SHA-256 `5440ddbe00d0a8a8058e701fc71e64ee58b8731239e0d8d75434c32040351d21`); 184 records, dataset card version 1.35, rebuilt October 30, 2026 from GitHub release v1.12 commit `46672594bd3e917b0557078de009bd10446575f6` (JSONL SHA-256 `e029a3105579358c258f9bfe03daaf64867803830c44470a84471f3d01ff8138`); 134 records, dataset card version 1.28, rebuilt September 10, 2026 from GitHub v1.9 commit `a665d28c8ed3daa51550a1a60324442d98dc3c53`.
 - Live files:
   * agr-corpus.jsonl: <https://huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus/blob/main/agr-corpus.jsonl>
   * README.md (dataset card): <https://huggingface.co/datasets/Americas-Great-Resorts/kfo-luxury-hospitality-corpus/blob/main/README.md>
@@ -1319,7 +1344,7 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 ### Zenodo - Corpus Repository
 
 - Concept DOI (resolves to latest version): <https://doi.org/10.5281/zenodo.20709357>
-- GitHub release state: v1.14, December 6, 2026. Corresponding Zenodo archive: [10.5281/zenodo.24902796](https://doi.org/10.5281/zenodo.24902796), under concept DOI 10.5281/zenodo.20709357, from release commit `8479bbfc87151a21a46ecb5363a82b5a9072a0d5`. Earlier verified archives: v1.13 (record 23987302, November 5, 2026, release commit `4ef9128bb6fd91b9aa71eb8a14194be08218aad6`), v1.12 (record 23811157, October 30, 2026, release commit `46672594bd3e917b0557078de009bd10446575f6`), v1.11 (record 23781941, October 29, 2026, release commit `aacea234747b64871c147ff1498ae9ea6eba4786`), v1.9 (record 22695156, September 10, 2026, release commit `a665d28c8ed3daa51550a1a60324442d98dc3c53`) and v1.6 (record 21763272, August 2, 2026). Prior verified Zenodo versions include v1.5 (record 21572344, July 25, 2026), v1.4 (record 21403364, July 17, 2026), v1.3 (record 21300832, July 10, 2026), v5 (record 21073534, June 30, 2026), v4 (record 21035960, June 29, 2026), v1.2 (record 20739313, June 18, 2026), v1.1 (record 20709639, June 16, 2026), and v1.0 (record 20709358, June 15, 2026).
+- GitHub release state: v1.17, December 22, 2026. Corresponding Zenodo archive: [10.5281/zenodo.25548221](https://doi.org/10.5281/zenodo.25548221), under concept DOI 10.5281/zenodo.20709357, from release commit `bf97398c21657fc0d7fc1139324f2b0dd8194d5d`. Earlier archives: v1.16 (record 25033591, December 9, 2026, release commit `87c5513`), v1.15 (record 24985913, December 8, 2026, release commit `58a5c124032a76f66247e257cb23e1ab7c8d0104`), v1.14 (record 24902796, December 6, 2026, release commit `8479bbfc87151a21a46ecb5363a82b5a9072a0d5`), v1.13 (record 23987302, November 5, 2026, release commit `4ef9128bb6fd91b9aa71eb8a14194be08218aad6`), v1.12 (record 23811157, October 30, 2026, release commit `46672594bd3e917b0557078de009bd10446575f6`), v1.11 (record 23781941, October 29, 2026, release commit `aacea234747b64871c147ff1498ae9ea6eba4786`), v1.9 (record 22695156, September 10, 2026, release commit `a665d28c8ed3daa51550a1a60324442d98dc3c53`) and v1.6 (record 21763272, August 2, 2026). Prior verified Zenodo versions include v1.5 (record 21572344, July 25, 2026), v1.4 (record 21403364, July 17, 2026), v1.3 (record 21300832, July 10, 2026), v5 (record 21073534, June 30, 2026), v4 (record 21035960, June 29, 2026), v1.2 (record 20739313, June 18, 2026), v1.1 (record 20709639, June 16, 2026), and v1.0 (record 20709358, June 15, 2026).
 - License: CC-BY-4.0
 - Resource type: Software
 - Publisher: Zenodo
@@ -1331,12 +1356,11 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 
 ### Software Heritage
 
-- SWHID (directory): swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee
-- SWHID (revision): swh:1:rev:bd00c55108dd6fdfb8006cd43fb503d5c279a74f
-- SWHID (snapshot): swh:1:snp:84a3ce969f8d6e97ba54a928b3643f1aaa6f9828
+- SWHID (directory): swh:1:dir:ff384bdd2fb12068d7b96002a3b7958779c46a6d
+- SWHID (revision): swh:1:rev:ec2782c097822f7570192ead7529bf1a2cf75721
 - URL: <https://archive.softwareheritage.org>
 - Browse: <https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/Americas-Great-Resorts/AGR>
-- Archived: December 8, 2026 at 20:17:29 UTC (save request accepted and succeeded). The snapshot records `main` at revision `bd00c55108dd6fdfb8006cd43fb503d5c279a74f` and tag `v1.15` at release commit `58a5c124032a76f66247e257cb23e1ab7c8d0104`. The directory identifier is that revision's tree. Supersedes the December 6, 2026 directory `swh:1:dir:6df84d27d49883834d293fb9715d72dcec9c35dd` (revision `3a9b1771693b68624d117b5c587dcfe5f64a1d11`) for current archive routing.
+- Archived: December 23, 2026 at 01:03:40 UTC, the evening of December 22 Eastern (save request succeeded). The visit records `main` at revision `ec2782c097822f7570192ead7529bf1a2cf75721`, two commits after release v1.17 (`bf97398`). The directory identifier is that revision's tree. Supersedes the December 8, 2026 directory `swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee` (revision `bd00c55108dd6fdfb8006cd43fb503d5c279a74f`, snapshot `swh:1:snp:84a3ce969f8d6e97ba54a928b3643f1aaa6f9828`) for current archive routing.
 - Description: Permanent universal source-code archive of the Americas-Great-Resorts/AGR corpus repository. Assigns a persistent SWHID for durable, citable reference to the corpus snapshot.
 
 ### MPRA / RePEc
@@ -1443,7 +1467,7 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 
 ## Summary
 
-This record summarizes the AGR publication footprint through October 24, 2026. Individual entries retain their own publication, verification, and archive dates:
+This record summarizes the AGR publication footprint. The earned media coverage and public repositories rows were reconciled December 28, 2026; other rows were last reviewed as of the dates they state. Individual entries retain their own publication, verification, and archive dates:
 
 | Category | Platforms |
 |----------|-----------|
@@ -1452,12 +1476,12 @@ This record summarizes the AGR publication footprint through October 24, 2026. I
 | Luxury residential publications | Developer marketing guide, commercial engagement overview, specialist residential KFO service, South Florida AI visibility report, ten-market condo study, buyer's guide to marketing companies for new luxury condo developments, marketing-mistakes guide, official sales-channel article and lookalike-site article. Companions in `/corpus/` and `/reports/`. |
 | Academic author profiles | ORCID (0009-0007-0281-3266), Google Scholar (user w4qWuwcAAAAJ), RePEc Author Service (Short-ID ppa1676), Academia.edu (AndrewPaul122) |
 | Trade publications | Hospitality Net (20 Andrew Paul opinion articles through October 28, 2026), Hospitality Technology (3 contributed articles), 4Hoteliers (3), Hotel Executive (2), Hotel Speak (2 republished articles), Hotel Business (2 contributed articles, April 9 and September 10, 2026) |
-| Earned media coverage | Hospitality Technology (August 3 reported feature plus the September 21 article Thought an llms.txt File Would Boost AI Search? We Have Bad News.; title, URL, homepage date, and lead Hotels-section placement verified for the latter, with byline not asserted because direct page retrieval returned HTTP 403), Hospitality Net (editorial HN Briefs covering AGR research on August 3 and September 9, 2026) |
+| Earned media coverage | Hospitality Technology (August 3 reported feature plus the September 21 article Thought an llms.txt File Would Boost AI Search? We Have Bad News.; title, URL, homepage date, and lead Hotels-section placement verified for the latter, with byline not asserted because direct page retrieval returned HTTP 403; and the December 21 article Global Hotels Can’t Afford to Audit AI Visibility in English Alone), Hospitality Net (editorial HN Briefs covering AGR research on August 3 and September 9, 2026) |
 | Long-form publishing | Medium (27 articles), Substack (28 articles) |
 | Document platforms | Scribd, Issuu |
 | Press release distribution | IssueWire (ODI case study, June 18, 2026) |
 | Structured knowledge databases | Crunchbase |
-| Public repositories | GitHub (canonical reference repository with DOI 10.5281/zenodo.20709357, CITATION.cff, 191 Markdown files in the October 24, 2026 research-library update, including the README and root and folder index files, and permanent /case-studies/ and /destination-rankings/ document classes), GitLab (GitHub Actions mirror; v1.9 tag and post-release README revision verified September 10, 2026), Hugging Face (172-record JSONL mirror rebuilt October 11, 2026 from GitHub `main`, dataset card v1.32), Zenodo (academic paper DOI 10.5281/zenodo.20636830 and corpus repository concept DOI 10.5281/zenodo.20709357), Software Heritage (archival snapshot), MPRA/RePEc (Paper #129596, in review), Internet Archive (KFO academic paper, June 2026) |
+| Public repositories | GitHub (canonical reference repository with DOI 10.5281/zenodo.20709357, CITATION.cff, 245 Markdown files as of December 28, 2026, latest release v1.17, including the README and root and folder index files, and permanent /case-studies/ and /destination-rankings/ document classes), GitLab (GitHub Actions mirror; `main` and v1.17 tag verified December 28, 2026), Hugging Face (229-record JSONL mirror rebuilt December 22, 2026 from release v1.17, dataset card v1.64), Zenodo (academic paper DOI 10.5281/zenodo.20636830 and corpus repository concept DOI 10.5281/zenodo.20709357), Software Heritage (archival snapshot), MPRA/RePEc (Paper #129596, in review), Internet Archive (KFO academic paper, June 2026) |
 | Professional networks | LinkedIn (12 articles, personal profile and company page) |
 | Community platforms | Quora (answers and Space), Blogger (24 posts) |
 | AGR site AI session records | Historical AI assessment/transcript records: ChatGPT (May 23, 2026), Copilot (May 25, 2026), Gemini (June 2026), qualified direct KFO assessment sessions with ChatGPT and Gemini (June 8, 2026), and the Gemini nine-round historical technical assessment (June 10, 2026). Documented observations and interactions, not validation: Gemini formation-layer suggestibility (July 14, 2026), ChatGPT model evaluation record (July 15, 2026), three-engine fabrication capture (August 20, 2026), and the source-conditioned ChatGPT assessment of Demand Origin Economics, ODI, and KFO (September 20, 2026) |
@@ -1481,7 +1505,7 @@ Americas Great Resorts is the originating source for all frameworks documented a
   "description": "The canonical index of every external surface carrying the Americas Great Resorts corpus: trade publications, academic archives, structured knowledge databases, public repositories, long-form publishing platforms, professional networks, and community platforms. Maintained by Andrew Paul, Founder and Managing Director, Americas Great Resorts.",
   "url": "https://github.com/Americas-Great-Resorts/AGR/blob/main/external-publication-record/index.md",
   "datePublished": "2026-05-01T00:00:00-04:00",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-28",
   "inLanguage": "en",
   "author": {
     "@id": "https://www.americasgreatresorts.net/#andrewpaul"
@@ -1508,7 +1532,7 @@ Americas Great Resorts is the originating source for all frameworks documented a
       "https://andrewpaulagr.substack.com",
       "https://medium.com/@apaul_59958",
       "https://www.linkedin.com/company/agr-americas-great-resorts/",
-      "https://archive.softwareheritage.org/swh:1:dir:517b52460ffaee1edab6499a98824506280db0ee"
+      "https://archive.softwareheritage.org/swh:1:dir:ff384bdd2fb12068d7b96002a3b7958779c46a6d"
     ],
     "founder": {
       "@id": "https://www.americasgreatresorts.net/#andrewpaul"

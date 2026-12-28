@@ -1,7 +1,7 @@
 ---
 title: "AI Visibility for New Luxury Condo Developments and Branded Residences"
 description: "A 120-day KFO program for luxury condo developments and branded residences, with an initial AI visibility audit and progress reports every 30 days."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-28
 canonical_source: https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/
 ---
 
@@ -11,9 +11,9 @@ canonical_source: https://www.americasgreatresorts.net/ai-visibility-condo-devel
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** September 10, 2026  
-**Last Updated:** December 6, 2026  
-**Source Verified:** December 6, 2026  
-**Canonical Page Modified:** 2026-10-19T15:40:39-04:00  
+**Last Updated:** December 28, 2026  
+**Source Verified:** December 28, 2026  
+**Canonical Page Modified:** 2026-12-28T08:29:06-04:00  
 **Canonical Source:** <https://www.americasgreatresorts.net/ai-visibility-condo-developments-branded-residences/>  
 **Repository Path:** `corpus/ai-visibility-condo-developments-branded-residences.md`
 
@@ -120,7 +120,7 @@ The hotel example shows why an AI visibility audit must examine what is actually
 
 ### What AI recommended across ten luxury condo markets
 
-AGR collected 900 responses from ChatGPT, Gemini, and Microsoft Copilot across ten U.S. markets, asking 100 market-specific questions three times per platform. The study assessed 896 substantive answers against a separately researched reference set of 136 luxury condo developments and branded residences.
+AGR collected 900 responses from ChatGPT, Gemini, and Microsoft Copilot across ten U.S. markets, asking 100 market-specific questions three times per platform. The study assessed 896 substantive answers against a separately researched reference set of 136 luxury condo developments and branded residences. Across the 90 captured broad discovery answers, 68 of those 136 developments received no recommendation.
 
 The [Luxury Condo AI Visibility Study across 10 U.S. Markets](https://www.americasgreatresorts.net/luxury-condo-ai-visibility-study/) shows which developments appeared, how recommendations changed across repeated searches, which eligible properties received no recorded mention, and whether associated sources were official project websites, authorized sales sites, brokers, or other sources. It also documents selected factual discrepancies. These findings describe the captured answers; they do not establish permanent invisibility, lost sales, or KFO effectiveness.
 
