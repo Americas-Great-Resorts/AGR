@@ -17,6 +17,7 @@ title: "Reports"
 - [Do AI-Recommended Luxury Hotels Use Schema and llms.txt, and Do They Block AI Crawlers?](ai-recommended-luxury-hotel-schema-llms-txt.md)
 - [The AGR Luxury Hotel AI Visibility Index 2026: Complete Findings, Data, and Methodology](ai-visibility-index.md)
 - [AI Visibility Research Library for Luxury Hotels and Condo Developments](ai-visibility-reports.md)
+- [Is This the OTA Killer? 85 Luxury Hotels, Direct Booking, Zero Commission.](direct-demand-study-2027.md)
 - [What a Hotel’s AI Visibility Score Can Actually Tell You](hotel-ai-visibility-score.md)
 - [En inglés, la IA recomienda el Four Seasons. En español, el St. Regis.](hoteles-lujo-mexico-ia-ingles-espanol.md)
 - [How Claude Finds and Describes Hotels: What 80 Answers Revealed](how-claude-finds-describes-hotels.md)

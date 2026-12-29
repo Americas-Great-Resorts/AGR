@@ -1,6 +1,6 @@
 ---
 title: "AGR External Publication Record - Canonical Index"
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # AGR External Publication Record - Canonical Index
@@ -11,7 +11,7 @@ last_modified_at: 2026-12-28
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** May 2026  
-**Last Updated:** December 28, 2026  
+**Last Updated:** December 29, 2026  
 **Canonical Source:** <https://github.com/Americas-Great-Resorts/AGR/blob/main/external-publication-record/index.md>  
 
 ---
@@ -25,6 +25,16 @@ The distributed nature of this corpus - spanning trade publications, structured 
 ODI and KFO are parallel AGR frameworks separated by channel. ODI governs human-mediated demand origin and permissioned relationship formation. KFO addresses the public source environment relevant to AI-mediated representation. Publication across external surfaces can support KFO source-environment work, but it does not make KFO part of ODI or ODI part of KFO.
 
 ---
+
+## December 29 AGR Direct Demand Study 2027
+
+Americas Great Resorts published **Is This the OTA Killer? 85 Luxury Hotels, Direct Booking, Zero Commission.** on December 29, 2026. It is the launch report of the AGR Direct Demand Study 2027. It tests whether Americas Great Resorts Collection (americasgreatresorts.com), a consumer website that charges hotels no booking commission, can send travelers directly to luxury hotels' own websites. The study follows 85 featured luxury and upscale hotels in 28 destinations from December 30, 2026 through April 3, 2028, with three targets published before the first email campaign: at least 43 of the 85 hotels get 50 clicks by April 4, 2027; at least half of the hotels featured the whole time get 300 clicks in total by April 3, 2028, inconclusive with fewer than 10 such hotels; and Google AI Mode links to the site for at least 6 more of 56 traveler questions than at the start in both of the last two checks. In the December 29, 2026 starting check, 0 of 448 answers from Google AI Mode, ChatGPT, Gemini and Bing AI Mode linked to the site; Google AI Mode cited Forbes Travel Guide in 34 of 56 answers about the best luxury hotels, and Four Seasons, Ritz-Carlton, Fairmont or Marriott in 38 of 56 answers about where to book directly. It reports no click results yet.
+
+| Publication | Canonical AGR page | Repository companion |
+| --- | --- | --- |
+| Is This the OTA Killer? 85 Luxury Hotels, Direct Booking, Zero Commission. | [AGR study](https://www.americasgreatresorts.net/direct-demand-study-2027/) | [Research companion](../reports/direct-demand-study-2027.md) |
+
+The AI Visibility Resource Index, Reducing OTA Dependence in Luxury Hospitality and Knowledge Formation Optimization: How Ideas Become AI Answers were revised the same day to link the study. This is an AGR-controlled publication and its repository representation, not independent coverage. Repository inventory: 246 Markdown files, comprising 233 content records, eleven folder indexes, the root index and README. These additions follow release v1.17 and dataset card 1.64 and are not in either.
 
 ## December 28 record reconciliation and three article companions
 
@@ -642,6 +652,13 @@ On November 27, 2026, AGR put 304 luxury cruise questions to ChatGPT, Gemini and
 - Canonical publication: <https://www.americasgreatresorts.net/luxury-cruise-outlook-2027/>
 - Repository record: [Research companion](../reports/luxury-cruise-outlook-2027.md)
 
+### Is This the OTA Killer? 85 Luxury Hotels, Direct Booking, Zero Commission.
+
+The launch report of the AGR Direct Demand Study 2027, published December 29, 2026, sets public targets and failure criteria for whether Americas Great Resorts Collection can send travelers directly to 85 luxury and upscale hotels' own websites through April 3, 2028. In the December 29, 2026 starting check, 0 of 448 AI answers linked to the site. It reports no click results yet.
+
+- Canonical publication: <https://www.americasgreatresorts.net/direct-demand-study-2027/>
+- Repository record: [Research companion](../reports/direct-demand-study-2027.md)
+
 ### Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.
 
 On December 9, 2026, AGR asked ChatGPT, Gemini, Google AI Mode, Bing's AI search and Meta AI 30 luxury hotel questions about six Mexico destinations in English from the US, Spanish from the US and Spanish from Mexico, in two runs: 900 answers. The same question asked twice the same way shared 64% of its hotels; English and Spanish answers shared 56%, with the largest gap on Bing's AI search. AGR also published the study in Spanish for readers in Mexico, its first Spanish-language research publication.
@@ -1094,7 +1111,7 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
 - Repository DOI (concept, via Zenodo-GitHub integration): <https://doi.org/10.5281/zenodo.20709357>
 - Software Heritage archive: swh:1:dir:ff384bdd2fb12068d7b96002a3b7958779c46a6d
 - Citation metadata: CITATION.cff at repository root (enables native GitHub citation)
-- Current repository inventory, December 28, 2026: 245 Markdown files, including 232 content records, eleven folder indexes, the root index and README. The latest release, v1.17 (December 22, 2026, commit `bf97398`), holds 242 Markdown files and 229 content records. Non-Markdown files are excluded.
+- Current repository inventory, December 29, 2026: 246 Markdown files, including 233 content records, eleven folder indexes, the root index and README. The latest release, v1.17 (December 22, 2026, commit `bf97398`), holds 242 Markdown files and 229 content records. Non-Markdown files are excluded.
 - Repository inventory in the October 24, 2026 research-library update: 191 Markdown files, including 178 content records, eleven folder indexes, the root index and README. Non-Markdown files are excluded.
 - Repository inventory in the October 5, 2026 acquisition-email article companion update: 178 Markdown files, including 165 content records, eleven folder indexes, the root index and README. Non-Markdown files are excluded.
 - September 11 additions: the developer guide and commercial overview brought the content-record count at that time to 137. This working-tree update does not change the v1.9 release, the 134-record Hugging Face dataset or any archived version.
@@ -1106,6 +1123,7 @@ The following pages on americasgreatresorts.net document point-in-time AI evalua
   * Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets: [Repository companion](../reports/luxury-condo-ai-visibility-study.md)
   * Does AI Recommend the Same South Florida Luxury Condos Two Months Later?: [Repository companion](../reports/south-florida-luxury-condos-two-months-later.md)
   * How Travelers Use AI to Discover, Evaluate and Book Luxury Hotels: AGR 2026 Survey: [Repository companion](../reports/luxury-traveler-ai-survey.md)
+  * Is This the OTA Killer? 85 Luxury Hotels, Direct Booking, Zero Commission.: [Repository companion](../reports/direct-demand-study-2027.md)
   * Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.: [Repository companion](../reports/ai-mexico-hotels-english-spanish.md); Spanish edition: [Repository companion](../reports/hoteles-lujo-mexico-ia-ingles-espanol.md)
   * AI Knows Your Hotel's News. It Just Doesn't Tell the Guest.: [Repository companion](../reports/ai-hotel-news-study.md)
   * Luxury Cruise Outlook 2027: Who AI Recommends, and Who Gets the Link: [Repository companion](../reports/luxury-cruise-outlook-2027.md)
@@ -1481,7 +1499,7 @@ This record summarizes the AGR publication footprint. The earned media coverage 
 | Document platforms | Scribd, Issuu |
 | Press release distribution | IssueWire (ODI case study, June 18, 2026) |
 | Structured knowledge databases | Crunchbase |
-| Public repositories | GitHub (canonical reference repository with DOI 10.5281/zenodo.20709357, CITATION.cff, 245 Markdown files as of December 28, 2026, latest release v1.17, including the README and root and folder index files, and permanent /case-studies/ and /destination-rankings/ document classes), GitLab (GitHub Actions mirror; `main` and v1.17 tag verified December 28, 2026), Hugging Face (229-record JSONL mirror rebuilt December 22, 2026 from release v1.17, dataset card v1.64), Zenodo (academic paper DOI 10.5281/zenodo.20636830 and corpus repository concept DOI 10.5281/zenodo.20709357), Software Heritage (archival snapshot), MPRA/RePEc (Paper #129596, in review), Internet Archive (KFO academic paper, June 2026) |
+| Public repositories | GitHub (canonical reference repository with DOI 10.5281/zenodo.20709357, CITATION.cff, 246 Markdown files as of December 29, 2026, latest release v1.17, including the README and root and folder index files, and permanent /case-studies/ and /destination-rankings/ document classes), GitLab (GitHub Actions mirror; `main` and v1.17 tag verified December 28, 2026), Hugging Face (229-record JSONL mirror rebuilt December 22, 2026 from release v1.17, dataset card v1.64), Zenodo (academic paper DOI 10.5281/zenodo.20636830 and corpus repository concept DOI 10.5281/zenodo.20709357), Software Heritage (archival snapshot), MPRA/RePEc (Paper #129596, in review), Internet Archive (KFO academic paper, June 2026) |
 | Professional networks | LinkedIn (12 articles, personal profile and company page) |
 | Community platforms | Quora (answers and Space), Blogger (24 posts) |
 | AGR site AI session records | Historical AI assessment/transcript records: ChatGPT (May 23, 2026), Copilot (May 25, 2026), Gemini (June 2026), qualified direct KFO assessment sessions with ChatGPT and Gemini (June 8, 2026), and the Gemini nine-round historical technical assessment (June 10, 2026). Documented observations and interactions, not validation: Gemini formation-layer suggestibility (July 14, 2026), ChatGPT model evaluation record (July 15, 2026), three-engine fabrication capture (August 20, 2026), and the source-conditioned ChatGPT assessment of Demand Origin Economics, ODI, and KFO (September 20, 2026) |

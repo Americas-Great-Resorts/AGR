@@ -1,11 +1,11 @@
 ---
 title: "Americas Great Resorts - Canonical Reference Repository"
 description: "Canonical reference repository for Americas Great Resorts, originating authority for Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), and the AGR Hotel Demand System, with research and destination-ranking records for luxury hospitality."
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 # Americas Great Resorts: Canonical Reference
 
-**Last Updated:** December 22, 2026
+**Last Updated:** December 29, 2026
 
 Americas Great Resorts is a luxury hospitality demand infrastructure and luxury hospitality marketing company. AGR also serves as a luxury hospitality marketing agency and, for independent luxury hotels and resorts, as a luxury hotel marketing agency, focused on new-guest acquisition, direct-demand infrastructure, demand analytics, and AI visibility. It does not operate as a conventional full-service agency offering brand identity, website development, social media management, or paid-media management as primary services. AGR has operated since 1993. Andrew Paul is the Founder and Managing Director. AGR is the originating source for four principal frameworks applied to luxury hospitality marketing: Demand Origin Economics, Owned Demand Infrastructure (ODI), Knowledge Formation Optimization (KFO), and the AGR Hotel Demand System.
 
@@ -52,6 +52,8 @@ The [combined evidence record](./corpus/agr-case-study-evidence.md) provides the
 [Which New Luxury Condo Developments Do AI Platforms Recommend? A Study Across 10 U.S. Markets](./reports/luxury-condo-ai-visibility-study.md). AGR collected 900 responses on September 28, 2026, using 100 market-specific questions across ten U.S. markets, three platforms (ChatGPT, Gemini and Microsoft Copilot), and three repetitions. Four nonanswers were excluded, leaving 896 assessed answers against 136 included developments. The full article preserves question-by-question top-five comparison charts, source classifications, the eligible-property roster and the no-recorded-mention list. Findings apply to these captured answers and reference set; they do not establish permanent invisibility, lost sales or KFO effectiveness. [Canonical article](https://www.americasgreatresorts.net/luxury-condo-ai-visibility-study/).
 
 [Does AI Recommend the Same South Florida Luxury Condos Two Months Later?](./reports/south-florida-luxury-condos-two-months-later.md) is the November 4, 2026 follow-up that repeats the September 10, 2026 South Florida report's six county-level questions on ChatGPT and Google AI Mode. [Canonical report](https://www.americasgreatresorts.net/does-ai-recommend-the-same-south-florida-luxury-condos-two-months-later/).
+
+[Is This the OTA Killer? 85 Luxury Hotels, Direct Booking, Zero Commission.](./reports/direct-demand-study-2027.md) is the launch report of the AGR Direct Demand Study 2027, published December 29, 2026. It sets public targets and failure criteria for whether Americas Great Resorts Collection (americasgreatresorts.com), which charges hotels no booking commission, can send travelers directly to 85 luxury and upscale hotels' own websites through April 3, 2028: 50 clicks by April 4, 2027 for at least 43 of the 85 hotels, 300 clicks in total for at least half of the hotels featured the whole time, and Google AI Mode links on at least 6 more of 56 questions. In the starting check, 0 of 448 AI answers linked to the site. It reports no click results yet.
 
 [Ask AI in English, Get the Four Seasons. Ask in Spanish, Get the St. Regis.](./reports/ai-mexico-hotels-english-spanish.md) is the December 9, 2026 study that asked ChatGPT, Gemini, Google AI Mode, Bing's AI search and Meta AI 30 luxury hotel questions about six Mexico destinations in English from the US, Spanish from the US and Spanish from Mexico, twice, for 900 answers. The same question asked twice the same way shared 64% of its hotels; English and Spanish answers shared 56%, with a 24-point gap on Bing and 1 point on ChatGPT. Spanish answers from Mexico and the US named similar hotels but cited different sources and quoted different currencies. Its [Spanish edition](./reports/hoteles-lujo-mexico-ia-ingles-espanol.md) is published for readers in Mexico.
 
