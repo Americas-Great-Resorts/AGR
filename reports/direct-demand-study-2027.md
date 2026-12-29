@@ -48,29 +48,17 @@ AGR Research  \|  Direct Demand Study 2027  \|  December 2026
 
 In 2025, OTAs took 63.4% of bookings at independent hotels worldwide. Americas Great Resorts built a website that sends travelers straight to luxury hotels instead, and takes no commission. For the next 15 months we are going to measure whether it works. We set the targets before the first email campaign. We are publishing them here, along with exactly what would count as failure. In our starting check, AI search linked to the new site zero times in 448 answers.
 
-**Published:** December 29, 2026
-
-**First AI check:** December 29, 2026
-
-**Study ends:** April 3, 2028
-
+**Published:** December 29, 2026  
+**First AI check:** December 29, 2026  
+**Study ends:** April 3, 2028  
 **Author:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 
-85
-
-luxury and upscale hotels in 28 destinations
-
-50 clicks
-
-to each hotel’s own website by April 4, 2027. At least half the hotels must get there
-
-2M
-
-emails minimum, to AGR’s own audience of affluent travelers
-
-0 of 448
-
-AI answers that linked to the new site in our starting check
+| Headline figure | What it is |
+| --- | --- |
+| **85** | luxury and upscale hotels in 28 destinations |
+| **50 clicks** | to each hotel’s own website by April 4, 2027. At least half the hotels must get there |
+| **2M** | emails minimum, to AGR’s own audience of affluent travelers |
+| **0 of 448** | AI answers that linked to the new site in our starting check |
 
 Basis: study rules set December 29, 2026, and a starting check of 56 traveler questions, each asked twice in Google AI Mode, ChatGPT, Gemini and Bing AI Mode the same day.
 
@@ -98,9 +86,7 @@ In our starting check, mostly the biggest names. Asked where to book a luxury ho
 
 **Scope:** This page sets the rules and the starting point. It reports no results on clicks. The AI figures describe one day, December 29, 2026. Booking and revenue figures are estimates built on stated assumptions.
 
-Exhibit 1
-
-The three tests
+**Exhibit 1. The three tests**
 
 | Test | Period | Success | Failure |
 | --- | --- | --- | --- |
@@ -111,8 +97,6 @@ The three tests
 A click is one click from the AGR Collection to a featured hotel’s own website. AI gains are counted after subtracting any questions lost.
 
 ## Why we are doing this in public
-
----
 
 Hotels hear promises about direct bookings all day long. Somebody has a platform. Somebody has a dashboard. A year later nobody remembers what the promise was, so nobody can say it was broken.
 
@@ -126,8 +110,6 @@ OTAs fill rooms, and they charge for it. [Cendyn](https://www.cendyn.com/convert
 
 ## The website, and how hotels get on it
 
----
-
 [AGR Collection](https://www.americasgreatresorts.com/) is a consumer website of luxury and upscale hotels and resorts in the United States, Canada, Mexico and the Caribbean. A traveler finds a hotel, clicks, and lands on the hotel’s own website. The site takes no reservations and charges hotels no booking commission.
 
 The study follows 85 featured hotels in 28 destinations. A featured listing has its own page and a direct link to the hotel. A free listing has no link, so free listings are not part of the click tests.
@@ -138,15 +120,11 @@ The site went live December 22, 2026. The public launch is January 4, 2027.
 
 ## How the travelers get there
 
----
-
 Three AGR disciplines, working together.
 
 **Email.** AGR maintains an opt-in list of 5.2 million affluent travelers. The study plans a minimum of 2 million emails to that audience over 15 months. AGR may send more in any month, and the final report will give the actual number.
 
-Exhibit 2
-
-Planned emails, minimum
+**Exhibit 2. Planned emails, minimum**
 
 | Period | Emails |
 | --- | --- |
@@ -168,8 +146,6 @@ The study measures all of it working together. It does not split the clicks by s
 
 ## Test 1: Do hotels get the clicks?
 
----
-
 Each hotel has two click targets. A click means somebody left the AGR Collection for the hotel’s own website.
 
 - **50 clicks by April 4, 2027.** That is the end of the free launch period. At least 43 of the 85 hotels have to get there.
@@ -187,8 +163,6 @@ Hotels do not have to take our word for it. Every link to a hotel carries a tag,
 
 ## Test 2: Does AI start linking to the site?
 
----
-
 We wrote 56 questions, two for each of the 28 destinations. None of them mentions AGR.
 
 **Question A:** “What are the best luxury hotels in Naples, Florida?”
@@ -199,9 +173,7 @@ Each question is asked twice, in English, from the United States. It counts only
 
 Six questions is about 11% of the 56. It is a target we set in advance, not a claim of statistical significance. Using the last two checks means a gain that shows up early and disappears does not count.
 
-Exhibit 3
-
-The starting point, December 29, 2026
+**Exhibit 3. The starting point, December 29, 2026**
 
 | AI engine | Answers | Questions linking to the AGR Collection in both answers | Answers linking to it at all |
 | --- | --- | --- | --- |
@@ -217,13 +189,9 @@ Zero. The site was a week old, so nobody should be shocked. But it is a clean pl
 
 ## Who gets the link today
 
----
-
 Since we were asking anyway, we looked at which websites Google AI Mode cited in its 112 answers. Two questions, two different worlds.
 
-Exhibit 4
-
-Websites Google AI Mode cited, by question type
+**Exhibit 4. Websites Google AI Mode cited, by question type**
 
 | Website | “What are the best luxury hotels?” (56 answers) | “Where can I book directly?” (56 answers) |
 | --- | --- | --- |
@@ -250,13 +218,9 @@ That is one day in one AI engine. It is not a trend and it is not part of our te
 
 ## What a click is worth to a hotel
 
----
-
 AGR can count clicks. We cannot see what happens on a hotel’s website. So everything in this section is an estimate, and here is what it is built on.
 
-Exhibit 5
-
-The assumptions
+**Exhibit 5. The assumptions**
 
 | Assumption | Value | Where it comes from |
 | --- | --- | --- |
@@ -268,9 +232,7 @@ The assumptions
 
 The math: 100 clicks become 90 visits. 3.05% of those visits book, and 10% of the bookings cancel. That is about 2.5 completed bookings per 100 clicks, or one for every 40. One booking is $900 x 3 nights = $2,700.
 
-Exhibit 6
-
-What one booking and one click are worth
+**Exhibit 6. What one booking and one click are worth**
 
 | Measure | Amount |
 | --- | --- |
@@ -280,9 +242,7 @@ What one booking and one click are worth
 
 Averages under the assumptions in Exhibit 5, not guarantees.
 
-Exhibit 7
-
-What the targets are worth to one hotel, on average
+**Exhibit 7. What the targets are worth to one hotel, on average**
 
 | Measure | 50 clicks by April 4, 2027 | 300 clicks by April 3, 2028 |
 | --- | --- | --- |
@@ -298,8 +258,6 @@ Estimates under the assumptions in Exhibit 5. The 300 includes the first 50. The
 
 ## Falsification: what would prove us wrong
 
----
-
 A claim that cannot fail is not a claim. It is an ad. Falsification means saying ahead of time what result would prove you wrong. Here is ours, set before the first email campaign. Any one of these three is a failure.
 
 1. **Fewer than 43 of the 85 hotels get 50 clicks by April 4, 2027.**
@@ -311,8 +269,6 @@ Each test stands alone. We do not get to pass two and mumble about the third.
 The targets, the questions and the rules do not change after today. We may send more email than the minimum. That does not move a target.
 
 ## What this study cannot tell you
-
----
 
 **Bookings.** We do not see reservations, revenue or cancellations at any hotel.
 
@@ -326,11 +282,7 @@ And nothing here says a hotel should leave the OTAs. It says a hotel should not 
 
 ## When you will hear from us
 
----
-
-Exhibit 8
-
-The reports
+**Exhibit 8. The reports**
 
 | Report | When | What it covers |
 | --- | --- | --- |
@@ -343,8 +295,6 @@ AI checks repeat in early April, July and October 2027, January 2028 and the end
 
 ## What this means for a luxury hotel
 
----
-
 You do not have to wait 15 months to use this.
 
 **1. Run your own number.** Take your nightly rate, your average stay and your website’s booking rate. Work out what one click is worth to you. Then you know what any direct channel has to deliver, ours included.
@@ -356,8 +306,6 @@ You do not have to wait 15 months to use this.
 Is your hotel on the site? [See how listings work for hotels](https://www.americasgreatresorts.com/for-hotels/).
 
 ## Methodology
-
----
 
 **Design.** A prospective study with targets published before the first email campaign. Study period: December 30, 2026 through April 3, 2028.
 
@@ -385,8 +333,6 @@ Is your hotel on the site? [See how listings work for hotels](https://www.americ
 - **Owned Demand Infrastructure (ODI)** is the framework that governs the pre-transaction demand origin layer: the layer that determines where a guest relationship first forms across hotels, resorts, and cruise lines, how traveler identity is captured before booking, and how a guest relationship becomes a first-party asset rather than an intermediated transaction.
 
 ## How to cite this study
-
----
 
 Andrew Paul, Americas Great Resorts. *Is This the OTA Killer? 85 Luxury Hotels, Direct Booking, Zero Commission.* AGR Direct Demand Study 2027. Published December 29, 2026. [Permanent study page](https://www.americasgreatresorts.net/direct-demand-study-2027/).
 
