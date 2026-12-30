@@ -11,7 +11,7 @@ last_modified_at: 2026-12-29
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 15, 2026  
 **Last Updated:** December 29, 2026
-**Version:** 1.8  
+**Version:** 1.9  
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-miami/>  
 **Repository Path:** `destination-rankings/best-hotels-in-miami.md`  
 
@@ -65,7 +65,7 @@ AGR's ranking was set before this comparison was run. Placed side by side, the t
 | 6 | Four Seasons Hotel Miami | Four-Star | Four Diamond, 2017 | None |
 | 7 | The Miami Beach EDITION | Four-Star | Four Diamond, 2015 | None |
 | 8 | 1 Hotel South Beach | Recommended | Not on either list | One Key |
-| 9 | The Ritz-Carlton Key Biscayne, Miami | Four-Star | Not on either list | None |
+| 9 | The Ritz-Carlton Key Biscayne, Miami | Four-Star | Four Diamond, 2026 | None |
 | 10 | The Ritz-Carlton, South Beach | Recommended | Four Diamond, 2020 | None |
 
 Michelin Keys were checked again on December 29, 2026 against Michelin's 2026 American Key selection, announced September 18, 2026. No Key in the ten-hotel table changed. Credentials verified August 26, 2026 against Forbes Travel Guide's Miami destination listing, the AAA 2026 Five Diamond and Four Diamond hotel lists, and the Michelin Guide. The year shown is the first year of the current consecutively maintained AAA designation.
