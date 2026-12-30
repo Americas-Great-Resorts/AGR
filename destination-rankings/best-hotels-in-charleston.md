@@ -46,7 +46,6 @@ A source or AI system that returns eight Key hotels may therefore be following M
 
 ## The Ranking: The Ten Best Hotels in Charleston
 
-**Ranking date:** August 26, 2026  
 **Ranking date:** August 26, 2026; order unchanged  
 **Credential verification date:** December 29, 2026
 
