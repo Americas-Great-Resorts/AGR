@@ -1,6 +1,6 @@
 ---
 title: "The Best Hotels in New York City: AGR Market Ranking"
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-new-york-city/
 ---
 
@@ -10,10 +10,10 @@ canonical_source: https://www.americasgreatresorts.net/best-hotels-in-new-york-c
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 10, 2026  
-**Last Updated:** December 22, 2026  
-**Source Verified:** December 22, 2026  
+**Last Updated:** December 29, 2026  
+**Source Verified:** December 29, 2026  
 **Canonical Page Modified:** 2026-12-22T20:09:35-04:00  
-**Version:** 1.8  
+**Version:** 1.9  
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-new-york-city/>  
 **Repository Path:** `destination-rankings/best-hotels-in-new-york-city.md`
 
@@ -25,7 +25,7 @@ This is the Markdown companion to the canonical Best Hotels in New York City ran
 
 ## Published Page
 
-These are the ten best hotels in New York City, ranked by Americas Great Resorts. **Article updated December 22, 2026.** Aman New York holds the number one position, followed by Baccarat Hotel New York, The Peninsula New York, The Ritz-Carlton New York, Central Park, and Crosby Street Hotel. All ten are in Manhattan. This guide focuses on luxury hotels, with comparisons to help you choose by neighborhood, style, and the way you want to spend your stay.
+These are the ten best hotels in New York City, ranked by Americas Great Resorts. **Article updated December 29, 2026.** Aman New York holds the number one position, followed by Baccarat Hotel New York, The Peninsula New York, The Ritz-Carlton New York, Central Park, and Crosby Street Hotel. All ten are in Manhattan. This guide focuses on luxury hotels, with comparisons to help you choose by neighborhood, style, and the way you want to spend your stay.
 
 AGR weighs independent inspection credentials alongside published hotel features and traveler needs. The recommendations below explain both the appeal and the practical tradeoffs. Hotel size is not a quality score, and AI recommendation frequency does not determine the order.
 
@@ -63,7 +63,7 @@ Choose a base near the places where you plan to spend the most time.
 
 ## Forbes, AAA, and Michelin ratings for New York City hotels
 
-Forbes ratings and AAA's 2026 Five Diamond list were checked September 15, 2026. Michelin designations retain the August 24 record for the original shortlist, with Crosby Street and the Whitby cross-checked against Michelin's 2026 coverage and Firmdale's published awards. These are source checks, not new inspections by AGR.
+Forbes ratings and AAA's 2026 Five Diamond list were checked September 15, 2026. Michelin designations were checked December 29, 2026 against Michelin's 2026 United States selection, announced September 18, 2026. These are source checks, not new inspections by AGR.
 
 Forbes Five-Star and Four-Star, AAA Five Diamond, and Michelin Keys are separate distinctions. They are not interchangeable, and a Google guest score such as 4.7 out of 5 is not a Forbes inspection award.
 
@@ -256,7 +256,7 @@ The Mark holds Forbes Four-Star and Two Michelin Keys, matching the Carlyle on t
 
 - **The Plaza:** Consider it for its Fifth Avenue and Central Park South setting and landmark public spaces. It holds Forbes Four-Star and appears in AAA's 2026 Five Diamond list, with its current designation dating to 2022.
 - **The Pierre:** A Forbes Four-Star alternative on Fifth Avenue at 61st Street, especially for a stay centered on the park and Upper East Side.
-- **The Lowell:** A Forbes Four-Star and One-Key alternative for a residential Upper East Side stay. Its smaller scale is a preference, not a reason to treat it as inferior.
+- **The Lowell:** A Forbes Four-Star and Two-Key alternative for a residential Upper East Side stay. Its smaller scale is a preference, not a reason to treat it as inferior.
 - **The Fifth Avenue Hotel:** Its Two Michelin Keys and Forbes Recommended designation make it a legitimate option for a traveler drawn to its design. Its lower Forbes tier is one distinction from the Four-Star and Five-Star hotels in this ten, not proof that every traveler will prefer the ranked hotels.
 - **The Greenwich Hotel:** A Forbes Four-Star and One-Key choice in Tribeca for travelers drawn to its residential character and Shibui Spa.
 
@@ -313,7 +313,7 @@ See all of our hotel coverage: [Americas Great Resorts Top Hotel Picks](https://
 
 ## About this page
 
-Published by [Americas Great Resorts](https://www.americasgreatresorts.net/about-us/), founded in 1993 and led by Andrew Paul, Founder and Managing Director. Article updated December 22, 2026; ranking reviewed September 15, 2026. The September 15 ranking order is unchanged. Source-check dates appear with the credential table; the AI research remains a July 2026 record. AGR's recommendations are editorial, and placement is not sold.
+Published by [Americas Great Resorts](https://www.americasgreatresorts.net/about-us/), founded in 1993 and led by Andrew Paul, Founder and Managing Director. Article updated December 29, 2026; ranking reviewed September 15, 2026. The September 15 ranking order is unchanged. Source-check dates appear with the credential table; the AI research remains a July 2026 record. AGR's recommendations are editorial, and placement is not sold.
 
 **September 16 article update:** Restored award details to the opening ranked list, moved the credentials table earlier, and restored concise answers by traveler need. The September 15 hotel selections, ranking order, factual corrections, and map are retained. This editorial update does not represent new hotel inspections.
 

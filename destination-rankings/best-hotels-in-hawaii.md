@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-hawaii/
 title: "The Best Hotels in Hawaii: AGR Market Ranking"
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # The Best Hotels in Hawaii: AGR Market Ranking
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-22
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 21, 2026  
-**Last Updated:** December 22, 2026
-**Version:** 1.4  
+**Last Updated:** December 29, 2026
+**Version:** 1.5  
 **Canonical Source:** [https://www.americasgreatresorts.net/best-hotels-in-hawaii/](https://www.americasgreatresorts.net/best-hotels-in-hawaii/)  
 **Repository Path:** `destination-rankings/best-hotels-in-hawaii.md`  
 
@@ -52,7 +52,7 @@ Where the ten best hotels in Hawaii sit by island. Big Island: 2, 5, 8. Maui: 1,
 
 ## Credential Record: Forbes, AAA, and Michelin
 
-Credentials verified August 26, 2026 against AAA's 2026 Four Diamond and Five Diamond hotel lists, Forbes Travel Guide's destination listings for Maui, the Big Island, Oahu, Kauai, and Lanai, and Michelin Guide property pages.
+Michelin Keys were checked again on December 29, 2026 against Michelin's 2026 American Key selection, announced September 18, 2026, and none of the Keys below changed. Credentials verified August 26, 2026 against AAA's 2026 Four Diamond and Five Diamond hotel lists, Forbes Travel Guide's destination listings for Maui, the Big Island, Oahu, Kauai, and Lanai, and Michelin Guide property pages.
 
 | Rank | Hotel | Island | Forbes | AAA | Michelin |
 |---|---|---|---|---|---|

@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-las-vegas/
 title: "The Best Hotels in Las Vegas: AGR Market Ranking"
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # The Best Hotels in Las Vegas: AGR Market Ranking
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-22
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts
 **Organization:** Americas Great Resorts (americasgreatresorts.net)
 **Published:** July 25, 2026
-**Last Updated:** December 22, 2026
-**Version:** 1.3
+**Last Updated:** December 29, 2026
+**Version:** 1.4
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-las-vegas/>
 **Repository Path:** `destination-rankings/best-hotels-in-las-vegas.md`
 
@@ -57,6 +57,8 @@ The best accommodation in Las Vegas is frequently a hotel inside a hotel, with i
 ---
 
 ## The Credential Record (Verified August 26, 2026)
+
+Michelin Keys were checked again on December 29, 2026 against Michelin's 2026 American Key selection, announced September 18, 2026. All three Las Vegas Keys are unchanged.
 
 | Rank | Property | Forbes Travel Guide | AAA Diamond | Michelin Key |
 |---|---|---|---|---|

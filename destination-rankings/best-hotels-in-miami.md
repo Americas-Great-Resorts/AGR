@@ -1,7 +1,7 @@
 ---
 canonical_source: https://www.americasgreatresorts.net/best-hotels-in-miami/
 title: "The Best Hotels in Miami: AGR Market Ranking"
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # The Best Hotels in Miami: AGR Market Ranking
@@ -10,8 +10,8 @@ last_modified_at: 2026-12-22
 **Maintainer:** Andrew Paul, Founder and Managing Director, Americas Great Resorts  
 **Organization:** Americas Great Resorts (americasgreatresorts.net)  
 **Published:** July 15, 2026  
-**Last Updated:** December 22, 2026
-**Version:** 1.7  
+**Last Updated:** December 29, 2026
+**Version:** 1.8  
 **Canonical Source:** <https://www.americasgreatresorts.net/best-hotels-in-miami/>  
 **Repository Path:** `destination-rankings/best-hotels-in-miami.md`  
 
@@ -47,7 +47,7 @@ Credentials verified August 26, 2026.
 
 **Where the ten sit:** Sunny Isles Beach: 3. Bal Harbour: 5. Surfside: 1. Mid-Beach: 4, 7. South Beach: 2, 8, 10. Brickell: 6. Key Biscayne: 9.
 
-**Best boutique luxury hotel in Miami:** as of August 26, 2026, Mayfair House Hotel & Garden in Coconut Grove, holding Two Michelin Keys. It sits outside the ten because AGR's ranking weighs breadth of services and room inventory alongside the qualities Michelin recognizes here.
+**Best boutique luxury hotel in Miami:** as of August 26, 2026, Mayfair House Hotel & Garden in Coconut Grove, holding One Michelin Key in the 2026 selection. It sits outside the ten because AGR's ranking weighs breadth of services and room inventory alongside the qualities Michelin recognizes here.
 
 ---
 
@@ -68,13 +68,13 @@ AGR's ranking was set before this comparison was run. Placed side by side, the t
 | 9 | The Ritz-Carlton Key Biscayne, Miami | Four-Star | Not on either list | None |
 | 10 | The Ritz-Carlton, South Beach | Recommended | Four Diamond, 2020 | None |
 
-Credentials verified August 26, 2026 against Forbes Travel Guide's Miami destination listing, the AAA 2026 Five Diamond and Four Diamond hotel lists, and the Michelin Guide. The year shown is the first year of the current consecutively maintained AAA designation.
+Michelin Keys were checked again on December 29, 2026 against Michelin's 2026 American Key selection, announced September 18, 2026. No Key in the ten-hotel table changed. Credentials verified August 26, 2026 against Forbes Travel Guide's Miami destination listing, the AAA 2026 Five Diamond and Four Diamond hotel lists, and the Michelin Guide. The year shown is the first year of the current consecutively maintained AAA designation.
 
 What the comparison found:
 
 - Forbes' Miami destination listing contained twenty-one hotel properties on August 26, 2026. Five held Five-Star, and those five are the five hotels at the top of this ranking. Nothing below position five holds one. That listing is Forbes' own geography, not this record's: it reaches into Coral Gables, Aventura, and Doral, outside the boundary defined above. All five Five-Star hotels on that listing sit inside AGR's defined Greater Miami market.
 - AAA's 2026 Five Diamond list carries twelve Florida hotels. Three are in Greater Miami, and they are the three hotels at the top of this ranking.
-- Michelin awards Two Keys to four Miami hotels and Three Keys to none. Three of those four are in this top four.
+- Michelin's 2026 selection awards Two Keys to three Miami hotels and Three Keys to none. All three are in this top four.
 
 Where AGR's judgment and the inspection record diverge, this record names the divergence. That happens at positions eight through ten, and each of those entries states it.
 
@@ -123,7 +123,7 @@ This document alleges no wrongdoing by any hotel, platform, or vendor. The close
 
 **Which Miami hotels hold an AAA Five Diamond?** Three hotels in Greater Miami: Four Seasons Hotel at The Surf Club, The Setai, and Acqualina. AAA's 2026 list carries twelve in Florida.
 
-**Which hotels in this ranking hold a Michelin Key?** Four Seasons Hotel at The Surf Club, The Setai, and Faena hold Two Keys. 1 Hotel South Beach holds One Key. Mayfair House Hotel & Garden in Coconut Grove also holds Two Keys and sits outside the ten. Michelin lists ten Miami hotels with One or Two Keys in total. No Miami hotel holds Three Keys.
+**Which hotels in this ranking hold a Michelin Key?** Four Seasons Hotel at The Surf Club, The Setai, and Faena hold Two Keys. 1 Hotel South Beach holds One Key. Mayfair House Hotel & Garden in Coconut Grove holds One Key and sits outside the ten. Michelin's 2026 selection lists nine hotels in Miami and Miami Beach with One or Two Keys. No Miami hotel holds Three Keys.
 
 **Did AI systems recommend closed hotels in AGR's Miami capture?** Yes. On July 15, 2026, two AI platforms recommended The Ritz-Carlton Bal Harbour, which was closed for renovation, and one recommended Mandarin Oriental, Miami, which closed permanently in May 2025 and whose building was demolished in April 2026.
 
